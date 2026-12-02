@@ -25,7 +25,7 @@ structure ProofDagExport where
   deriving ToJson
 
 def collectConstantsFromExpr (e : Expr) : Array Name :=
-  let (_, st) := (e.getUsedConstants).foldl
+  let (_, st) := e.getUsedConstants.foldl
     (fun (seen, acc) c =>
       if seen.contains c then (seen, acc)
       else (seen.insert c, acc.push c))
@@ -70,3 +70,8 @@ def dumpDagJson (modules : Array Name) : IO String := do
   return (toJson exported).compress
 
 end RhProve2Me
+
+def main (args : List String) : IO Unit := do
+  let mods := (args.toArray).map Lean.String.toName
+  let out ← RhProve2Me.dumpDagJson mods
+  IO.println out
