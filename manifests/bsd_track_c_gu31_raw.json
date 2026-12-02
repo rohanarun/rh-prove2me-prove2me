@@ -1,0 +1,50 @@
+{
+  "moduleCount": 4,
+  "directImports": [
+    "Mathlib"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.TrackC.GU31FamilyData",
+      "kind": "inductive",
+      "typeConstants": [
+        "CommRing"
+      ],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.TrackC.KlingenEisensteinData",
+      "kind": "inductive",
+      "typeConstants": [
+        "CommRing",
+        "BSD.TrackC.GU31FamilyData"
+      ],
+      "valueConstants": [
+        "BSD.TrackC.GU31FamilyData"
+      ]
+    },
+    {
+      "name": "BSD.TrackC.GU31DivisibilityStatement",
+      "kind": "definition",
+      "typeConstants": [
+        "CommRing",
+        "BSD.TrackC.KlingenEisensteinData"
+      ],
+      "valueConstants": [
+        "BSD.TrackC.KlingenEisensteinData"
+      ]
+    },
+    {
+      "name": "BSD.Thm_C_GU31_Divisibility.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "CommRing",
+        "BSD.TrackC.KlingenEisensteinData",
+        "BSD.TrackC.GU31DivisibilityStatement"
+      ],
+      "valueConstants": [
+        "BSD.TrackC.GU31DivisibilityStatement"
+      ]
+    }
+  ]
+}

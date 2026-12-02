@@ -1,0 +1,44 @@
+{
+  "targets": [
+    "BSD.Thm_C_GU31_Divisibility.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "BSD.Thm_C_GU31_Divisibility.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackC.GU31DivisibilityStatement",
+        "BSD.TrackC.KlingenEisensteinData"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackC.GU31DivisibilityStatement",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.TrackC.KlingenEisensteinData"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackC.KlingenEisensteinData"
+      ]
+    },
+    {
+      "id": "BSD.TrackC.GU31FamilyData",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackC.KlingenEisensteinData",
+      "kind": "inductive",
+      "depends_on_type": [
+        "BSD.TrackC.GU31FamilyData"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackC.GU31FamilyData"
+      ]
+    }
+  ]
+}

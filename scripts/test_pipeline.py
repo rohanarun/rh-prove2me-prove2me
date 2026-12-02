@@ -145,6 +145,13 @@ def main() -> None:
         assert aligned_data["aligned_group_count"] == 3
         assert all(g["proof_count"] == 2 for g in aligned_data["aligned_groups"])
 
+        track_c_batches = json.loads(
+            (ROOT / "manifests" / "bsd_track_c_gu31_batches.json").read_text(
+                encoding="utf-8"
+            )
+        )
+        assert track_c_batches["batch_count"] == 4
+
     print(
         f"ALL TESTS PASSED: live Init export ({len(init_export['declarations'])} decls), "
         f"prune_to_milestones.py, and upload_to_prove2me.py verified."

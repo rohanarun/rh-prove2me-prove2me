@@ -1,0 +1,17 @@
+{
+  "batch_count": 4,
+  "batches": [
+    [
+      "BSD.TrackC.GU31FamilyData"
+    ],
+    [
+      "BSD.TrackC.KlingenEisensteinData"
+    ],
+    [
+      "BSD.TrackC.GU31DivisibilityStatement"
+    ],
+    [
+      "BSD.Thm_C_GU31_Divisibility.solution"
+    ]
+  ]
+}
