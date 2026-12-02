@@ -53,6 +53,16 @@
       "status": "PUBLISHED",
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
       "source": "rh_dirichlet_l"
+    },
+    {
+      "kind": "definition",
+      "name": "PrimitiveDirichletLZerosOnLine",
+      "theorem_title": "Critical-line zero condition for primitive Dirichlet L-functions",
+      "job_id": "7bd0646a-73be-4637-b240-300bee20d776",
+      "theorem_id": "c3a09d6d-8f4d-5bad-8c14-4d4dfbe377e8",
+      "status": "PUBLISHED",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Definitions/RHStatements.lean (PrimitiveDirichletLZerosOnLine)"
     }
   ]
 }
