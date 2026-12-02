@@ -35,6 +35,24 @@
       "status": "PUBLISHED",
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
       "source": "prove2me_port/Theorems/Thm_C_GU31_Divisibility.lean (BSD-P2M-TrackC-GU31)"
+    },
+    {
+      "kind": "definition",
+      "name": "RhDirichletLNonTrivialZerosProp",
+      "job_id": "19874499-4534-4c35-a647-ca5121f3f931",
+      "theorem_id": "61cb6132-2b05-57ab-bc04-f253b5818ff1",
+      "status": "PUBLISHED",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "rh_dirichlet_l"
+    },
+    {
+      "kind": "problem",
+      "name": "RhDirichletLNonTrivialZerosTheorem",
+      "job_id": "8ebfe061-e164-4b28-842e-720c8deac5ee",
+      "theorem_id": "4d5e5e5a-a9c5-53d5-b974-1aaf9c40cb5a",
+      "status": "PUBLISHED",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "rh_dirichlet_l"
     }
   ]
 }
