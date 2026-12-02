@@ -1,0 +1,3787 @@
+{
+  "card_count": 207,
+  "cards": [
+    {
+      "card_id": "Add",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "AddCommMonoid",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "AddGroup",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "AddGroupWithOne",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "AddMonoid",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "AddMonoidWithOne",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "Distrib",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "DistribLattice",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "Eq",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "Iff",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "Int",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "IntCast",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "LE",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "LT",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "Lattice",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "LinearOrder",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "Max",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "Min",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "Monoid",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "Mul",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "MulZeroClass",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "Nat",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "NatCast",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "Neg",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "NonAssocSemiring",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "NonUnitalNonAssocSemiring",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "One",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "PProd",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "PUnit",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "PartialOrder",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "Preorder",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "Ring",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "SMul",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "SemilatticeInf",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "SemilatticeSup",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "Semiring",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "Set",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "Sub",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "SubNegMonoid",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "ZSMul",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "Zero",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "autoParam",
+      "kind": "definition",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "inferInstance",
+      "kind": "definition",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "outParam",
+      "kind": "definition",
+      "batch_index": 0,
+      "batch_count": 12,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "Add.add",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "Add"
+      ],
+      "prerequisite_batches": {
+        "Add": 0
+      }
+    },
+    {
+      "card_id": "Add.mk",
+      "kind": "constructor",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "Add"
+      ],
+      "prerequisite_batches": {
+        "Add": 0
+      }
+    },
+    {
+      "card_id": "AddCommMonoid.toAddMonoid",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "AddCommMonoid",
+        "AddMonoid"
+      ],
+      "prerequisite_batches": {
+        "AddCommMonoid": 0,
+        "AddMonoid": 0
+      }
+    },
+    {
+      "card_id": "AddGroup.toSubNegMonoid",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "AddGroup",
+        "SubNegMonoid"
+      ],
+      "prerequisite_batches": {
+        "AddGroup": 0,
+        "SubNegMonoid": 0
+      }
+    },
+    {
+      "card_id": "AddGroupWithOne.toAddMonoidWithOne",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "AddGroupWithOne",
+        "AddMonoidWithOne"
+      ],
+      "prerequisite_batches": {
+        "AddGroupWithOne": 0,
+        "AddMonoidWithOne": 0
+      }
+    },
+    {
+      "card_id": "AddGroupWithOne.toNeg",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "AddGroupWithOne",
+        "Neg"
+      ],
+      "prerequisite_batches": {
+        "AddGroupWithOne": 0,
+        "Neg": 0
+      }
+    },
+    {
+      "card_id": "AddGroupWithOne.toSub",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "AddGroupWithOne",
+        "Sub"
+      ],
+      "prerequisite_batches": {
+        "AddGroupWithOne": 0,
+        "Sub": 0
+      }
+    },
+    {
+      "card_id": "AddGroupWithOne.toZSMul",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "AddGroupWithOne",
+        "ZSMul"
+      ],
+      "prerequisite_batches": {
+        "AddGroupWithOne": 0,
+        "ZSMul": 0
+      }
+    },
+    {
+      "card_id": "AddMonoid.toAdd",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "Add",
+        "AddMonoid"
+      ],
+      "prerequisite_batches": {
+        "Add": 0,
+        "AddMonoid": 0
+      }
+    },
+    {
+      "card_id": "AddMonoid.toZero",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "AddMonoid",
+        "Zero"
+      ],
+      "prerequisite_batches": {
+        "AddMonoid": 0,
+        "Zero": 0
+      }
+    },
+    {
+      "card_id": "AddMonoidWithOne.toAddMonoid",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "AddMonoid",
+        "AddMonoidWithOne"
+      ],
+      "prerequisite_batches": {
+        "AddMonoid": 0,
+        "AddMonoidWithOne": 0
+      }
+    },
+    {
+      "card_id": "AddMonoidWithOne.toNatCast",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "AddMonoidWithOne",
+        "NatCast"
+      ],
+      "prerequisite_batches": {
+        "AddMonoidWithOne": 0,
+        "NatCast": 0
+      }
+    },
+    {
+      "card_id": "Distrib.toMul",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "Distrib",
+        "Mul"
+      ],
+      "prerequisite_batches": {
+        "Distrib": 0,
+        "Mul": 0
+      }
+    },
+    {
+      "card_id": "DistribLattice.toLattice",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "DistribLattice",
+        "Lattice"
+      ],
+      "prerequisite_batches": {
+        "DistribLattice": 0,
+        "Lattice": 0
+      }
+    },
+    {
+      "card_id": "HAdd",
+      "kind": "inductive",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "outParam"
+      ],
+      "prerequisite_batches": {
+        "outParam": 0
+      }
+    },
+    {
+      "card_id": "HMul",
+      "kind": "inductive",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "outParam"
+      ],
+      "prerequisite_batches": {
+        "outParam": 0
+      }
+    },
+    {
+      "card_id": "HSMul",
+      "kind": "inductive",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "outParam"
+      ],
+      "prerequisite_batches": {
+        "outParam": 0
+      }
+    },
+    {
+      "card_id": "HSub",
+      "kind": "inductive",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "outParam"
+      ],
+      "prerequisite_batches": {
+        "outParam": 0
+      }
+    },
+    {
+      "card_id": "Int.negSucc",
+      "kind": "constructor",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "Int",
+        "Nat"
+      ],
+      "prerequisite_batches": {
+        "Int": 0,
+        "Nat": 0
+      }
+    },
+    {
+      "card_id": "Int.ofNat",
+      "kind": "constructor",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "Int",
+        "Nat"
+      ],
+      "prerequisite_batches": {
+        "Int": 0,
+        "Nat": 0
+      }
+    },
+    {
+      "card_id": "IntCast.intCast",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "Int",
+        "IntCast"
+      ],
+      "prerequisite_batches": {
+        "Int": 0,
+        "IntCast": 0
+      }
+    },
+    {
+      "card_id": "IsStrictOrderedRing",
+      "kind": "inductive",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "PartialOrder",
+        "Semiring"
+      ],
+      "prerequisite_batches": {
+        "PartialOrder": 0,
+        "Semiring": 0
+      }
+    },
+    {
+      "card_id": "LE.le",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "LE"
+      ],
+      "prerequisite_batches": {
+        "LE": 0
+      }
+    },
+    {
+      "card_id": "LT.lt",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "LT"
+      ],
+      "prerequisite_batches": {
+        "LT": 0
+      }
+    },
+    {
+      "card_id": "Lattice.inf",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "Lattice"
+      ],
+      "prerequisite_batches": {
+        "Lattice": 0
+      }
+    },
+    {
+      "card_id": "Lattice.toSemilatticeSup",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "Lattice",
+        "SemilatticeSup"
+      ],
+      "prerequisite_batches": {
+        "Lattice": 0,
+        "SemilatticeSup": 0
+      }
+    },
+    {
+      "card_id": "LinearOrder.toMax",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "LinearOrder",
+        "Max"
+      ],
+      "prerequisite_batches": {
+        "LinearOrder": 0,
+        "Max": 0
+      }
+    },
+    {
+      "card_id": "LinearOrder.toMin",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "LinearOrder",
+        "Min"
+      ],
+      "prerequisite_batches": {
+        "LinearOrder": 0,
+        "Min": 0
+      }
+    },
+    {
+      "card_id": "LinearOrder.toPartialOrder",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "LinearOrder",
+        "PartialOrder"
+      ],
+      "prerequisite_batches": {
+        "LinearOrder": 0,
+        "PartialOrder": 0
+      }
+    },
+    {
+      "card_id": "Max.max",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "Max"
+      ],
+      "prerequisite_batches": {
+        "Max": 0
+      }
+    },
+    {
+      "card_id": "Max.mk",
+      "kind": "constructor",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "Max"
+      ],
+      "prerequisite_batches": {
+        "Max": 0
+      }
+    },
+    {
+      "card_id": "Membership",
+      "kind": "inductive",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "outParam"
+      ],
+      "prerequisite_batches": {
+        "outParam": 0
+      }
+    },
+    {
+      "card_id": "Min.min",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "Min"
+      ],
+      "prerequisite_batches": {
+        "Min": 0
+      }
+    },
+    {
+      "card_id": "Min.mk",
+      "kind": "constructor",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "Min"
+      ],
+      "prerequisite_batches": {
+        "Min": 0
+      }
+    },
+    {
+      "card_id": "Monoid.toMul",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "Monoid",
+        "Mul"
+      ],
+      "prerequisite_batches": {
+        "Monoid": 0,
+        "Mul": 0
+      }
+    },
+    {
+      "card_id": "Monoid.toOne",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "Monoid",
+        "One"
+      ],
+      "prerequisite_batches": {
+        "Monoid": 0,
+        "One": 0
+      }
+    },
+    {
+      "card_id": "Mul.mul",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "Mul"
+      ],
+      "prerequisite_batches": {
+        "Mul": 0
+      }
+    },
+    {
+      "card_id": "MulZeroClass.toZero",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "MulZeroClass",
+        "Zero"
+      ],
+      "prerequisite_batches": {
+        "MulZeroClass": 0,
+        "Zero": 0
+      }
+    },
+    {
+      "card_id": "Nat.succ",
+      "kind": "constructor",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "Nat"
+      ],
+      "prerequisite_batches": {
+        "Nat": 0
+      }
+    },
+    {
+      "card_id": "Nat.zero",
+      "kind": "constructor",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "Nat"
+      ],
+      "prerequisite_batches": {
+        "Nat": 0
+      }
+    },
+    {
+      "card_id": "NatCast.mk",
+      "kind": "constructor",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "Nat",
+        "NatCast"
+      ],
+      "prerequisite_batches": {
+        "Nat": 0,
+        "NatCast": 0
+      }
+    },
+    {
+      "card_id": "NatCast.natCast",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "Nat",
+        "NatCast"
+      ],
+      "prerequisite_batches": {
+        "Nat": 0,
+        "NatCast": 0
+      }
+    },
+    {
+      "card_id": "Neg.neg",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "Neg"
+      ],
+      "prerequisite_batches": {
+        "Neg": 0
+      }
+    },
+    {
+      "card_id": "NonAssocSemiring.toNonUnitalNonAssocSemiring",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "NonAssocSemiring",
+        "NonUnitalNonAssocSemiring"
+      ],
+      "prerequisite_batches": {
+        "NonAssocSemiring": 0,
+        "NonUnitalNonAssocSemiring": 0
+      }
+    },
+    {
+      "card_id": "NonUnitalNonAssocSemiring.toAddCommMonoid",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "AddCommMonoid",
+        "NonUnitalNonAssocSemiring"
+      ],
+      "prerequisite_batches": {
+        "AddCommMonoid": 0,
+        "NonUnitalNonAssocSemiring": 0
+      }
+    },
+    {
+      "card_id": "NonUnitalNonAssocSemiring.toMul",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "Mul",
+        "NonUnitalNonAssocSemiring"
+      ],
+      "prerequisite_batches": {
+        "Mul": 0,
+        "NonUnitalNonAssocSemiring": 0
+      }
+    },
+    {
+      "card_id": "OfNat",
+      "kind": "inductive",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "Nat"
+      ],
+      "prerequisite_batches": {
+        "Nat": 0
+      }
+    },
+    {
+      "card_id": "One.one",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "One"
+      ],
+      "prerequisite_batches": {
+        "One": 0
+      }
+    },
+    {
+      "card_id": "PProd.mk",
+      "kind": "constructor",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "PProd"
+      ],
+      "prerequisite_batches": {
+        "PProd": 0
+      }
+    },
+    {
+      "card_id": "PUnit.unit",
+      "kind": "constructor",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "PUnit"
+      ],
+      "prerequisite_batches": {
+        "PUnit": 0
+      }
+    },
+    {
+      "card_id": "PartialOrder.toPreorder",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "PartialOrder",
+        "Preorder"
+      ],
+      "prerequisite_batches": {
+        "PartialOrder": 0,
+        "Preorder": 0
+      }
+    },
+    {
+      "card_id": "Preorder.toLE",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "LE",
+        "Preorder"
+      ],
+      "prerequisite_batches": {
+        "LE": 0,
+        "Preorder": 0
+      }
+    },
+    {
+      "card_id": "Preorder.toLT",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "LT",
+        "Preorder"
+      ],
+      "prerequisite_batches": {
+        "LT": 0,
+        "Preorder": 0
+      }
+    },
+    {
+      "card_id": "Ring.toIntCast",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "IntCast",
+        "Ring"
+      ],
+      "prerequisite_batches": {
+        "IntCast": 0,
+        "Ring": 0
+      }
+    },
+    {
+      "card_id": "Ring.toNeg",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "Neg",
+        "Ring"
+      ],
+      "prerequisite_batches": {
+        "Neg": 0,
+        "Ring": 0
+      }
+    },
+    {
+      "card_id": "Ring.toSemiring",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "Ring",
+        "Semiring"
+      ],
+      "prerequisite_batches": {
+        "Ring": 0,
+        "Semiring": 0
+      }
+    },
+    {
+      "card_id": "Ring.toSub",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "Ring",
+        "Sub"
+      ],
+      "prerequisite_batches": {
+        "Ring": 0,
+        "Sub": 0
+      }
+    },
+    {
+      "card_id": "Ring.toZSMul",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "Ring",
+        "ZSMul"
+      ],
+      "prerequisite_batches": {
+        "Ring": 0,
+        "ZSMul": 0
+      }
+    },
+    {
+      "card_id": "SMul.mk",
+      "kind": "constructor",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "SMul"
+      ],
+      "prerequisite_batches": {
+        "SMul": 0
+      }
+    },
+    {
+      "card_id": "SMul.smul",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "SMul"
+      ],
+      "prerequisite_batches": {
+        "SMul": 0
+      }
+    },
+    {
+      "card_id": "SemilatticeInf.inf",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "SemilatticeInf"
+      ],
+      "prerequisite_batches": {
+        "SemilatticeInf": 0
+      }
+    },
+    {
+      "card_id": "SemilatticeInf.toPartialOrder",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "PartialOrder",
+        "SemilatticeInf"
+      ],
+      "prerequisite_batches": {
+        "PartialOrder": 0,
+        "SemilatticeInf": 0
+      }
+    },
+    {
+      "card_id": "SemilatticeSup.sup",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "SemilatticeSup"
+      ],
+      "prerequisite_batches": {
+        "SemilatticeSup": 0
+      }
+    },
+    {
+      "card_id": "SemilatticeSup.toPartialOrder",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "PartialOrder",
+        "SemilatticeSup"
+      ],
+      "prerequisite_batches": {
+        "PartialOrder": 0,
+        "SemilatticeSup": 0
+      }
+    },
+    {
+      "card_id": "Semiring.toAddCommMonoid",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "AddCommMonoid",
+        "Semiring"
+      ],
+      "prerequisite_batches": {
+        "AddCommMonoid": 0,
+        "Semiring": 0
+      }
+    },
+    {
+      "card_id": "Semiring.toMonoid",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "Monoid",
+        "Semiring"
+      ],
+      "prerequisite_batches": {
+        "Monoid": 0,
+        "Semiring": 0
+      }
+    },
+    {
+      "card_id": "Semiring.toNatCast",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "NatCast",
+        "Semiring"
+      ],
+      "prerequisite_batches": {
+        "NatCast": 0,
+        "Semiring": 0
+      }
+    },
+    {
+      "card_id": "Set.Mem",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "Set"
+      ],
+      "prerequisite_batches": {
+        "Set": 0
+      }
+    },
+    {
+      "card_id": "Sub.sub",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "Sub"
+      ],
+      "prerequisite_batches": {
+        "Sub": 0
+      }
+    },
+    {
+      "card_id": "SubNegMonoid.toAddMonoid",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "AddMonoid",
+        "SubNegMonoid"
+      ],
+      "prerequisite_batches": {
+        "AddMonoid": 0,
+        "SubNegMonoid": 0
+      }
+    },
+    {
+      "card_id": "SubNegMonoid.toNeg",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "Neg",
+        "SubNegMonoid"
+      ],
+      "prerequisite_batches": {
+        "Neg": 0,
+        "SubNegMonoid": 0
+      }
+    },
+    {
+      "card_id": "SubNegMonoid.toSub",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "Sub",
+        "SubNegMonoid"
+      ],
+      "prerequisite_batches": {
+        "Sub": 0,
+        "SubNegMonoid": 0
+      }
+    },
+    {
+      "card_id": "ZSMul.zsmul",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "Int",
+        "ZSMul"
+      ],
+      "prerequisite_batches": {
+        "Int": 0,
+        "ZSMul": 0
+      }
+    },
+    {
+      "card_id": "Zero.zero",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 12,
+      "prerequisites": [
+        "Zero"
+      ],
+      "prerequisite_batches": {
+        "Zero": 0
+      }
+    },
+    {
+      "card_id": "HAdd.hAdd",
+      "kind": "definition",
+      "batch_index": 2,
+      "batch_count": 12,
+      "prerequisites": [
+        "HAdd",
+        "outParam"
+      ],
+      "prerequisite_batches": {
+        "HAdd": 1,
+        "outParam": 0
+      }
+    },
+    {
+      "card_id": "HAdd.mk",
+      "kind": "constructor",
+      "batch_index": 2,
+      "batch_count": 12,
+      "prerequisites": [
+        "HAdd",
+        "outParam"
+      ],
+      "prerequisite_batches": {
+        "HAdd": 1,
+        "outParam": 0
+      }
+    },
+    {
+      "card_id": "HMul.hMul",
+      "kind": "definition",
+      "batch_index": 2,
+      "batch_count": 12,
+      "prerequisites": [
+        "HMul",
+        "outParam"
+      ],
+      "prerequisite_batches": {
+        "HMul": 1,
+        "outParam": 0
+      }
+    },
+    {
+      "card_id": "HMul.mk",
+      "kind": "constructor",
+      "batch_index": 2,
+      "batch_count": 12,
+      "prerequisites": [
+        "HMul",
+        "outParam"
+      ],
+      "prerequisite_batches": {
+        "HMul": 1,
+        "outParam": 0
+      }
+    },
+    {
+      "card_id": "HSMul.hSMul",
+      "kind": "definition",
+      "batch_index": 2,
+      "batch_count": 12,
+      "prerequisites": [
+        "HSMul",
+        "outParam"
+      ],
+      "prerequisite_batches": {
+        "HSMul": 1,
+        "outParam": 0
+      }
+    },
+    {
+      "card_id": "HSMul.mk",
+      "kind": "constructor",
+      "batch_index": 2,
+      "batch_count": 12,
+      "prerequisites": [
+        "HSMul",
+        "outParam"
+      ],
+      "prerequisite_batches": {
+        "HSMul": 1,
+        "outParam": 0
+      }
+    },
+    {
+      "card_id": "HSub.hSub",
+      "kind": "definition",
+      "batch_index": 2,
+      "batch_count": 12,
+      "prerequisites": [
+        "HSub",
+        "outParam"
+      ],
+      "prerequisite_batches": {
+        "HSub": 1,
+        "outParam": 0
+      }
+    },
+    {
+      "card_id": "HSub.mk",
+      "kind": "constructor",
+      "batch_index": 2,
+      "batch_count": 12,
+      "prerequisites": [
+        "HSub",
+        "outParam"
+      ],
+      "prerequisite_batches": {
+        "HSub": 1,
+        "outParam": 0
+      }
+    },
+    {
+      "card_id": "Lattice.inf_le_left",
+      "kind": "theorem",
+      "batch_index": 2,
+      "batch_count": 12,
+      "prerequisites": [
+        "LE.le",
+        "Lattice",
+        "Lattice.inf",
+        "Lattice.toSemilatticeSup",
+        "PartialOrder.toPreorder",
+        "Preorder.toLE",
+        "SemilatticeSup.toPartialOrder"
+      ],
+      "prerequisite_batches": {
+        "LE.le": 1,
+        "Lattice": 0,
+        "Lattice.inf": 1,
+        "Lattice.toSemilatticeSup": 1,
+        "PartialOrder.toPreorder": 1,
+        "Preorder.toLE": 1,
+        "SemilatticeSup.toPartialOrder": 1
+      }
+    },
+    {
+      "card_id": "Lattice.inf_le_right",
+      "kind": "theorem",
+      "batch_index": 2,
+      "batch_count": 12,
+      "prerequisites": [
+        "LE.le",
+        "Lattice",
+        "Lattice.inf",
+        "Lattice.toSemilatticeSup",
+        "PartialOrder.toPreorder",
+        "Preorder.toLE",
+        "SemilatticeSup.toPartialOrder"
+      ],
+      "prerequisite_batches": {
+        "LE.le": 1,
+        "Lattice": 0,
+        "Lattice.inf": 1,
+        "Lattice.toSemilatticeSup": 1,
+        "PartialOrder.toPreorder": 1,
+        "Preorder.toLE": 1,
+        "SemilatticeSup.toPartialOrder": 1
+      }
+    },
+    {
+      "card_id": "Lattice.le_inf",
+      "kind": "theorem",
+      "batch_index": 2,
+      "batch_count": 12,
+      "prerequisites": [
+        "LE.le",
+        "Lattice",
+        "Lattice.inf",
+        "Lattice.toSemilatticeSup",
+        "PartialOrder.toPreorder",
+        "Preorder.toLE",
+        "SemilatticeSup.toPartialOrder"
+      ],
+      "prerequisite_batches": {
+        "LE.le": 1,
+        "Lattice": 0,
+        "Lattice.inf": 1,
+        "Lattice.toSemilatticeSup": 1,
+        "PartialOrder.toPreorder": 1,
+        "Preorder.toLE": 1,
+        "SemilatticeSup.toPartialOrder": 1
+      }
+    },
+    {
+      "card_id": "Lattice.mk",
+      "kind": "constructor",
+      "batch_index": 2,
+      "batch_count": 12,
+      "prerequisites": [
+        "LE.le",
+        "Lattice",
+        "PartialOrder.toPreorder",
+        "Preorder.toLE",
+        "SemilatticeSup",
+        "SemilatticeSup.toPartialOrder"
+      ],
+      "prerequisite_batches": {
+        "LE.le": 1,
+        "Lattice": 0,
+        "PartialOrder.toPreorder": 1,
+        "Preorder.toLE": 1,
+        "SemilatticeSup": 0,
+        "SemilatticeSup.toPartialOrder": 1
+      }
+    },
+    {
+      "card_id": "Membership.mem",
+      "kind": "definition",
+      "batch_index": 2,
+      "batch_count": 12,
+      "prerequisites": [
+        "Membership",
+        "outParam"
+      ],
+      "prerequisite_batches": {
+        "Membership": 1,
+        "outParam": 0
+      }
+    },
+    {
+      "card_id": "Membership.mk",
+      "kind": "constructor",
+      "batch_index": 2,
+      "batch_count": 12,
+      "prerequisites": [
+        "Membership",
+        "outParam"
+      ],
+      "prerequisite_batches": {
+        "Membership": 1,
+        "outParam": 0
+      }
+    },
+    {
+      "card_id": "Nat.cast",
+      "kind": "definition",
+      "batch_index": 2,
+      "batch_count": 12,
+      "prerequisites": [
+        "Nat",
+        "NatCast",
+        "NatCast.natCast"
+      ],
+      "prerequisite_batches": {
+        "Nat": 0,
+        "NatCast": 0,
+        "NatCast.natCast": 1
+      }
+    },
+    {
+      "card_id": "Nat.rec",
+      "kind": "recursor",
+      "batch_index": 2,
+      "batch_count": 12,
+      "prerequisites": [
+        "Nat",
+        "Nat.succ",
+        "Nat.zero"
+      ],
+      "prerequisite_batches": {
+        "Nat": 0,
+        "Nat.succ": 1,
+        "Nat.zero": 1
+      }
+    },
+    {
+      "card_id": "OfNat.mk",
+      "kind": "constructor",
+      "batch_index": 2,
+      "batch_count": 12,
+      "prerequisites": [
+        "Nat",
+        "OfNat"
+      ],
+      "prerequisite_batches": {
+        "Nat": 0,
+        "OfNat": 1
+      }
+    },
+    {
+      "card_id": "OfNat.ofNat",
+      "kind": "definition",
+      "batch_index": 2,
+      "batch_count": 12,
+      "prerequisites": [
+        "Nat",
+        "OfNat"
+      ],
+      "prerequisite_batches": {
+        "Nat": 0,
+        "OfNat": 1
+      }
+    },
+    {
+      "card_id": "SemilatticeInf.mk",
+      "kind": "constructor",
+      "batch_index": 2,
+      "batch_count": 12,
+      "prerequisites": [
+        "LE.le",
+        "PartialOrder",
+        "PartialOrder.toPreorder",
+        "Preorder.toLE",
+        "SemilatticeInf"
+      ],
+      "prerequisite_batches": {
+        "LE.le": 1,
+        "PartialOrder": 0,
+        "PartialOrder.toPreorder": 1,
+        "Preorder.toLE": 1,
+        "SemilatticeInf": 0
+      }
+    },
+    {
+      "card_id": "SemilatticeInf.toMin",
+      "kind": "definition",
+      "batch_index": 2,
+      "batch_count": 12,
+      "prerequisites": [
+        "Min",
+        "Min.mk",
+        "SemilatticeInf",
+        "SemilatticeInf.inf"
+      ],
+      "prerequisite_batches": {
+        "Min": 0,
+        "Min.mk": 1,
+        "SemilatticeInf": 0,
+        "SemilatticeInf.inf": 1
+      }
+    },
+    {
+      "card_id": "SemilatticeSup.mk",
+      "kind": "constructor",
+      "batch_index": 2,
+      "batch_count": 12,
+      "prerequisites": [
+        "LE.le",
+        "PartialOrder",
+        "PartialOrder.toPreorder",
+        "Preorder.toLE",
+        "SemilatticeSup"
+      ],
+      "prerequisite_batches": {
+        "LE.le": 1,
+        "PartialOrder": 0,
+        "PartialOrder.toPreorder": 1,
+        "Preorder.toLE": 1,
+        "SemilatticeSup": 0
+      }
+    },
+    {
+      "card_id": "SemilatticeSup.toMax",
+      "kind": "definition",
+      "batch_index": 2,
+      "batch_count": 12,
+      "prerequisites": [
+        "Max",
+        "Max.mk",
+        "SemilatticeSup",
+        "SemilatticeSup.sup"
+      ],
+      "prerequisite_batches": {
+        "Max": 0,
+        "Max.mk": 1,
+        "SemilatticeSup": 0,
+        "SemilatticeSup.sup": 1
+      }
+    },
+    {
+      "card_id": "ZSMul.toSMul",
+      "kind": "definition",
+      "batch_index": 2,
+      "batch_count": 12,
+      "prerequisites": [
+        "Int",
+        "SMul",
+        "SMul.mk",
+        "ZSMul",
+        "ZSMul.zsmul"
+      ],
+      "prerequisite_batches": {
+        "Int": 0,
+        "SMul": 0,
+        "SMul.mk": 1,
+        "ZSMul": 0,
+        "ZSMul.zsmul": 1
+      }
+    },
+    {
+      "card_id": "instNatCastInt",
+      "kind": "definition",
+      "batch_index": 2,
+      "batch_count": 12,
+      "prerequisites": [
+        "Int",
+        "Int.ofNat",
+        "Nat",
+        "NatCast",
+        "NatCast.mk"
+      ],
+      "prerequisite_batches": {
+        "Int": 0,
+        "Int.ofNat": 1,
+        "Nat": 0,
+        "NatCast": 0,
+        "NatCast.mk": 1
+      }
+    },
+    {
+      "card_id": "le_max_left",
+      "kind": "theorem",
+      "batch_index": 2,
+      "batch_count": 12,
+      "prerequisites": [
+        "LE.le",
+        "LinearOrder",
+        "LinearOrder.toMax",
+        "LinearOrder.toPartialOrder",
+        "Max.max",
+        "PartialOrder.toPreorder",
+        "Preorder.toLE"
+      ],
+      "prerequisite_batches": {
+        "LE.le": 1,
+        "LinearOrder": 0,
+        "LinearOrder.toMax": 1,
+        "LinearOrder.toPartialOrder": 1,
+        "Max.max": 1,
+        "PartialOrder.toPreorder": 1,
+        "Preorder.toLE": 1
+      }
+    },
+    {
+      "card_id": "le_max_right",
+      "kind": "theorem",
+      "batch_index": 2,
+      "batch_count": 12,
+      "prerequisites": [
+        "LE.le",
+        "LinearOrder",
+        "LinearOrder.toMax",
+        "LinearOrder.toPartialOrder",
+        "Max.max",
+        "PartialOrder.toPreorder",
+        "Preorder.toLE"
+      ],
+      "prerequisite_batches": {
+        "LE.le": 1,
+        "LinearOrder": 0,
+        "LinearOrder.toMax": 1,
+        "LinearOrder.toPartialOrder": 1,
+        "Max.max": 1,
+        "PartialOrder.toPreorder": 1,
+        "Preorder.toLE": 1
+      }
+    },
+    {
+      "card_id": "le_min",
+      "kind": "theorem",
+      "batch_index": 2,
+      "batch_count": 12,
+      "prerequisites": [
+        "LE.le",
+        "LinearOrder",
+        "LinearOrder.toMin",
+        "LinearOrder.toPartialOrder",
+        "Min.min",
+        "PartialOrder.toPreorder",
+        "Preorder.toLE"
+      ],
+      "prerequisite_batches": {
+        "LE.le": 1,
+        "LinearOrder": 0,
+        "LinearOrder.toMin": 1,
+        "LinearOrder.toPartialOrder": 1,
+        "Min.min": 1,
+        "PartialOrder.toPreorder": 1,
+        "Preorder.toLE": 1
+      }
+    },
+    {
+      "card_id": "max_le",
+      "kind": "theorem",
+      "batch_index": 2,
+      "batch_count": 12,
+      "prerequisites": [
+        "LE.le",
+        "LinearOrder",
+        "LinearOrder.toMax",
+        "LinearOrder.toPartialOrder",
+        "Max.max",
+        "PartialOrder.toPreorder",
+        "Preorder.toLE"
+      ],
+      "prerequisite_batches": {
+        "LE.le": 1,
+        "LinearOrder": 0,
+        "LinearOrder.toMax": 1,
+        "LinearOrder.toPartialOrder": 1,
+        "Max.max": 1,
+        "PartialOrder.toPreorder": 1,
+        "Preorder.toLE": 1
+      }
+    },
+    {
+      "card_id": "min_le_left",
+      "kind": "theorem",
+      "batch_index": 2,
+      "batch_count": 12,
+      "prerequisites": [
+        "LE.le",
+        "LinearOrder",
+        "LinearOrder.toMin",
+        "LinearOrder.toPartialOrder",
+        "Min.min",
+        "PartialOrder.toPreorder",
+        "Preorder.toLE"
+      ],
+      "prerequisite_batches": {
+        "LE.le": 1,
+        "LinearOrder": 0,
+        "LinearOrder.toMin": 1,
+        "LinearOrder.toPartialOrder": 1,
+        "Min.min": 1,
+        "PartialOrder.toPreorder": 1,
+        "Preorder.toLE": 1
+      }
+    },
+    {
+      "card_id": "min_le_right",
+      "kind": "theorem",
+      "batch_index": 2,
+      "batch_count": 12,
+      "prerequisites": [
+        "LE.le",
+        "LinearOrder",
+        "LinearOrder.toMin",
+        "LinearOrder.toPartialOrder",
+        "Min.min",
+        "PartialOrder.toPreorder",
+        "Preorder.toLE"
+      ],
+      "prerequisite_batches": {
+        "LE.le": 1,
+        "LinearOrder": 0,
+        "LinearOrder.toMin": 1,
+        "LinearOrder.toPartialOrder": 1,
+        "Min.min": 1,
+        "PartialOrder.toPreorder": 1,
+        "Preorder.toLE": 1
+      }
+    },
+    {
+      "card_id": "DistribLattice.mk",
+      "kind": "constructor",
+      "batch_index": 3,
+      "batch_count": 12,
+      "prerequisites": [
+        "DistribLattice",
+        "LE.le",
+        "Lattice",
+        "Lattice.inf",
+        "Lattice.inf_le_left",
+        "Lattice.inf_le_right",
+        "Lattice.le_inf",
+        "Lattice.toSemilatticeSup",
+        "Max.max",
+        "Min.min",
+        "PartialOrder.toPreorder",
+        "Preorder.toLE",
+        "SemilatticeInf.mk",
+        "SemilatticeInf.toMin",
+        "SemilatticeSup.toMax",
+        "SemilatticeSup.toPartialOrder"
+      ],
+      "prerequisite_batches": {
+        "DistribLattice": 0,
+        "LE.le": 1,
+        "Lattice": 0,
+        "Lattice.inf": 1,
+        "Lattice.inf_le_left": 2,
+        "Lattice.inf_le_right": 2,
+        "Lattice.le_inf": 2,
+        "Lattice.toSemilatticeSup": 1,
+        "Max.max": 1,
+        "Min.min": 1,
+        "PartialOrder.toPreorder": 1,
+        "Preorder.toLE": 1,
+        "SemilatticeInf.mk": 2,
+        "SemilatticeInf.toMin": 2,
+        "SemilatticeSup.toMax": 2,
+        "SemilatticeSup.toPartialOrder": 1
+      }
+    },
+    {
+      "card_id": "Lattice.toSemilatticeInf",
+      "kind": "definition",
+      "batch_index": 3,
+      "batch_count": 12,
+      "prerequisites": [
+        "Lattice",
+        "Lattice.inf",
+        "Lattice.inf_le_left",
+        "Lattice.inf_le_right",
+        "Lattice.le_inf",
+        "Lattice.toSemilatticeSup",
+        "SemilatticeInf",
+        "SemilatticeInf.mk",
+        "SemilatticeSup.toPartialOrder"
+      ],
+      "prerequisite_batches": {
+        "Lattice": 0,
+        "Lattice.inf": 1,
+        "Lattice.inf_le_left": 2,
+        "Lattice.inf_le_right": 2,
+        "Lattice.le_inf": 2,
+        "Lattice.toSemilatticeSup": 1,
+        "SemilatticeInf": 0,
+        "SemilatticeInf.mk": 2,
+        "SemilatticeSup.toPartialOrder": 1
+      }
+    },
+    {
+      "card_id": "LinearOrder.toLattice",
+      "kind": "definition",
+      "batch_index": 3,
+      "batch_count": 12,
+      "prerequisites": [
+        "Lattice",
+        "Lattice.mk",
+        "LinearOrder",
+        "LinearOrder.toMax",
+        "LinearOrder.toMin",
+        "LinearOrder.toPartialOrder",
+        "Max.max",
+        "Min.min",
+        "SemilatticeSup.mk",
+        "le_max_left",
+        "le_max_right",
+        "le_min",
+        "max_le",
+        "min_le_left",
+        "min_le_right"
+      ],
+      "prerequisite_batches": {
+        "Lattice": 0,
+        "Lattice.mk": 2,
+        "LinearOrder": 0,
+        "LinearOrder.toMax": 1,
+        "LinearOrder.toMin": 1,
+        "LinearOrder.toPartialOrder": 1,
+        "Max.max": 1,
+        "Min.min": 1,
+        "SemilatticeSup.mk": 2,
+        "le_max_left": 2,
+        "le_max_right": 2,
+        "le_min": 2,
+        "max_le": 2,
+        "min_le_left": 2,
+        "min_le_right": 2
+      }
+    },
+    {
+      "card_id": "Nat.below",
+      "kind": "definition",
+      "batch_index": 3,
+      "batch_count": 12,
+      "prerequisites": [
+        "Nat",
+        "Nat.rec",
+        "PProd",
+        "PUnit"
+      ],
+      "prerequisite_batches": {
+        "Nat": 0,
+        "Nat.rec": 2,
+        "PProd": 0,
+        "PUnit": 0
+      }
+    },
+    {
+      "card_id": "One.toOfNat1",
+      "kind": "definition",
+      "batch_index": 3,
+      "batch_count": 12,
+      "prerequisites": [
+        "OfNat",
+        "OfNat.mk",
+        "One",
+        "One.one"
+      ],
+      "prerequisite_batches": {
+        "OfNat": 1,
+        "OfNat.mk": 2,
+        "One": 0,
+        "One.one": 1
+      }
+    },
+    {
+      "card_id": "Ring.intCast_ofNat",
+      "kind": "theorem",
+      "batch_index": 3,
+      "batch_count": 12,
+      "prerequisites": [
+        "Eq",
+        "Int",
+        "IntCast.intCast",
+        "Nat",
+        "Nat.cast",
+        "Ring",
+        "Ring.toIntCast",
+        "Ring.toSemiring",
+        "Semiring.toNatCast",
+        "instNatCastInt"
+      ],
+      "prerequisite_batches": {
+        "Eq": 0,
+        "Int": 0,
+        "IntCast.intCast": 1,
+        "Nat": 0,
+        "Nat.cast": 2,
+        "Ring": 0,
+        "Ring.toIntCast": 1,
+        "Ring.toSemiring": 1,
+        "Semiring.toNatCast": 1,
+        "instNatCastInt": 2
+      }
+    },
+    {
+      "card_id": "Set.instMembership",
+      "kind": "definition",
+      "batch_index": 3,
+      "batch_count": 12,
+      "prerequisites": [
+        "Membership",
+        "Membership.mk",
+        "Set",
+        "Set.Mem"
+      ],
+      "prerequisite_batches": {
+        "Membership": 1,
+        "Membership.mk": 2,
+        "Set": 0,
+        "Set.Mem": 1
+      }
+    },
+    {
+      "card_id": "Zero.toOfNat0",
+      "kind": "definition",
+      "batch_index": 3,
+      "batch_count": 12,
+      "prerequisites": [
+        "OfNat",
+        "OfNat.mk",
+        "Zero",
+        "Zero.zero"
+      ],
+      "prerequisite_batches": {
+        "OfNat": 1,
+        "OfNat.mk": 2,
+        "Zero": 0,
+        "Zero.zero": 1
+      }
+    },
+    {
+      "card_id": "instHAdd",
+      "kind": "definition",
+      "batch_index": 3,
+      "batch_count": 12,
+      "prerequisites": [
+        "Add",
+        "Add.add",
+        "HAdd",
+        "HAdd.mk"
+      ],
+      "prerequisite_batches": {
+        "Add": 0,
+        "Add.add": 1,
+        "HAdd": 1,
+        "HAdd.mk": 2
+      }
+    },
+    {
+      "card_id": "instHMul",
+      "kind": "definition",
+      "batch_index": 3,
+      "batch_count": 12,
+      "prerequisites": [
+        "HMul",
+        "HMul.mk",
+        "Mul",
+        "Mul.mul"
+      ],
+      "prerequisite_batches": {
+        "HMul": 1,
+        "HMul.mk": 2,
+        "Mul": 0,
+        "Mul.mul": 1
+      }
+    },
+    {
+      "card_id": "instHSMul",
+      "kind": "definition",
+      "batch_index": 3,
+      "batch_count": 12,
+      "prerequisites": [
+        "HSMul",
+        "HSMul.mk",
+        "SMul",
+        "SMul.smul"
+      ],
+      "prerequisite_batches": {
+        "HSMul": 1,
+        "HSMul.mk": 2,
+        "SMul": 0,
+        "SMul.smul": 1
+      }
+    },
+    {
+      "card_id": "instHSub",
+      "kind": "definition",
+      "batch_index": 3,
+      "batch_count": 12,
+      "prerequisites": [
+        "HSub",
+        "HSub.mk",
+        "Sub",
+        "Sub.sub"
+      ],
+      "prerequisite_batches": {
+        "HSub": 1,
+        "HSub.mk": 2,
+        "Sub": 0,
+        "Sub.sub": 1
+      }
+    },
+    {
+      "card_id": "instOfNat",
+      "kind": "definition",
+      "batch_index": 3,
+      "batch_count": 12,
+      "prerequisites": [
+        "Int",
+        "Int.ofNat",
+        "Nat",
+        "OfNat",
+        "OfNat.mk"
+      ],
+      "prerequisite_batches": {
+        "Int": 0,
+        "Int.ofNat": 1,
+        "Nat": 0,
+        "OfNat": 1,
+        "OfNat.mk": 2
+      }
+    },
+    {
+      "card_id": "instOfNatNat",
+      "kind": "definition",
+      "batch_index": 3,
+      "batch_count": 12,
+      "prerequisites": [
+        "Nat",
+        "OfNat",
+        "OfNat.mk"
+      ],
+      "prerequisite_batches": {
+        "Nat": 0,
+        "OfNat": 1,
+        "OfNat.mk": 2
+      }
+    },
+    {
+      "card_id": "AddGroup.mk",
+      "kind": "constructor",
+      "batch_index": 4,
+      "batch_count": 12,
+      "prerequisites": [
+        "AddGroup",
+        "AddMonoid.toAdd",
+        "AddMonoid.toZero",
+        "Eq",
+        "HAdd.hAdd",
+        "Neg.neg",
+        "OfNat.ofNat",
+        "SubNegMonoid",
+        "SubNegMonoid.toAddMonoid",
+        "SubNegMonoid.toNeg",
+        "Zero.toOfNat0",
+        "instHAdd"
+      ],
+      "prerequisite_batches": {
+        "AddGroup": 0,
+        "AddMonoid.toAdd": 1,
+        "AddMonoid.toZero": 1,
+        "Eq": 0,
+        "HAdd.hAdd": 2,
+        "Neg.neg": 1,
+        "OfNat.ofNat": 2,
+        "SubNegMonoid": 0,
+        "SubNegMonoid.toAddMonoid": 1,
+        "SubNegMonoid.toNeg": 1,
+        "Zero.toOfNat0": 3,
+        "instHAdd": 3
+      }
+    },
+    {
+      "card_id": "AddGroupWithOne.neg_add_cancel",
+      "kind": "theorem",
+      "batch_index": 4,
+      "batch_count": 12,
+      "prerequisites": [
+        "AddGroupWithOne",
+        "AddGroupWithOne.toAddMonoidWithOne",
+        "AddGroupWithOne.toNeg",
+        "AddMonoid.toAdd",
+        "AddMonoid.toZero",
+        "AddMonoidWithOne.toAddMonoid",
+        "Eq",
+        "HAdd.hAdd",
+        "Neg.neg",
+        "OfNat.ofNat",
+        "Zero.toOfNat0",
+        "instHAdd"
+      ],
+      "prerequisite_batches": {
+        "AddGroupWithOne": 0,
+        "AddGroupWithOne.toAddMonoidWithOne": 1,
+        "AddGroupWithOne.toNeg": 1,
+        "AddMonoid.toAdd": 1,
+        "AddMonoid.toZero": 1,
+        "AddMonoidWithOne.toAddMonoid": 1,
+        "Eq": 0,
+        "HAdd.hAdd": 2,
+        "Neg.neg": 1,
+        "OfNat.ofNat": 2,
+        "Zero.toOfNat0": 3,
+        "instHAdd": 3
+      }
+    },
+    {
+      "card_id": "AddGroupWithOne.sub_eq_add_neg",
+      "kind": "theorem",
+      "batch_index": 4,
+      "batch_count": 12,
+      "prerequisites": [
+        "AddGroupWithOne",
+        "AddGroupWithOne.toAddMonoidWithOne",
+        "AddGroupWithOne.toNeg",
+        "AddGroupWithOne.toSub",
+        "AddMonoid.toAdd",
+        "AddMonoidWithOne.toAddMonoid",
+        "Eq",
+        "HAdd.hAdd",
+        "HSub.hSub",
+        "Neg.neg",
+        "instHAdd",
+        "instHSub"
+      ],
+      "prerequisite_batches": {
+        "AddGroupWithOne": 0,
+        "AddGroupWithOne.toAddMonoidWithOne": 1,
+        "AddGroupWithOne.toNeg": 1,
+        "AddGroupWithOne.toSub": 1,
+        "AddMonoid.toAdd": 1,
+        "AddMonoidWithOne.toAddMonoid": 1,
+        "Eq": 0,
+        "HAdd.hAdd": 2,
+        "HSub.hSub": 2,
+        "Neg.neg": 1,
+        "instHAdd": 3,
+        "instHSub": 3
+      }
+    },
+    {
+      "card_id": "AddGroupWithOne.zsmul_neg'",
+      "kind": "theorem",
+      "batch_index": 4,
+      "batch_count": 12,
+      "prerequisites": [
+        "AddGroupWithOne",
+        "AddGroupWithOne.toNeg",
+        "AddGroupWithOne.toZSMul",
+        "Eq",
+        "HSMul.hSMul",
+        "Int",
+        "Int.negSucc",
+        "Nat",
+        "Nat.cast",
+        "Nat.succ",
+        "Neg.neg",
+        "ZSMul.toSMul",
+        "instHSMul",
+        "instNatCastInt"
+      ],
+      "prerequisite_batches": {
+        "AddGroupWithOne": 0,
+        "AddGroupWithOne.toNeg": 1,
+        "AddGroupWithOne.toZSMul": 1,
+        "Eq": 0,
+        "HSMul.hSMul": 2,
+        "Int": 0,
+        "Int.negSucc": 1,
+        "Nat": 0,
+        "Nat.cast": 2,
+        "Nat.succ": 1,
+        "Neg.neg": 1,
+        "ZSMul.toSMul": 2,
+        "instHSMul": 3,
+        "instNatCastInt": 2
+      }
+    },
+    {
+      "card_id": "AddGroupWithOne.zsmul_succ'",
+      "kind": "theorem",
+      "batch_index": 4,
+      "batch_count": 12,
+      "prerequisites": [
+        "AddGroupWithOne",
+        "AddGroupWithOne.toAddMonoidWithOne",
+        "AddGroupWithOne.toZSMul",
+        "AddMonoid.toAdd",
+        "AddMonoidWithOne.toAddMonoid",
+        "Eq",
+        "HAdd.hAdd",
+        "HSMul.hSMul",
+        "Int",
+        "Nat",
+        "Nat.cast",
+        "Nat.succ",
+        "ZSMul.toSMul",
+        "instHAdd",
+        "instHSMul",
+        "instNatCastInt"
+      ],
+      "prerequisite_batches": {
+        "AddGroupWithOne": 0,
+        "AddGroupWithOne.toAddMonoidWithOne": 1,
+        "AddGroupWithOne.toZSMul": 1,
+        "AddMonoid.toAdd": 1,
+        "AddMonoidWithOne.toAddMonoid": 1,
+        "Eq": 0,
+        "HAdd.hAdd": 2,
+        "HSMul.hSMul": 2,
+        "Int": 0,
+        "Nat": 0,
+        "Nat.cast": 2,
+        "Nat.succ": 1,
+        "ZSMul.toSMul": 2,
+        "instHAdd": 3,
+        "instHSMul": 3,
+        "instNatCastInt": 2
+      }
+    },
+    {
+      "card_id": "AddGroupWithOne.zsmul_zero'",
+      "kind": "theorem",
+      "batch_index": 4,
+      "batch_count": 12,
+      "prerequisites": [
+        "AddGroupWithOne",
+        "AddGroupWithOne.toAddMonoidWithOne",
+        "AddGroupWithOne.toZSMul",
+        "AddMonoid.toZero",
+        "AddMonoidWithOne.toAddMonoid",
+        "Eq",
+        "HSMul.hSMul",
+        "Int",
+        "OfNat.ofNat",
+        "ZSMul.toSMul",
+        "Zero.toOfNat0",
+        "instHSMul",
+        "instOfNat"
+      ],
+      "prerequisite_batches": {
+        "AddGroupWithOne": 0,
+        "AddGroupWithOne.toAddMonoidWithOne": 1,
+        "AddGroupWithOne.toZSMul": 1,
+        "AddMonoid.toZero": 1,
+        "AddMonoidWithOne.toAddMonoid": 1,
+        "Eq": 0,
+        "HSMul.hSMul": 2,
+        "Int": 0,
+        "OfNat.ofNat": 2,
+        "ZSMul.toSMul": 2,
+        "Zero.toOfNat0": 3,
+        "instHSMul": 3,
+        "instOfNat": 3
+      }
+    },
+    {
+      "card_id": "Distrib.mk",
+      "kind": "constructor",
+      "batch_index": 4,
+      "batch_count": 12,
+      "prerequisites": [
+        "Add",
+        "Distrib",
+        "Eq",
+        "HAdd.hAdd",
+        "HMul.hMul",
+        "Mul",
+        "instHAdd",
+        "instHMul"
+      ],
+      "prerequisite_batches": {
+        "Add": 0,
+        "Distrib": 0,
+        "Eq": 0,
+        "HAdd.hAdd": 2,
+        "HMul.hMul": 2,
+        "Mul": 0,
+        "instHAdd": 3,
+        "instHMul": 3
+      }
+    },
+    {
+      "card_id": "Monoid.mul_one",
+      "kind": "theorem",
+      "batch_index": 4,
+      "batch_count": 12,
+      "prerequisites": [
+        "Eq",
+        "HMul.hMul",
+        "Monoid",
+        "Monoid.toMul",
+        "Monoid.toOne",
+        "OfNat.ofNat",
+        "One.toOfNat1",
+        "instHMul"
+      ],
+      "prerequisite_batches": {
+        "Eq": 0,
+        "HMul.hMul": 2,
+        "Monoid": 0,
+        "Monoid.toMul": 1,
+        "Monoid.toOne": 1,
+        "OfNat.ofNat": 2,
+        "One.toOfNat1": 3,
+        "instHMul": 3
+      }
+    },
+    {
+      "card_id": "Monoid.one_mul",
+      "kind": "theorem",
+      "batch_index": 4,
+      "batch_count": 12,
+      "prerequisites": [
+        "Eq",
+        "HMul.hMul",
+        "Monoid",
+        "Monoid.toMul",
+        "Monoid.toOne",
+        "OfNat.ofNat",
+        "One.toOfNat1",
+        "instHMul"
+      ],
+      "prerequisite_batches": {
+        "Eq": 0,
+        "HMul.hMul": 2,
+        "Monoid": 0,
+        "Monoid.toMul": 1,
+        "Monoid.toOne": 1,
+        "OfNat.ofNat": 2,
+        "One.toOfNat1": 3,
+        "instHMul": 3
+      }
+    },
+    {
+      "card_id": "MonovaryOn",
+      "kind": "definition",
+      "batch_index": 4,
+      "batch_count": 12,
+      "prerequisites": [
+        "LE.le",
+        "LT.lt",
+        "Membership.mem",
+        "Preorder",
+        "Preorder.toLE",
+        "Preorder.toLT",
+        "Set",
+        "Set.instMembership"
+      ],
+      "prerequisite_batches": {
+        "LE.le": 1,
+        "LT.lt": 1,
+        "Membership.mem": 2,
+        "Preorder": 0,
+        "Preorder.toLE": 1,
+        "Preorder.toLT": 1,
+        "Set": 0,
+        "Set.instMembership": 3
+      }
+    },
+    {
+      "card_id": "MulZeroClass.mk",
+      "kind": "constructor",
+      "batch_index": 4,
+      "batch_count": 12,
+      "prerequisites": [
+        "Eq",
+        "HMul.hMul",
+        "Mul",
+        "MulZeroClass",
+        "OfNat.ofNat",
+        "Zero",
+        "Zero.toOfNat0",
+        "instHMul"
+      ],
+      "prerequisite_batches": {
+        "Eq": 0,
+        "HMul.hMul": 2,
+        "Mul": 0,
+        "MulZeroClass": 0,
+        "OfNat.ofNat": 2,
+        "Zero": 0,
+        "Zero.toOfNat0": 3,
+        "instHMul": 3
+      }
+    },
+    {
+      "card_id": "Nat.brecOn.go",
+      "kind": "definition",
+      "batch_index": 4,
+      "batch_count": 12,
+      "prerequisites": [
+        "Nat",
+        "Nat.below",
+        "Nat.rec",
+        "Nat.succ",
+        "Nat.zero",
+        "PProd",
+        "PProd.mk",
+        "PUnit",
+        "PUnit.unit"
+      ],
+      "prerequisite_batches": {
+        "Nat": 0,
+        "Nat.below": 3,
+        "Nat.rec": 2,
+        "Nat.succ": 1,
+        "Nat.zero": 1,
+        "PProd": 0,
+        "PProd.mk": 1,
+        "PUnit": 0,
+        "PUnit.unit": 1
+      }
+    },
+    {
+      "card_id": "NonUnitalNonAssocSemiring.left_distrib",
+      "kind": "theorem",
+      "batch_index": 4,
+      "batch_count": 12,
+      "prerequisites": [
+        "AddCommMonoid.toAddMonoid",
+        "AddMonoid.toAdd",
+        "Eq",
+        "HAdd.hAdd",
+        "HMul.hMul",
+        "NonUnitalNonAssocSemiring",
+        "NonUnitalNonAssocSemiring.toAddCommMonoid",
+        "NonUnitalNonAssocSemiring.toMul",
+        "instHAdd",
+        "instHMul"
+      ],
+      "prerequisite_batches": {
+        "AddCommMonoid.toAddMonoid": 1,
+        "AddMonoid.toAdd": 1,
+        "Eq": 0,
+        "HAdd.hAdd": 2,
+        "HMul.hMul": 2,
+        "NonUnitalNonAssocSemiring": 0,
+        "NonUnitalNonAssocSemiring.toAddCommMonoid": 1,
+        "NonUnitalNonAssocSemiring.toMul": 1,
+        "instHAdd": 3,
+        "instHMul": 3
+      }
+    },
+    {
+      "card_id": "NonUnitalNonAssocSemiring.mk",
+      "kind": "constructor",
+      "batch_index": 4,
+      "batch_count": 12,
+      "prerequisites": [
+        "AddCommMonoid",
+        "AddCommMonoid.toAddMonoid",
+        "AddMonoid.toAdd",
+        "AddMonoid.toZero",
+        "Eq",
+        "HAdd.hAdd",
+        "HMul.hMul",
+        "Mul",
+        "NonUnitalNonAssocSemiring",
+        "OfNat.ofNat",
+        "Zero.toOfNat0",
+        "instHAdd",
+        "instHMul"
+      ],
+      "prerequisite_batches": {
+        "AddCommMonoid": 0,
+        "AddCommMonoid.toAddMonoid": 1,
+        "AddMonoid.toAdd": 1,
+        "AddMonoid.toZero": 1,
+        "Eq": 0,
+        "HAdd.hAdd": 2,
+        "HMul.hMul": 2,
+        "Mul": 0,
+        "NonUnitalNonAssocSemiring": 0,
+        "OfNat.ofNat": 2,
+        "Zero.toOfNat0": 3,
+        "instHAdd": 3,
+        "instHMul": 3
+      }
+    },
+    {
+      "card_id": "NonUnitalNonAssocSemiring.mul_zero",
+      "kind": "theorem",
+      "batch_index": 4,
+      "batch_count": 12,
+      "prerequisites": [
+        "AddCommMonoid.toAddMonoid",
+        "AddMonoid.toZero",
+        "Eq",
+        "HMul.hMul",
+        "NonUnitalNonAssocSemiring",
+        "NonUnitalNonAssocSemiring.toAddCommMonoid",
+        "NonUnitalNonAssocSemiring.toMul",
+        "OfNat.ofNat",
+        "Zero.toOfNat0",
+        "instHMul"
+      ],
+      "prerequisite_batches": {
+        "AddCommMonoid.toAddMonoid": 1,
+        "AddMonoid.toZero": 1,
+        "Eq": 0,
+        "HMul.hMul": 2,
+        "NonUnitalNonAssocSemiring": 0,
+        "NonUnitalNonAssocSemiring.toAddCommMonoid": 1,
+        "NonUnitalNonAssocSemiring.toMul": 1,
+        "OfNat.ofNat": 2,
+        "Zero.toOfNat0": 3,
+        "instHMul": 3
+      }
+    },
+    {
+      "card_id": "NonUnitalNonAssocSemiring.right_distrib",
+      "kind": "theorem",
+      "batch_index": 4,
+      "batch_count": 12,
+      "prerequisites": [
+        "AddCommMonoid.toAddMonoid",
+        "AddMonoid.toAdd",
+        "Eq",
+        "HAdd.hAdd",
+        "HMul.hMul",
+        "NonUnitalNonAssocSemiring",
+        "NonUnitalNonAssocSemiring.toAddCommMonoid",
+        "NonUnitalNonAssocSemiring.toMul",
+        "instHAdd",
+        "instHMul"
+      ],
+      "prerequisite_batches": {
+        "AddCommMonoid.toAddMonoid": 1,
+        "AddMonoid.toAdd": 1,
+        "Eq": 0,
+        "HAdd.hAdd": 2,
+        "HMul.hMul": 2,
+        "NonUnitalNonAssocSemiring": 0,
+        "NonUnitalNonAssocSemiring.toAddCommMonoid": 1,
+        "NonUnitalNonAssocSemiring.toMul": 1,
+        "instHAdd": 3,
+        "instHMul": 3
+      }
+    },
+    {
+      "card_id": "NonUnitalNonAssocSemiring.zero_mul",
+      "kind": "theorem",
+      "batch_index": 4,
+      "batch_count": 12,
+      "prerequisites": [
+        "AddCommMonoid.toAddMonoid",
+        "AddMonoid.toZero",
+        "Eq",
+        "HMul.hMul",
+        "NonUnitalNonAssocSemiring",
+        "NonUnitalNonAssocSemiring.toAddCommMonoid",
+        "NonUnitalNonAssocSemiring.toMul",
+        "OfNat.ofNat",
+        "Zero.toOfNat0",
+        "instHMul"
+      ],
+      "prerequisite_batches": {
+        "AddCommMonoid.toAddMonoid": 1,
+        "AddMonoid.toZero": 1,
+        "Eq": 0,
+        "HMul.hMul": 2,
+        "NonUnitalNonAssocSemiring": 0,
+        "NonUnitalNonAssocSemiring.toAddCommMonoid": 1,
+        "NonUnitalNonAssocSemiring.toMul": 1,
+        "OfNat.ofNat": 2,
+        "Zero.toOfNat0": 3,
+        "instHMul": 3
+      }
+    },
+    {
+      "card_id": "Ring.neg_add_cancel",
+      "kind": "theorem",
+      "batch_index": 4,
+      "batch_count": 12,
+      "prerequisites": [
+        "AddCommMonoid.toAddMonoid",
+        "AddMonoid.toAdd",
+        "AddMonoid.toZero",
+        "Eq",
+        "HAdd.hAdd",
+        "Neg.neg",
+        "OfNat.ofNat",
+        "Ring",
+        "Ring.toNeg",
+        "Ring.toSemiring",
+        "Semiring.toAddCommMonoid",
+        "Zero.toOfNat0",
+        "instHAdd"
+      ],
+      "prerequisite_batches": {
+        "AddCommMonoid.toAddMonoid": 1,
+        "AddMonoid.toAdd": 1,
+        "AddMonoid.toZero": 1,
+        "Eq": 0,
+        "HAdd.hAdd": 2,
+        "Neg.neg": 1,
+        "OfNat.ofNat": 2,
+        "Ring": 0,
+        "Ring.toNeg": 1,
+        "Ring.toSemiring": 1,
+        "Semiring.toAddCommMonoid": 1,
+        "Zero.toOfNat0": 3,
+        "instHAdd": 3
+      }
+    },
+    {
+      "card_id": "Ring.sub_eq_add_neg",
+      "kind": "theorem",
+      "batch_index": 4,
+      "batch_count": 12,
+      "prerequisites": [
+        "AddCommMonoid.toAddMonoid",
+        "AddMonoid.toAdd",
+        "Eq",
+        "HAdd.hAdd",
+        "HSub.hSub",
+        "Neg.neg",
+        "Ring",
+        "Ring.toNeg",
+        "Ring.toSemiring",
+        "Ring.toSub",
+        "Semiring.toAddCommMonoid",
+        "instHAdd",
+        "instHSub"
+      ],
+      "prerequisite_batches": {
+        "AddCommMonoid.toAddMonoid": 1,
+        "AddMonoid.toAdd": 1,
+        "Eq": 0,
+        "HAdd.hAdd": 2,
+        "HSub.hSub": 2,
+        "Neg.neg": 1,
+        "Ring": 0,
+        "Ring.toNeg": 1,
+        "Ring.toSemiring": 1,
+        "Ring.toSub": 1,
+        "Semiring.toAddCommMonoid": 1,
+        "instHAdd": 3,
+        "instHSub": 3
+      }
+    },
+    {
+      "card_id": "Ring.zsmul_neg'",
+      "kind": "theorem",
+      "batch_index": 4,
+      "batch_count": 12,
+      "prerequisites": [
+        "Eq",
+        "HSMul.hSMul",
+        "Int",
+        "Int.negSucc",
+        "Nat",
+        "Nat.cast",
+        "Nat.succ",
+        "Neg.neg",
+        "Ring",
+        "Ring.toNeg",
+        "Ring.toZSMul",
+        "ZSMul.toSMul",
+        "instHSMul",
+        "instNatCastInt"
+      ],
+      "prerequisite_batches": {
+        "Eq": 0,
+        "HSMul.hSMul": 2,
+        "Int": 0,
+        "Int.negSucc": 1,
+        "Nat": 0,
+        "Nat.cast": 2,
+        "Nat.succ": 1,
+        "Neg.neg": 1,
+        "Ring": 0,
+        "Ring.toNeg": 1,
+        "Ring.toZSMul": 1,
+        "ZSMul.toSMul": 2,
+        "instHSMul": 3,
+        "instNatCastInt": 2
+      }
+    },
+    {
+      "card_id": "Ring.zsmul_succ'",
+      "kind": "theorem",
+      "batch_index": 4,
+      "batch_count": 12,
+      "prerequisites": [
+        "AddCommMonoid.toAddMonoid",
+        "AddMonoid.toAdd",
+        "Eq",
+        "HAdd.hAdd",
+        "HSMul.hSMul",
+        "Int",
+        "Nat",
+        "Nat.cast",
+        "Nat.succ",
+        "Ring",
+        "Ring.toSemiring",
+        "Ring.toZSMul",
+        "Semiring.toAddCommMonoid",
+        "ZSMul.toSMul",
+        "instHAdd",
+        "instHSMul",
+        "instNatCastInt"
+      ],
+      "prerequisite_batches": {
+        "AddCommMonoid.toAddMonoid": 1,
+        "AddMonoid.toAdd": 1,
+        "Eq": 0,
+        "HAdd.hAdd": 2,
+        "HSMul.hSMul": 2,
+        "Int": 0,
+        "Nat": 0,
+        "Nat.cast": 2,
+        "Nat.succ": 1,
+        "Ring": 0,
+        "Ring.toSemiring": 1,
+        "Ring.toZSMul": 1,
+        "Semiring.toAddCommMonoid": 1,
+        "ZSMul.toSMul": 2,
+        "instHAdd": 3,
+        "instHSMul": 3,
+        "instNatCastInt": 2
+      }
+    },
+    {
+      "card_id": "Ring.zsmul_zero'",
+      "kind": "theorem",
+      "batch_index": 4,
+      "batch_count": 12,
+      "prerequisites": [
+        "AddCommMonoid.toAddMonoid",
+        "AddMonoid.toZero",
+        "Eq",
+        "HSMul.hSMul",
+        "Int",
+        "OfNat.ofNat",
+        "Ring",
+        "Ring.toSemiring",
+        "Ring.toZSMul",
+        "Semiring.toAddCommMonoid",
+        "ZSMul.toSMul",
+        "Zero.toOfNat0",
+        "instHSMul",
+        "instOfNat"
+      ],
+      "prerequisite_batches": {
+        "AddCommMonoid.toAddMonoid": 1,
+        "AddMonoid.toZero": 1,
+        "Eq": 0,
+        "HSMul.hSMul": 2,
+        "Int": 0,
+        "OfNat.ofNat": 2,
+        "Ring": 0,
+        "Ring.toSemiring": 1,
+        "Ring.toZSMul": 1,
+        "Semiring.toAddCommMonoid": 1,
+        "ZSMul.toSMul": 2,
+        "Zero.toOfNat0": 3,
+        "instHSMul": 3,
+        "instOfNat": 3
+      }
+    },
+    {
+      "card_id": "Semiring.left_distrib",
+      "kind": "theorem",
+      "batch_index": 4,
+      "batch_count": 12,
+      "prerequisites": [
+        "AddCommMonoid.toAddMonoid",
+        "AddMonoid.toAdd",
+        "Eq",
+        "HAdd.hAdd",
+        "HMul.hMul",
+        "Monoid.toMul",
+        "Semiring",
+        "Semiring.toAddCommMonoid",
+        "Semiring.toMonoid",
+        "instHAdd",
+        "instHMul"
+      ],
+      "prerequisite_batches": {
+        "AddCommMonoid.toAddMonoid": 1,
+        "AddMonoid.toAdd": 1,
+        "Eq": 0,
+        "HAdd.hAdd": 2,
+        "HMul.hMul": 2,
+        "Monoid.toMul": 1,
+        "Semiring": 0,
+        "Semiring.toAddCommMonoid": 1,
+        "Semiring.toMonoid": 1,
+        "instHAdd": 3,
+        "instHMul": 3
+      }
+    },
+    {
+      "card_id": "Semiring.mul_zero",
+      "kind": "theorem",
+      "batch_index": 4,
+      "batch_count": 12,
+      "prerequisites": [
+        "AddCommMonoid.toAddMonoid",
+        "AddMonoid.toZero",
+        "Eq",
+        "HMul.hMul",
+        "Monoid.toMul",
+        "OfNat.ofNat",
+        "Semiring",
+        "Semiring.toAddCommMonoid",
+        "Semiring.toMonoid",
+        "Zero.toOfNat0",
+        "instHMul"
+      ],
+      "prerequisite_batches": {
+        "AddCommMonoid.toAddMonoid": 1,
+        "AddMonoid.toZero": 1,
+        "Eq": 0,
+        "HMul.hMul": 2,
+        "Monoid.toMul": 1,
+        "OfNat.ofNat": 2,
+        "Semiring": 0,
+        "Semiring.toAddCommMonoid": 1,
+        "Semiring.toMonoid": 1,
+        "Zero.toOfNat0": 3,
+        "instHMul": 3
+      }
+    },
+    {
+      "card_id": "Semiring.natCast_zero",
+      "kind": "theorem",
+      "batch_index": 4,
+      "batch_count": 12,
+      "prerequisites": [
+        "AddCommMonoid.toAddMonoid",
+        "AddMonoid.toZero",
+        "Eq",
+        "Nat",
+        "NatCast.natCast",
+        "OfNat.ofNat",
+        "Semiring",
+        "Semiring.toAddCommMonoid",
+        "Semiring.toNatCast",
+        "Zero.toOfNat0",
+        "instOfNatNat"
+      ],
+      "prerequisite_batches": {
+        "AddCommMonoid.toAddMonoid": 1,
+        "AddMonoid.toZero": 1,
+        "Eq": 0,
+        "Nat": 0,
+        "NatCast.natCast": 1,
+        "OfNat.ofNat": 2,
+        "Semiring": 0,
+        "Semiring.toAddCommMonoid": 1,
+        "Semiring.toNatCast": 1,
+        "Zero.toOfNat0": 3,
+        "instOfNatNat": 3
+      }
+    },
+    {
+      "card_id": "Semiring.right_distrib",
+      "kind": "theorem",
+      "batch_index": 4,
+      "batch_count": 12,
+      "prerequisites": [
+        "AddCommMonoid.toAddMonoid",
+        "AddMonoid.toAdd",
+        "Eq",
+        "HAdd.hAdd",
+        "HMul.hMul",
+        "Monoid.toMul",
+        "Semiring",
+        "Semiring.toAddCommMonoid",
+        "Semiring.toMonoid",
+        "instHAdd",
+        "instHMul"
+      ],
+      "prerequisite_batches": {
+        "AddCommMonoid.toAddMonoid": 1,
+        "AddMonoid.toAdd": 1,
+        "Eq": 0,
+        "HAdd.hAdd": 2,
+        "HMul.hMul": 2,
+        "Monoid.toMul": 1,
+        "Semiring": 0,
+        "Semiring.toAddCommMonoid": 1,
+        "Semiring.toMonoid": 1,
+        "instHAdd": 3,
+        "instHMul": 3
+      }
+    },
+    {
+      "card_id": "Semiring.zero_mul",
+      "kind": "theorem",
+      "batch_index": 4,
+      "batch_count": 12,
+      "prerequisites": [
+        "AddCommMonoid.toAddMonoid",
+        "AddMonoid.toZero",
+        "Eq",
+        "HMul.hMul",
+        "Monoid.toMul",
+        "OfNat.ofNat",
+        "Semiring",
+        "Semiring.toAddCommMonoid",
+        "Semiring.toMonoid",
+        "Zero.toOfNat0",
+        "instHMul"
+      ],
+      "prerequisite_batches": {
+        "AddCommMonoid.toAddMonoid": 1,
+        "AddMonoid.toZero": 1,
+        "Eq": 0,
+        "HMul.hMul": 2,
+        "Monoid.toMul": 1,
+        "OfNat.ofNat": 2,
+        "Semiring": 0,
+        "Semiring.toAddCommMonoid": 1,
+        "Semiring.toMonoid": 1,
+        "Zero.toOfNat0": 3,
+        "instHMul": 3
+      }
+    },
+    {
+      "card_id": "SubNegMonoid.mk",
+      "kind": "constructor",
+      "batch_index": 4,
+      "batch_count": 12,
+      "prerequisites": [
+        "AddMonoid",
+        "AddMonoid.toAdd",
+        "AddMonoid.toZero",
+        "Eq",
+        "HAdd.hAdd",
+        "HSMul.hSMul",
+        "HSub.hSub",
+        "Int",
+        "Int.negSucc",
+        "Nat",
+        "Nat.cast",
+        "Nat.succ",
+        "Neg",
+        "Neg.neg",
+        "OfNat.ofNat",
+        "Sub",
+        "SubNegMonoid",
+        "ZSMul",
+        "ZSMul.toSMul",
+        "Zero.toOfNat0",
+        "autoParam",
+        "instHAdd",
+        "instHSMul",
+        "instHSub",
+        "instNatCastInt",
+        "instOfNat"
+      ],
+      "prerequisite_batches": {
+        "AddMonoid": 0,
+        "AddMonoid.toAdd": 1,
+        "AddMonoid.toZero": 1,
+        "Eq": 0,
+        "HAdd.hAdd": 2,
+        "HSMul.hSMul": 2,
+        "HSub.hSub": 2,
+        "Int": 0,
+        "Int.negSucc": 1,
+        "Nat": 0,
+        "Nat.cast": 2,
+        "Nat.succ": 1,
+        "Neg": 0,
+        "Neg.neg": 1,
+        "OfNat.ofNat": 2,
+        "Sub": 0,
+        "SubNegMonoid": 0,
+        "ZSMul": 0,
+        "ZSMul.toSMul": 2,
+        "Zero.toOfNat0": 3,
+        "autoParam": 0,
+        "instHAdd": 3,
+        "instHSMul": 3,
+        "instHSub": 3,
+        "instNatCastInt": 2,
+        "instOfNat": 3
+      }
+    },
+    {
+      "card_id": "instDistribLatticeOfLinearOrder",
+      "kind": "definition",
+      "batch_index": 4,
+      "batch_count": 12,
+      "prerequisites": [
+        "DistribLattice",
+        "DistribLattice.mk",
+        "LinearOrder",
+        "LinearOrder.toLattice"
+      ],
+      "prerequisite_batches": {
+        "DistribLattice": 0,
+        "DistribLattice.mk": 3,
+        "LinearOrder": 0,
+        "LinearOrder.toLattice": 3
+      }
+    },
+    {
+      "card_id": "AddGroupWithOne.toAddGroup",
+      "kind": "definition",
+      "batch_index": 5,
+      "batch_count": 12,
+      "prerequisites": [
+        "AddGroup",
+        "AddGroup.mk",
+        "AddGroupWithOne",
+        "AddGroupWithOne.neg_add_cancel",
+        "AddGroupWithOne.sub_eq_add_neg",
+        "AddGroupWithOne.toAddMonoidWithOne",
+        "AddGroupWithOne.toNeg",
+        "AddGroupWithOne.toSub",
+        "AddGroupWithOne.toZSMul",
+        "AddGroupWithOne.zsmul_neg'",
+        "AddGroupWithOne.zsmul_succ'",
+        "AddGroupWithOne.zsmul_zero'",
+        "AddMonoidWithOne.toAddMonoid",
+        "SubNegMonoid.mk"
+      ],
+      "prerequisite_batches": {
+        "AddGroup": 0,
+        "AddGroup.mk": 4,
+        "AddGroupWithOne": 0,
+        "AddGroupWithOne.neg_add_cancel": 4,
+        "AddGroupWithOne.sub_eq_add_neg": 4,
+        "AddGroupWithOne.toAddMonoidWithOne": 1,
+        "AddGroupWithOne.toNeg": 1,
+        "AddGroupWithOne.toSub": 1,
+        "AddGroupWithOne.toZSMul": 1,
+        "AddGroupWithOne.zsmul_neg'": 4,
+        "AddGroupWithOne.zsmul_succ'": 4,
+        "AddGroupWithOne.zsmul_zero'": 4,
+        "AddMonoidWithOne.toAddMonoid": 1,
+        "SubNegMonoid.mk": 4
+      }
+    },
+    {
+      "card_id": "Nat.brecOn",
+      "kind": "definition",
+      "batch_index": 5,
+      "batch_count": 12,
+      "prerequisites": [
+        "Nat",
+        "Nat.below",
+        "Nat.brecOn.go",
+        "PProd"
+      ],
+      "prerequisite_batches": {
+        "Nat": 0,
+        "Nat.below": 3,
+        "Nat.brecOn.go": 4,
+        "PProd": 0
+      }
+    },
+    {
+      "card_id": "NonUnitalNonAssocSemiring.toDistrib",
+      "kind": "definition",
+      "batch_index": 5,
+      "batch_count": 12,
+      "prerequisites": [
+        "AddCommMonoid.toAddMonoid",
+        "AddMonoid.toAdd",
+        "Distrib",
+        "Distrib.mk",
+        "NonUnitalNonAssocSemiring",
+        "NonUnitalNonAssocSemiring.left_distrib",
+        "NonUnitalNonAssocSemiring.right_distrib",
+        "NonUnitalNonAssocSemiring.toAddCommMonoid",
+        "NonUnitalNonAssocSemiring.toMul"
+      ],
+      "prerequisite_batches": {
+        "AddCommMonoid.toAddMonoid": 1,
+        "AddMonoid.toAdd": 1,
+        "Distrib": 0,
+        "Distrib.mk": 4,
+        "NonUnitalNonAssocSemiring": 0,
+        "NonUnitalNonAssocSemiring.left_distrib": 4,
+        "NonUnitalNonAssocSemiring.right_distrib": 4,
+        "NonUnitalNonAssocSemiring.toAddCommMonoid": 1,
+        "NonUnitalNonAssocSemiring.toMul": 1
+      }
+    },
+    {
+      "card_id": "NonUnitalNonAssocSemiring.toMulZeroClass",
+      "kind": "definition",
+      "batch_index": 5,
+      "batch_count": 12,
+      "prerequisites": [
+        "AddCommMonoid.toAddMonoid",
+        "AddMonoid.toZero",
+        "MulZeroClass",
+        "MulZeroClass.mk",
+        "NonUnitalNonAssocSemiring",
+        "NonUnitalNonAssocSemiring.mul_zero",
+        "NonUnitalNonAssocSemiring.toAddCommMonoid",
+        "NonUnitalNonAssocSemiring.toMul",
+        "NonUnitalNonAssocSemiring.zero_mul"
+      ],
+      "prerequisite_batches": {
+        "AddCommMonoid.toAddMonoid": 1,
+        "AddMonoid.toZero": 1,
+        "MulZeroClass": 0,
+        "MulZeroClass.mk": 4,
+        "NonUnitalNonAssocSemiring": 0,
+        "NonUnitalNonAssocSemiring.mul_zero": 4,
+        "NonUnitalNonAssocSemiring.toAddCommMonoid": 1,
+        "NonUnitalNonAssocSemiring.toMul": 1,
+        "NonUnitalNonAssocSemiring.zero_mul": 4
+      }
+    },
+    {
+      "card_id": "Nat.add",
+      "kind": "definition",
+      "batch_index": 6,
+      "batch_count": 12,
+      "prerequisites": [
+        "Nat",
+        "Nat.brecOn"
+      ],
+      "prerequisite_batches": {
+        "Nat": 0,
+        "Nat.brecOn": 5
+      }
+    },
+    {
+      "card_id": "instAddNat",
+      "kind": "definition",
+      "batch_index": 7,
+      "batch_count": 12,
+      "prerequisites": [
+        "Add",
+        "Add.mk",
+        "Nat",
+        "Nat.add"
+      ],
+      "prerequisite_batches": {
+        "Add": 0,
+        "Add.mk": 1,
+        "Nat": 0,
+        "Nat.add": 6
+      }
+    },
+    {
+      "card_id": "AddGroupWithOne.mk",
+      "kind": "constructor",
+      "batch_index": 8,
+      "batch_count": 12,
+      "prerequisites": [
+        "AddGroupWithOne",
+        "AddMonoid.toAdd",
+        "AddMonoid.toZero",
+        "AddMonoidWithOne",
+        "AddMonoidWithOne.toAddMonoid",
+        "AddMonoidWithOne.toNatCast",
+        "Eq",
+        "HAdd.hAdd",
+        "HSMul.hSMul",
+        "HSub.hSub",
+        "Int",
+        "Int.negSucc",
+        "IntCast",
+        "IntCast.intCast",
+        "Nat",
+        "Nat.cast",
+        "Nat.succ",
+        "Neg",
+        "Neg.neg",
+        "OfNat.ofNat",
+        "Sub",
+        "ZSMul",
+        "ZSMul.toSMul",
+        "Zero.toOfNat0",
+        "autoParam",
+        "instAddNat",
+        "instHAdd",
+        "instHSMul",
+        "instHSub",
+        "instNatCastInt",
+        "instOfNat",
+        "instOfNatNat"
+      ],
+      "prerequisite_batches": {
+        "AddGroupWithOne": 0,
+        "AddMonoid.toAdd": 1,
+        "AddMonoid.toZero": 1,
+        "AddMonoidWithOne": 0,
+        "AddMonoidWithOne.toAddMonoid": 1,
+        "AddMonoidWithOne.toNatCast": 1,
+        "Eq": 0,
+        "HAdd.hAdd": 2,
+        "HSMul.hSMul": 2,
+        "HSub.hSub": 2,
+        "Int": 0,
+        "Int.negSucc": 1,
+        "IntCast": 0,
+        "IntCast.intCast": 1,
+        "Nat": 0,
+        "Nat.cast": 2,
+        "Nat.succ": 1,
+        "Neg": 0,
+        "Neg.neg": 1,
+        "OfNat.ofNat": 2,
+        "Sub": 0,
+        "ZSMul": 0,
+        "ZSMul.toSMul": 2,
+        "Zero.toOfNat0": 3,
+        "autoParam": 0,
+        "instAddNat": 7,
+        "instHAdd": 3,
+        "instHSMul": 3,
+        "instHSub": 3,
+        "instNatCastInt": 2,
+        "instOfNat": 3,
+        "instOfNatNat": 3
+      }
+    },
+    {
+      "card_id": "AddMonoidWithOne.mk",
+      "kind": "constructor",
+      "batch_index": 8,
+      "batch_count": 12,
+      "prerequisites": [
+        "AddMonoid",
+        "AddMonoid.toAdd",
+        "AddMonoid.toZero",
+        "AddMonoidWithOne",
+        "Eq",
+        "HAdd.hAdd",
+        "Nat",
+        "NatCast",
+        "NatCast.natCast",
+        "OfNat.ofNat",
+        "One",
+        "One.toOfNat1",
+        "Zero.toOfNat0",
+        "autoParam",
+        "instAddNat",
+        "instHAdd",
+        "instOfNatNat"
+      ],
+      "prerequisite_batches": {
+        "AddMonoid": 0,
+        "AddMonoid.toAdd": 1,
+        "AddMonoid.toZero": 1,
+        "AddMonoidWithOne": 0,
+        "Eq": 0,
+        "HAdd.hAdd": 2,
+        "Nat": 0,
+        "NatCast": 0,
+        "NatCast.natCast": 1,
+        "OfNat.ofNat": 2,
+        "One": 0,
+        "One.toOfNat1": 3,
+        "Zero.toOfNat0": 3,
+        "autoParam": 0,
+        "instAddNat": 7,
+        "instHAdd": 3,
+        "instOfNatNat": 3
+      }
+    },
+    {
+      "card_id": "NonAssocSemiring.mk",
+      "kind": "constructor",
+      "batch_index": 8,
+      "batch_count": 12,
+      "prerequisites": [
+        "AddCommMonoid.toAddMonoid",
+        "AddMonoid.toAdd",
+        "AddMonoid.toZero",
+        "Eq",
+        "HAdd.hAdd",
+        "HMul.hMul",
+        "Nat",
+        "NatCast",
+        "NatCast.natCast",
+        "NonAssocSemiring",
+        "NonUnitalNonAssocSemiring",
+        "NonUnitalNonAssocSemiring.toAddCommMonoid",
+        "NonUnitalNonAssocSemiring.toMul",
+        "OfNat.ofNat",
+        "One",
+        "One.toOfNat1",
+        "Zero.toOfNat0",
+        "autoParam",
+        "instAddNat",
+        "instHAdd",
+        "instHMul",
+        "instOfNatNat"
+      ],
+      "prerequisite_batches": {
+        "AddCommMonoid.toAddMonoid": 1,
+        "AddMonoid.toAdd": 1,
+        "AddMonoid.toZero": 1,
+        "Eq": 0,
+        "HAdd.hAdd": 2,
+        "HMul.hMul": 2,
+        "Nat": 0,
+        "NatCast": 0,
+        "NatCast.natCast": 1,
+        "NonAssocSemiring": 0,
+        "NonUnitalNonAssocSemiring": 0,
+        "NonUnitalNonAssocSemiring.toAddCommMonoid": 1,
+        "NonUnitalNonAssocSemiring.toMul": 1,
+        "OfNat.ofNat": 2,
+        "One": 0,
+        "One.toOfNat1": 3,
+        "Zero.toOfNat0": 3,
+        "autoParam": 0,
+        "instAddNat": 7,
+        "instHAdd": 3,
+        "instHMul": 3,
+        "instOfNatNat": 3
+      }
+    },
+    {
+      "card_id": "Ring.intCast_negSucc",
+      "kind": "theorem",
+      "batch_index": 8,
+      "batch_count": 12,
+      "prerequisites": [
+        "Eq",
+        "HAdd.hAdd",
+        "Int.negSucc",
+        "IntCast.intCast",
+        "Nat",
+        "Nat.cast",
+        "Neg.neg",
+        "OfNat.ofNat",
+        "Ring",
+        "Ring.toIntCast",
+        "Ring.toNeg",
+        "Ring.toSemiring",
+        "Semiring.toNatCast",
+        "instAddNat",
+        "instHAdd",
+        "instOfNatNat"
+      ],
+      "prerequisite_batches": {
+        "Eq": 0,
+        "HAdd.hAdd": 2,
+        "Int.negSucc": 1,
+        "IntCast.intCast": 1,
+        "Nat": 0,
+        "Nat.cast": 2,
+        "Neg.neg": 1,
+        "OfNat.ofNat": 2,
+        "Ring": 0,
+        "Ring.toIntCast": 1,
+        "Ring.toNeg": 1,
+        "Ring.toSemiring": 1,
+        "Semiring.toNatCast": 1,
+        "instAddNat": 7,
+        "instHAdd": 3,
+        "instOfNatNat": 3
+      }
+    },
+    {
+      "card_id": "Semiring.natCast_succ",
+      "kind": "theorem",
+      "batch_index": 8,
+      "batch_count": 12,
+      "prerequisites": [
+        "AddCommMonoid.toAddMonoid",
+        "AddMonoid.toAdd",
+        "Eq",
+        "HAdd.hAdd",
+        "Monoid.toOne",
+        "Nat",
+        "NatCast.natCast",
+        "OfNat.ofNat",
+        "One.toOfNat1",
+        "Semiring",
+        "Semiring.toAddCommMonoid",
+        "Semiring.toMonoid",
+        "Semiring.toNatCast",
+        "instAddNat",
+        "instHAdd",
+        "instOfNatNat"
+      ],
+      "prerequisite_batches": {
+        "AddCommMonoid.toAddMonoid": 1,
+        "AddMonoid.toAdd": 1,
+        "Eq": 0,
+        "HAdd.hAdd": 2,
+        "Monoid.toOne": 1,
+        "Nat": 0,
+        "NatCast.natCast": 1,
+        "OfNat.ofNat": 2,
+        "One.toOfNat1": 3,
+        "Semiring": 0,
+        "Semiring.toAddCommMonoid": 1,
+        "Semiring.toMonoid": 1,
+        "Semiring.toNatCast": 1,
+        "instAddNat": 7,
+        "instHAdd": 3,
+        "instOfNatNat": 3
+      }
+    },
+    {
+      "card_id": "Ring.toAddGroupWithOne",
+      "kind": "definition",
+      "batch_index": 9,
+      "batch_count": 12,
+      "prerequisites": [
+        "AddCommMonoid.toAddMonoid",
+        "AddGroupWithOne",
+        "AddGroupWithOne.mk",
+        "AddMonoidWithOne.mk",
+        "Monoid.toOne",
+        "Ring",
+        "Ring.intCast_negSucc",
+        "Ring.intCast_ofNat",
+        "Ring.neg_add_cancel",
+        "Ring.sub_eq_add_neg",
+        "Ring.toIntCast",
+        "Ring.toNeg",
+        "Ring.toSemiring",
+        "Ring.toSub",
+        "Ring.toZSMul",
+        "Ring.zsmul_neg'",
+        "Ring.zsmul_succ'",
+        "Ring.zsmul_zero'",
+        "Semiring.natCast_succ",
+        "Semiring.natCast_zero",
+        "Semiring.toAddCommMonoid",
+        "Semiring.toMonoid",
+        "Semiring.toNatCast"
+      ],
+      "prerequisite_batches": {
+        "AddCommMonoid.toAddMonoid": 1,
+        "AddGroupWithOne": 0,
+        "AddGroupWithOne.mk": 8,
+        "AddMonoidWithOne.mk": 8,
+        "Monoid.toOne": 1,
+        "Ring": 0,
+        "Ring.intCast_negSucc": 8,
+        "Ring.intCast_ofNat": 3,
+        "Ring.neg_add_cancel": 4,
+        "Ring.sub_eq_add_neg": 4,
+        "Ring.toIntCast": 1,
+        "Ring.toNeg": 1,
+        "Ring.toSemiring": 1,
+        "Ring.toSub": 1,
+        "Ring.toZSMul": 1,
+        "Ring.zsmul_neg'": 4,
+        "Ring.zsmul_succ'": 4,
+        "Ring.zsmul_zero'": 4,
+        "Semiring.natCast_succ": 8,
+        "Semiring.natCast_zero": 4,
+        "Semiring.toAddCommMonoid": 1,
+        "Semiring.toMonoid": 1,
+        "Semiring.toNatCast": 1
+      }
+    },
+    {
+      "card_id": "Semiring.toNonAssocSemiring",
+      "kind": "definition",
+      "batch_index": 9,
+      "batch_count": 12,
+      "prerequisites": [
+        "Monoid.mul_one",
+        "Monoid.one_mul",
+        "Monoid.toMul",
+        "Monoid.toOne",
+        "NonAssocSemiring",
+        "NonAssocSemiring.mk",
+        "NonUnitalNonAssocSemiring.mk",
+        "Semiring",
+        "Semiring.left_distrib",
+        "Semiring.mul_zero",
+        "Semiring.natCast_succ",
+        "Semiring.natCast_zero",
+        "Semiring.right_distrib",
+        "Semiring.toAddCommMonoid",
+        "Semiring.toMonoid",
+        "Semiring.toNatCast",
+        "Semiring.zero_mul"
+      ],
+      "prerequisite_batches": {
+        "Monoid.mul_one": 4,
+        "Monoid.one_mul": 4,
+        "Monoid.toMul": 1,
+        "Monoid.toOne": 1,
+        "NonAssocSemiring": 0,
+        "NonAssocSemiring.mk": 8,
+        "NonUnitalNonAssocSemiring.mk": 4,
+        "Semiring": 0,
+        "Semiring.left_distrib": 4,
+        "Semiring.mul_zero": 4,
+        "Semiring.natCast_succ": 8,
+        "Semiring.natCast_zero": 4,
+        "Semiring.right_distrib": 4,
+        "Semiring.toAddCommMonoid": 1,
+        "Semiring.toMonoid": 1,
+        "Semiring.toNatCast": 1,
+        "Semiring.zero_mul": 4
+      }
+    },
+    {
+      "card_id": "instDistribOfSemiring",
+      "kind": "definition",
+      "batch_index": 10,
+      "batch_count": 12,
+      "prerequisites": [
+        "Distrib",
+        "NonAssocSemiring.toNonUnitalNonAssocSemiring",
+        "NonUnitalNonAssocSemiring.toDistrib",
+        "Semiring",
+        "Semiring.toNonAssocSemiring",
+        "inferInstance"
+      ],
+      "prerequisite_batches": {
+        "Distrib": 0,
+        "NonAssocSemiring.toNonUnitalNonAssocSemiring": 1,
+        "NonUnitalNonAssocSemiring.toDistrib": 5,
+        "Semiring": 0,
+        "Semiring.toNonAssocSemiring": 9,
+        "inferInstance": 0
+      }
+    },
+    {
+      "card_id": "instMulZeroClassOfSemiring",
+      "kind": "definition",
+      "batch_index": 10,
+      "batch_count": 12,
+      "prerequisites": [
+        "MulZeroClass",
+        "NonAssocSemiring.toNonUnitalNonAssocSemiring",
+        "NonUnitalNonAssocSemiring.toMulZeroClass",
+        "Semiring",
+        "Semiring.toNonAssocSemiring",
+        "inferInstance"
+      ],
+      "prerequisite_batches": {
+        "MulZeroClass": 0,
+        "NonAssocSemiring.toNonUnitalNonAssocSemiring": 1,
+        "NonUnitalNonAssocSemiring.toMulZeroClass": 5,
+        "Semiring": 0,
+        "Semiring.toNonAssocSemiring": 9,
+        "inferInstance": 0
+      }
+    },
+    {
+      "card_id": "monovaryOn_iff_forall_mul_nonneg",
+      "kind": "theorem",
+      "batch_index": 11,
+      "batch_count": 12,
+      "prerequisites": [
+        "AddGroup.toSubNegMonoid",
+        "AddGroupWithOne.toAddGroup",
+        "Distrib.toMul",
+        "DistribLattice.toLattice",
+        "HMul.hMul",
+        "HSub.hSub",
+        "Iff",
+        "IsStrictOrderedRing",
+        "LE.le",
+        "Lattice.toSemilatticeInf",
+        "LinearOrder",
+        "Membership.mem",
+        "MonovaryOn",
+        "MulZeroClass.toZero",
+        "OfNat.ofNat",
+        "PartialOrder.toPreorder",
+        "Preorder.toLE",
+        "Ring",
+        "Ring.toAddGroupWithOne",
+        "Ring.toSemiring",
+        "SemilatticeInf.toPartialOrder",
+        "Set",
+        "Set.instMembership",
+        "SubNegMonoid.toSub",
+        "Zero.toOfNat0",
+        "instDistribLatticeOfLinearOrder",
+        "instDistribOfSemiring",
+        "instHMul",
+        "instHSub",
+        "instMulZeroClassOfSemiring"
+      ],
+      "prerequisite_batches": {
+        "AddGroup.toSubNegMonoid": 1,
+        "AddGroupWithOne.toAddGroup": 5,
+        "Distrib.toMul": 1,
+        "DistribLattice.toLattice": 1,
+        "HMul.hMul": 2,
+        "HSub.hSub": 2,
+        "Iff": 0,
+        "IsStrictOrderedRing": 1,
+        "LE.le": 1,
+        "Lattice.toSemilatticeInf": 3,
+        "LinearOrder": 0,
+        "Membership.mem": 2,
+        "MonovaryOn": 4,
+        "MulZeroClass.toZero": 1,
+        "OfNat.ofNat": 2,
+        "PartialOrder.toPreorder": 1,
+        "Preorder.toLE": 1,
+        "Ring": 0,
+        "Ring.toAddGroupWithOne": 9,
+        "Ring.toSemiring": 1,
+        "SemilatticeInf.toPartialOrder": 1,
+        "Set": 0,
+        "Set.instMembership": 3,
+        "SubNegMonoid.toSub": 1,
+        "Zero.toOfNat0": 3,
+        "instDistribLatticeOfLinearOrder": 4,
+        "instDistribOfSemiring": 10,
+        "instHMul": 3,
+        "instHSub": 3,
+        "instMulZeroClassOfSemiring": 10
+      }
+    }
+  ]
+}
