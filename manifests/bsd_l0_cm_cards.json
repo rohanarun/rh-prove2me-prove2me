@@ -1,0 +1,25 @@
+{
+  "card_count": 2,
+  "cards": [
+    {
+      "card_id": "BSD.Foundation.ConductorSubring",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 2,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "BSD.Thm_L0_CM_ConductorInclusion.solution",
+      "kind": "theorem",
+      "batch_index": 1,
+      "batch_count": 2,
+      "prerequisites": [
+        "BSD.Foundation.ConductorSubring"
+      ],
+      "prerequisite_batches": {
+        "BSD.Foundation.ConductorSubring": 0
+      }
+    }
+  ]
+}
