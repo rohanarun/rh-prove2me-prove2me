@@ -2,13 +2,13 @@
   "batch_count": 4,
   "batches": [
     [
-      "BSD.TrackC.GU31Families.gu31Family"
+      "BSD.TrackC.GU31Families.gu31HidaFamily"
     ],
     [
-      "BSD.TrackC.KlingenEisenstein.klingenEisensteinTerm"
+      "BSD.TrackC.KlingenEisenstein.klingenEisensteinSeries"
     ],
     [
-      "BSD.TrackC.GU31Divisibility.wanDivisibility"
+      "BSD.TrackC.GU31Divisibility.gu31IwasawaDivisibility"
     ],
     [
       "BSD.TrackC.Root.solution"

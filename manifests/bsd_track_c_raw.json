@@ -5,7 +5,7 @@
   ],
   "declarations": [
     {
-      "name": "BSD.TrackC.GU31Families.gu31Family",
+      "name": "BSD.TrackC.GU31Families.gu31HidaFamily",
       "kind": "definition",
       "typeConstants": [
         "CommRing"
@@ -13,33 +13,39 @@
       "valueConstants": []
     },
     {
-      "name": "BSD.TrackC.KlingenEisenstein.klingenEisensteinTerm",
+      "name": "BSD.TrackC.KlingenEisenstein.klingenEisensteinSeries",
       "kind": "definition",
       "typeConstants": [
-        "BSD.TrackC.GU31Families.gu31Family"
+        "CommRing",
+        "BSD.TrackC.GU31Families.gu31HidaFamily"
       ],
       "valueConstants": [
-        "BSD.TrackC.GU31Families.gu31Family"
+        "BSD.TrackC.GU31Families.gu31HidaFamily"
       ]
     },
     {
-      "name": "BSD.TrackC.GU31Divisibility.wanDivisibility",
+      "name": "BSD.TrackC.GU31Divisibility.gu31IwasawaDivisibility",
       "kind": "theorem",
       "typeConstants": [
-        "BSD.TrackC.GU31Families.gu31Family",
-        "BSD.TrackC.KlingenEisenstein.klingenEisensteinTerm"
+        "BSD.TrackC.GU31Families.gu31HidaFamily",
+        "BSD.TrackC.KlingenEisenstein.klingenEisensteinSeries"
       ],
       "valueConstants": [
-        "BSD.TrackC.KlingenEisenstein.klingenEisensteinTerm"
+        "BSD.TrackC.GU31Families.gu31HidaFamily",
+        "BSD.TrackC.KlingenEisenstein.klingenEisensteinSeries"
       ]
     },
     {
       "name": "BSD.TrackC.Root.solution",
       "kind": "theorem",
       "typeConstants": [
-        "BSD.TrackC.GU31Divisibility.wanDivisibility"
+        "BSD.TrackC.KlingenEisenstein.klingenEisensteinSeries",
+        "BSD.TrackC.GU31Divisibility.gu31IwasawaDivisibility"
       ],
-      "valueConstants": []
+      "valueConstants": [
+        "BSD.TrackC.KlingenEisenstein.klingenEisensteinSeries",
+        "BSD.TrackC.GU31Divisibility.gu31IwasawaDivisibility"
+      ]
     }
   ]
 }

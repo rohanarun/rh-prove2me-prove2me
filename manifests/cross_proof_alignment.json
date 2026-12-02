@@ -124,14 +124,26 @@
       ]
     },
     {
-      "canonical_key": "gu31family",
+      "canonical_key": "gu31hidafamily",
       "proof_count": 1,
       "nodes": [
         {
           "proof_label": "bsd-track-c",
-          "node_id": "BSD.TrackC.GU31Families.gu31Family",
+          "node_id": "BSD.TrackC.GU31Families.gu31HidaFamily",
           "kind": "definition",
           "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "gu31iwasawadivisibility",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-c",
+          "node_id": "BSD.TrackC.GU31Divisibility.gu31IwasawaDivisibility",
+          "kind": "theorem",
+          "prereq_count": 2
         }
       ]
     },
@@ -160,12 +172,12 @@
       ]
     },
     {
-      "canonical_key": "klingeneisensteinterm",
+      "canonical_key": "klingeneisensteinseries",
       "proof_count": 1,
       "nodes": [
         {
           "proof_label": "bsd-track-c",
-          "node_id": "BSD.TrackC.KlingenEisenstein.klingenEisensteinTerm",
+          "node_id": "BSD.TrackC.KlingenEisenstein.klingenEisensteinSeries",
           "kind": "definition",
           "prereq_count": 1
         }
@@ -215,7 +227,7 @@
           "proof_label": "bsd-track-c",
           "node_id": "BSD.TrackC.Root.solution",
           "kind": "theorem",
-          "prereq_count": 1
+          "prereq_count": 2
         }
       ]
     },
@@ -276,18 +288,6 @@
           "node_id": "BSD.TrackB.SUTwoVarDiv.twoVarDivisibility",
           "kind": "theorem",
           "prereq_count": 1
-        }
-      ]
-    },
-    {
-      "canonical_key": "wandivisibility",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "bsd-track-c",
-          "node_id": "BSD.TrackC.GU31Divisibility.wanDivisibility",
-          "kind": "theorem",
-          "prereq_count": 2
         }
       ]
     }

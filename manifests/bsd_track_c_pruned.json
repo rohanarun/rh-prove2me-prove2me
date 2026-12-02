@@ -6,35 +6,36 @@
   "milestone_count": 4,
   "milestones": [
     {
-      "id": "BSD.TrackC.GU31Divisibility.wanDivisibility",
+      "id": "BSD.TrackC.GU31Divisibility.gu31IwasawaDivisibility",
       "kind": "theorem",
       "depends_on_type": [
-        "BSD.TrackC.GU31Families.gu31Family",
-        "BSD.TrackC.KlingenEisenstein.klingenEisensteinTerm"
+        "BSD.TrackC.GU31Families.gu31HidaFamily",
+        "BSD.TrackC.KlingenEisenstein.klingenEisensteinSeries"
       ],
       "depends_on_value_pruned": []
     },
     {
-      "id": "BSD.TrackC.GU31Families.gu31Family",
+      "id": "BSD.TrackC.GU31Families.gu31HidaFamily",
       "kind": "definition",
       "depends_on_type": [],
       "depends_on_value_pruned": []
     },
     {
-      "id": "BSD.TrackC.KlingenEisenstein.klingenEisensteinTerm",
+      "id": "BSD.TrackC.KlingenEisenstein.klingenEisensteinSeries",
       "kind": "definition",
       "depends_on_type": [
-        "BSD.TrackC.GU31Families.gu31Family"
+        "BSD.TrackC.GU31Families.gu31HidaFamily"
       ],
       "depends_on_value_pruned": [
-        "BSD.TrackC.GU31Families.gu31Family"
+        "BSD.TrackC.GU31Families.gu31HidaFamily"
       ]
     },
     {
       "id": "BSD.TrackC.Root.solution",
       "kind": "theorem",
       "depends_on_type": [
-        "BSD.TrackC.GU31Divisibility.wanDivisibility"
+        "BSD.TrackC.GU31Divisibility.gu31IwasawaDivisibility",
+        "BSD.TrackC.KlingenEisenstein.klingenEisensteinSeries"
       ],
       "depends_on_value_pruned": []
     }
