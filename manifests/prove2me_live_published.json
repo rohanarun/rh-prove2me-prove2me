@@ -63,6 +63,24 @@
       "status": "PUBLISHED",
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
       "source": "prove2me_port/Definitions/RHStatements.lean (PrimitiveDirichletLZerosOnLine)"
+    },
+    {
+      "kind": "definition",
+      "name": "BsdL0ConductorInclusionProp",
+      "job_id": "d90c2026-76d7-4a78-b413-052a886a781a",
+      "theorem_id": "154b4a5a-d692-5fe0-8586-5e834b60a99a",
+      "status": "PUBLISHED",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Definitions/BSDFoundation.lean (L0-CM-Quadratic)"
+    },
+    {
+      "kind": "problem",
+      "name": "BsdL0ConductorInclusionTheorem",
+      "job_id": "222f3b02-f686-47b6-b961-2d8619a4affc",
+      "theorem_id": "78d1568f-cd9b-5486-9cef-e22228728ad7",
+      "status": "PUBLISHED",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Theorems/Thm_L0_CM_ConductorInclusion.lean (L0-CM-Quadratic)"
     }
   ]
 }
