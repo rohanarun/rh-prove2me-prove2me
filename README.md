@@ -22,3 +22,11 @@ Tasks are pre-enumerated as `Claim <TASK-ID>` issues in this repository (`claim`
   - `BSD-P2M-TrackA-GZ-Kolyvagin`: Export `A-Heegner-Points`, `A-Derived-L-Value`, `A-GZ-Height`, `A-Kolyvagin-Descent`, and `A-Root` DAGs and cards.
   - `BSD-P2M-TrackB-GU22-Kato`: Export `B-GU22-Eisenstein`, `B-SU-TwoVar-Div`, `B-SU-Cyclotomic-Div`, `B-Kato-Divisibility`, and `B-Root` DAGs and cards.
   - `BSD-P2M-TrackC-GU31`: Export `C-GU31-Families`, `C-Klingen-Eisenstein`, `C-GU31-Divisibility`, and `C-Root` DAGs and cards.
+
+## Verification
+
+Run end-to-end tests against Lean `v4.37.0-rc1` and Python:
+
+```bash
+python3 scripts/test_pipeline.py
+```

@@ -25,7 +25,7 @@ structure ProofDagExport where
   deriving ToJson
 
 def collectConstantsFromExpr (e : Expr) : Array Name :=
-  let (_, st) := (e.getUsedConstants).foldl
+  let (_, st) := e.getUsedConstants.foldl
     (fun (seen, acc) c =>
       if seen.contains c then (seen, acc)
       else (seen.insert c, acc.push c))
@@ -45,7 +45,7 @@ def classifyConstant (ci : ConstantInfo) : String :=
 
 def extractFromEnv (env : Environment) : ProofDagExport :=
   let directImports := env.header.imports.map (·.module)
-  let decls := env.constants.foldl (init := (#[] : Array DeclNode)) fun acc name ci =>
+  let decls := env.constants.map₁.foldl (init := (#[] : Array DeclNode)) fun acc name ci =>
     let typeConsts := collectConstantsFromExpr ci.type
     let valueConsts := match ci.value? with
       | some v => collectConstantsFromExpr v
@@ -69,4 +69,15 @@ def dumpDagJson (modules : Array Name) : IO String := do
   let exported := extractFromEnv env
   return (toJson exported).compress
 
+def parseModuleNames (args : List String) : Array Name :=
+  args.toArray.map (fun s => s.splitOn "." |>.foldl Name.str Name.anonymous)
+
+unsafe def runCli (args : List String) : IO Unit := do
+  let mods := parseModuleNames args
+  let jsonStr ← dumpDagJson mods
+  IO.println jsonStr
+
 end RhProve2Me
+
+unsafe def main (args : List String) : IO Unit :=
+  RhProve2Me.runCli args
