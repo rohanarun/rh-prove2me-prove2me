@@ -1,0 +1,192 @@
+{
+  "proof_count": 7,
+  "proofs": {
+    "bsd-l0-cm": {
+      "targets": [
+        "BSD.Thm_L0_CM_ConductorInclusion.solution"
+      ],
+      "node_count": 2,
+      "edge_count": 1,
+      "root_count": 1,
+      "roots": [
+        "BSD.Foundation.ConductorSubring"
+      ],
+      "sinks": [
+        "BSD.Foundation.ConductorSubring",
+        "BSD.Thm_L0_CM_ConductorInclusion.solution"
+      ],
+      "max_depth": 1,
+      "node_depths": {
+        "BSD.Foundation.ConductorSubring": 0,
+        "BSD.Thm_L0_CM_ConductorInclusion.solution": 1
+      }
+    },
+    "bsd-l0-foundation": {
+      "targets": [
+        "BSD.L0.TargetInterface.solution"
+      ],
+      "node_count": 3,
+      "edge_count": 2,
+      "root_count": 1,
+      "roots": [
+        "BSD.L0.EllipticSelmer.selmerGroup"
+      ],
+      "sinks": [
+        "BSD.L0.EllipticSelmer.selmerGroup",
+        "BSD.L0.ModularityGalois.galoisRep",
+        "BSD.L0.TargetInterface.solution"
+      ],
+      "max_depth": 2,
+      "node_depths": {
+        "BSD.L0.EllipticSelmer.selmerGroup": 0,
+        "BSD.L0.ModularityGalois.galoisRep": 1,
+        "BSD.L0.TargetInterface.solution": 2
+      }
+    },
+    "bsd-track-a": {
+      "targets": [
+        "BSD.TrackA.Root.solution"
+      ],
+      "node_count": 5,
+      "edge_count": 7,
+      "root_count": 1,
+      "roots": [
+        "BSD.TrackA.HeegnerPoints.heegnerFamily"
+      ],
+      "sinks": [
+        "BSD.TrackA.DerivedLValue.derivativeLValue",
+        "BSD.TrackA.GZHeight.grossZagierHeight",
+        "BSD.TrackA.HeegnerPoints.heegnerFamily",
+        "BSD.TrackA.KolyvaginDescent.kolyvaginBound",
+        "BSD.TrackA.Root.solution"
+      ],
+      "max_depth": 4,
+      "node_depths": {
+        "BSD.TrackA.DerivedLValue.derivativeLValue": 1,
+        "BSD.TrackA.GZHeight.grossZagierHeight": 2,
+        "BSD.TrackA.HeegnerPoints.heegnerFamily": 0,
+        "BSD.TrackA.KolyvaginDescent.kolyvaginBound": 3,
+        "BSD.TrackA.Root.solution": 4
+      }
+    },
+    "bsd-track-b": {
+      "targets": [
+        "BSD.TrackB.Root.solution"
+      ],
+      "node_count": 5,
+      "edge_count": 5,
+      "root_count": 1,
+      "roots": [
+        "BSD.TrackB.GU22Eisenstein.gu22EisensteinIdeal"
+      ],
+      "sinks": [
+        "BSD.TrackB.GU22Eisenstein.gu22EisensteinIdeal",
+        "BSD.TrackB.KatoDivisibility.katoEulerBound",
+        "BSD.TrackB.Root.solution",
+        "BSD.TrackB.SUCyclotomicDiv.cyclotomicDivisibility",
+        "BSD.TrackB.SUTwoVarDiv.twoVarDivisibility"
+      ],
+      "max_depth": 3,
+      "node_depths": {
+        "BSD.TrackB.GU22Eisenstein.gu22EisensteinIdeal": 0,
+        "BSD.TrackB.KatoDivisibility.katoEulerBound": 1,
+        "BSD.TrackB.Root.solution": 3,
+        "BSD.TrackB.SUCyclotomicDiv.cyclotomicDivisibility": 2,
+        "BSD.TrackB.SUTwoVarDiv.twoVarDivisibility": 1
+      }
+    },
+    "bsd-track-c-gu31": {
+      "targets": [
+        "BSD.Thm_C_GU31_Divisibility.solution"
+      ],
+      "node_count": 4,
+      "edge_count": 4,
+      "root_count": 1,
+      "roots": [
+        "BSD.TrackC.GU31FamilyData"
+      ],
+      "sinks": [
+        "BSD.Thm_C_GU31_Divisibility.solution",
+        "BSD.TrackC.GU31DivisibilityStatement",
+        "BSD.TrackC.GU31FamilyData",
+        "BSD.TrackC.KlingenEisensteinData"
+      ],
+      "max_depth": 3,
+      "node_depths": {
+        "BSD.Thm_C_GU31_Divisibility.solution": 3,
+        "BSD.TrackC.GU31DivisibilityStatement": 2,
+        "BSD.TrackC.GU31FamilyData": 0,
+        "BSD.TrackC.KlingenEisensteinData": 1
+      }
+    },
+    "bsd-track-c": {
+      "targets": [
+        "BSD.TrackC.Root.solution"
+      ],
+      "node_count": 4,
+      "edge_count": 5,
+      "root_count": 1,
+      "roots": [
+        "BSD.TrackC.GU31Families.gu31HidaFamily"
+      ],
+      "sinks": [
+        "BSD.TrackC.GU31Divisibility.gu31IwasawaDivisibility",
+        "BSD.TrackC.GU31Families.gu31HidaFamily",
+        "BSD.TrackC.KlingenEisenstein.klingenEisensteinSeries",
+        "BSD.TrackC.Root.solution"
+      ],
+      "max_depth": 3,
+      "node_depths": {
+        "BSD.TrackC.GU31Divisibility.gu31IwasawaDivisibility": 2,
+        "BSD.TrackC.GU31Families.gu31HidaFamily": 0,
+        "BSD.TrackC.KlingenEisenstein.klingenEisensteinSeries": 1,
+        "BSD.TrackC.Root.solution": 3
+      }
+    },
+    "rh-statements": {
+      "targets": [
+        "RH.Thm_RiemannZetaZerosOnLine.solution"
+      ],
+      "node_count": 2,
+      "edge_count": 1,
+      "root_count": 1,
+      "roots": [
+        "RiemannZetaZerosOnLine"
+      ],
+      "sinks": [
+        "RH.Thm_RiemannZetaZerosOnLine.solution",
+        "RiemannZetaZerosOnLine"
+      ],
+      "max_depth": 1,
+      "node_depths": {
+        "RH.Thm_RiemannZetaZerosOnLine.solution": 1,
+        "RiemannZetaZerosOnLine": 0
+      }
+    }
+  },
+  "shared_node_count": 0,
+  "shared_nodes": {},
+  "pairwise_node_jaccard": {
+    "bsd-l0-cm__vs__bsd-l0-foundation": 0.0,
+    "bsd-l0-cm__vs__bsd-track-a": 0.0,
+    "bsd-l0-cm__vs__bsd-track-b": 0.0,
+    "bsd-l0-cm__vs__bsd-track-c": 0.0,
+    "bsd-l0-cm__vs__bsd-track-c-gu31": 0.0,
+    "bsd-l0-cm__vs__rh-statements": 0.0,
+    "bsd-l0-foundation__vs__bsd-track-a": 0.0,
+    "bsd-l0-foundation__vs__bsd-track-b": 0.0,
+    "bsd-l0-foundation__vs__bsd-track-c": 0.0,
+    "bsd-l0-foundation__vs__bsd-track-c-gu31": 0.0,
+    "bsd-l0-foundation__vs__rh-statements": 0.0,
+    "bsd-track-a__vs__bsd-track-b": 0.0,
+    "bsd-track-a__vs__bsd-track-c": 0.0,
+    "bsd-track-a__vs__bsd-track-c-gu31": 0.0,
+    "bsd-track-a__vs__rh-statements": 0.0,
+    "bsd-track-b__vs__bsd-track-c": 0.0,
+    "bsd-track-b__vs__bsd-track-c-gu31": 0.0,
+    "bsd-track-b__vs__rh-statements": 0.0,
+    "bsd-track-c__vs__bsd-track-c-gu31": 0.0,
+    "bsd-track-c__vs__rh-statements": 0.0,
+    "bsd-track-c-gu31__vs__rh-statements": 0.0
+  }
+}

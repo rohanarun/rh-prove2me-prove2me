@@ -152,6 +152,26 @@ def main() -> None:
         )
         assert track_c_batches["batch_count"] == 4
 
+
+        cmp_out = tmp / "cmp_all.json"
+        subprocess.run(
+            [
+                "python3",
+                str(ROOT / "scripts" / "compare_proof_dags.py"),
+                str(cmp_out),
+                "--proof",
+                "a",
+                str(pruned_path),
+                "--proof",
+                "b",
+                str(pruned_path),
+            ],
+            check=True,
+        )
+        cmp_data = json.loads(cmp_out.read_text(encoding="utf-8"))
+        assert cmp_data["proof_count"] == 2
+        assert cmp_data["pairwise_node_jaccard"]["a__vs__b"] == 1.0
+
     print(
         f"ALL TESTS PASSED: live Init export ({len(init_export['declarations'])} decls), "
         f"prune_to_milestones.py, and upload_to_prove2me.py verified."
