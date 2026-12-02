@@ -1,0 +1,2512 @@
+{
+  "targets": [
+    "monovaryOn_iff_forall_mul_nonneg"
+  ],
+  "missing_targets": [],
+  "milestone_count": 207,
+  "milestones": [
+    {
+      "id": "Add",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Add.add",
+      "kind": "definition",
+      "depends_on_type": [
+        "Add"
+      ],
+      "depends_on_value_pruned": [
+        "Add"
+      ]
+    },
+    {
+      "id": "Add.mk",
+      "kind": "constructor",
+      "depends_on_type": [
+        "Add"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "AddCommMonoid",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "AddCommMonoid.toAddMonoid",
+      "kind": "definition",
+      "depends_on_type": [
+        "AddCommMonoid",
+        "AddMonoid"
+      ],
+      "depends_on_value_pruned": [
+        "AddCommMonoid"
+      ]
+    },
+    {
+      "id": "AddGroup",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "AddGroup.mk",
+      "kind": "constructor",
+      "depends_on_type": [
+        "AddGroup",
+        "AddMonoid.toAdd",
+        "AddMonoid.toZero",
+        "Eq",
+        "HAdd.hAdd",
+        "Neg.neg",
+        "OfNat.ofNat",
+        "SubNegMonoid",
+        "SubNegMonoid.toAddMonoid",
+        "SubNegMonoid.toNeg",
+        "Zero.toOfNat0",
+        "instHAdd"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "AddGroup.toSubNegMonoid",
+      "kind": "definition",
+      "depends_on_type": [
+        "AddGroup",
+        "SubNegMonoid"
+      ],
+      "depends_on_value_pruned": [
+        "AddGroup"
+      ]
+    },
+    {
+      "id": "AddGroupWithOne",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "AddGroupWithOne.mk",
+      "kind": "constructor",
+      "depends_on_type": [
+        "AddGroupWithOne",
+        "AddMonoid.toAdd",
+        "AddMonoid.toZero",
+        "AddMonoidWithOne",
+        "AddMonoidWithOne.toAddMonoid",
+        "AddMonoidWithOne.toNatCast",
+        "Eq",
+        "HAdd.hAdd",
+        "HSMul.hSMul",
+        "HSub.hSub",
+        "Int",
+        "Int.negSucc",
+        "IntCast",
+        "IntCast.intCast",
+        "Nat",
+        "Nat.cast",
+        "Nat.succ",
+        "Neg",
+        "Neg.neg",
+        "OfNat.ofNat",
+        "Sub",
+        "ZSMul",
+        "ZSMul.toSMul",
+        "Zero.toOfNat0",
+        "autoParam",
+        "instAddNat",
+        "instHAdd",
+        "instHSMul",
+        "instHSub",
+        "instNatCastInt",
+        "instOfNat",
+        "instOfNatNat"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "AddGroupWithOne.neg_add_cancel",
+      "kind": "theorem",
+      "depends_on_type": [
+        "AddGroupWithOne",
+        "AddGroupWithOne.toAddMonoidWithOne",
+        "AddGroupWithOne.toNeg",
+        "AddMonoid.toAdd",
+        "AddMonoid.toZero",
+        "AddMonoidWithOne.toAddMonoid",
+        "Eq",
+        "HAdd.hAdd",
+        "Neg.neg",
+        "OfNat.ofNat",
+        "Zero.toOfNat0",
+        "instHAdd"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "AddGroupWithOne.sub_eq_add_neg",
+      "kind": "theorem",
+      "depends_on_type": [
+        "AddGroupWithOne",
+        "AddGroupWithOne.toAddMonoidWithOne",
+        "AddGroupWithOne.toNeg",
+        "AddGroupWithOne.toSub",
+        "AddMonoid.toAdd",
+        "AddMonoidWithOne.toAddMonoid",
+        "Eq",
+        "HAdd.hAdd",
+        "HSub.hSub",
+        "Neg.neg",
+        "instHAdd",
+        "instHSub"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "AddGroupWithOne.toAddGroup",
+      "kind": "definition",
+      "depends_on_type": [
+        "AddGroup",
+        "AddGroupWithOne"
+      ],
+      "depends_on_value_pruned": [
+        "AddGroup.mk",
+        "AddGroupWithOne",
+        "AddGroupWithOne.neg_add_cancel",
+        "AddGroupWithOne.sub_eq_add_neg",
+        "AddGroupWithOne.toAddMonoidWithOne",
+        "AddGroupWithOne.toNeg",
+        "AddGroupWithOne.toSub",
+        "AddGroupWithOne.toZSMul",
+        "AddGroupWithOne.zsmul_neg'",
+        "AddGroupWithOne.zsmul_succ'",
+        "AddGroupWithOne.zsmul_zero'",
+        "AddMonoidWithOne.toAddMonoid",
+        "SubNegMonoid.mk"
+      ]
+    },
+    {
+      "id": "AddGroupWithOne.toAddMonoidWithOne",
+      "kind": "definition",
+      "depends_on_type": [
+        "AddGroupWithOne",
+        "AddMonoidWithOne"
+      ],
+      "depends_on_value_pruned": [
+        "AddGroupWithOne"
+      ]
+    },
+    {
+      "id": "AddGroupWithOne.toNeg",
+      "kind": "definition",
+      "depends_on_type": [
+        "AddGroupWithOne",
+        "Neg"
+      ],
+      "depends_on_value_pruned": [
+        "AddGroupWithOne"
+      ]
+    },
+    {
+      "id": "AddGroupWithOne.toSub",
+      "kind": "definition",
+      "depends_on_type": [
+        "AddGroupWithOne",
+        "Sub"
+      ],
+      "depends_on_value_pruned": [
+        "AddGroupWithOne"
+      ]
+    },
+    {
+      "id": "AddGroupWithOne.toZSMul",
+      "kind": "definition",
+      "depends_on_type": [
+        "AddGroupWithOne",
+        "ZSMul"
+      ],
+      "depends_on_value_pruned": [
+        "AddGroupWithOne"
+      ]
+    },
+    {
+      "id": "AddGroupWithOne.zsmul_neg'",
+      "kind": "theorem",
+      "depends_on_type": [
+        "AddGroupWithOne",
+        "AddGroupWithOne.toNeg",
+        "AddGroupWithOne.toZSMul",
+        "Eq",
+        "HSMul.hSMul",
+        "Int",
+        "Int.negSucc",
+        "Nat",
+        "Nat.cast",
+        "Nat.succ",
+        "Neg.neg",
+        "ZSMul.toSMul",
+        "instHSMul",
+        "instNatCastInt"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "AddGroupWithOne.zsmul_succ'",
+      "kind": "theorem",
+      "depends_on_type": [
+        "AddGroupWithOne",
+        "AddGroupWithOne.toAddMonoidWithOne",
+        "AddGroupWithOne.toZSMul",
+        "AddMonoid.toAdd",
+        "AddMonoidWithOne.toAddMonoid",
+        "Eq",
+        "HAdd.hAdd",
+        "HSMul.hSMul",
+        "Int",
+        "Nat",
+        "Nat.cast",
+        "Nat.succ",
+        "ZSMul.toSMul",
+        "instHAdd",
+        "instHSMul",
+        "instNatCastInt"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "AddGroupWithOne.zsmul_zero'",
+      "kind": "theorem",
+      "depends_on_type": [
+        "AddGroupWithOne",
+        "AddGroupWithOne.toAddMonoidWithOne",
+        "AddGroupWithOne.toZSMul",
+        "AddMonoid.toZero",
+        "AddMonoidWithOne.toAddMonoid",
+        "Eq",
+        "HSMul.hSMul",
+        "Int",
+        "OfNat.ofNat",
+        "ZSMul.toSMul",
+        "Zero.toOfNat0",
+        "instHSMul",
+        "instOfNat"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "AddMonoid",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "AddMonoid.toAdd",
+      "kind": "definition",
+      "depends_on_type": [
+        "Add",
+        "AddMonoid"
+      ],
+      "depends_on_value_pruned": [
+        "AddMonoid"
+      ]
+    },
+    {
+      "id": "AddMonoid.toZero",
+      "kind": "definition",
+      "depends_on_type": [
+        "AddMonoid",
+        "Zero"
+      ],
+      "depends_on_value_pruned": [
+        "AddMonoid"
+      ]
+    },
+    {
+      "id": "AddMonoidWithOne",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "AddMonoidWithOne.mk",
+      "kind": "constructor",
+      "depends_on_type": [
+        "AddMonoid",
+        "AddMonoid.toAdd",
+        "AddMonoid.toZero",
+        "AddMonoidWithOne",
+        "Eq",
+        "HAdd.hAdd",
+        "Nat",
+        "NatCast",
+        "NatCast.natCast",
+        "OfNat.ofNat",
+        "One",
+        "One.toOfNat1",
+        "Zero.toOfNat0",
+        "autoParam",
+        "instAddNat",
+        "instHAdd",
+        "instOfNatNat"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "AddMonoidWithOne.toAddMonoid",
+      "kind": "definition",
+      "depends_on_type": [
+        "AddMonoid",
+        "AddMonoidWithOne"
+      ],
+      "depends_on_value_pruned": [
+        "AddMonoidWithOne"
+      ]
+    },
+    {
+      "id": "AddMonoidWithOne.toNatCast",
+      "kind": "definition",
+      "depends_on_type": [
+        "AddMonoidWithOne",
+        "NatCast"
+      ],
+      "depends_on_value_pruned": [
+        "AddMonoidWithOne"
+      ]
+    },
+    {
+      "id": "Distrib",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Distrib.mk",
+      "kind": "constructor",
+      "depends_on_type": [
+        "Add",
+        "Distrib",
+        "Eq",
+        "HAdd.hAdd",
+        "HMul.hMul",
+        "Mul",
+        "instHAdd",
+        "instHMul"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Distrib.toMul",
+      "kind": "definition",
+      "depends_on_type": [
+        "Distrib",
+        "Mul"
+      ],
+      "depends_on_value_pruned": [
+        "Distrib"
+      ]
+    },
+    {
+      "id": "DistribLattice",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "DistribLattice.mk",
+      "kind": "constructor",
+      "depends_on_type": [
+        "DistribLattice",
+        "LE.le",
+        "Lattice",
+        "Lattice.inf",
+        "Lattice.inf_le_left",
+        "Lattice.inf_le_right",
+        "Lattice.le_inf",
+        "Lattice.toSemilatticeSup",
+        "Max.max",
+        "Min.min",
+        "PartialOrder.toPreorder",
+        "Preorder.toLE",
+        "SemilatticeInf.mk",
+        "SemilatticeInf.toMin",
+        "SemilatticeSup.toMax",
+        "SemilatticeSup.toPartialOrder"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "DistribLattice.toLattice",
+      "kind": "definition",
+      "depends_on_type": [
+        "DistribLattice",
+        "Lattice"
+      ],
+      "depends_on_value_pruned": [
+        "DistribLattice"
+      ]
+    },
+    {
+      "id": "Eq",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "HAdd",
+      "kind": "inductive",
+      "depends_on_type": [
+        "outParam"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "HAdd.hAdd",
+      "kind": "definition",
+      "depends_on_type": [
+        "HAdd",
+        "outParam"
+      ],
+      "depends_on_value_pruned": [
+        "HAdd",
+        "outParam"
+      ]
+    },
+    {
+      "id": "HAdd.mk",
+      "kind": "constructor",
+      "depends_on_type": [
+        "HAdd",
+        "outParam"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "HMul",
+      "kind": "inductive",
+      "depends_on_type": [
+        "outParam"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "HMul.hMul",
+      "kind": "definition",
+      "depends_on_type": [
+        "HMul",
+        "outParam"
+      ],
+      "depends_on_value_pruned": [
+        "HMul",
+        "outParam"
+      ]
+    },
+    {
+      "id": "HMul.mk",
+      "kind": "constructor",
+      "depends_on_type": [
+        "HMul",
+        "outParam"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "HSMul",
+      "kind": "inductive",
+      "depends_on_type": [
+        "outParam"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "HSMul.hSMul",
+      "kind": "definition",
+      "depends_on_type": [
+        "HSMul",
+        "outParam"
+      ],
+      "depends_on_value_pruned": [
+        "HSMul",
+        "outParam"
+      ]
+    },
+    {
+      "id": "HSMul.mk",
+      "kind": "constructor",
+      "depends_on_type": [
+        "HSMul",
+        "outParam"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "HSub",
+      "kind": "inductive",
+      "depends_on_type": [
+        "outParam"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "HSub.hSub",
+      "kind": "definition",
+      "depends_on_type": [
+        "HSub",
+        "outParam"
+      ],
+      "depends_on_value_pruned": [
+        "HSub",
+        "outParam"
+      ]
+    },
+    {
+      "id": "HSub.mk",
+      "kind": "constructor",
+      "depends_on_type": [
+        "HSub",
+        "outParam"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Iff",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Int",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Int.negSucc",
+      "kind": "constructor",
+      "depends_on_type": [
+        "Int",
+        "Nat"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Int.ofNat",
+      "kind": "constructor",
+      "depends_on_type": [
+        "Int",
+        "Nat"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "IntCast",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "IntCast.intCast",
+      "kind": "definition",
+      "depends_on_type": [
+        "Int",
+        "IntCast"
+      ],
+      "depends_on_value_pruned": [
+        "IntCast"
+      ]
+    },
+    {
+      "id": "IsStrictOrderedRing",
+      "kind": "inductive",
+      "depends_on_type": [
+        "PartialOrder",
+        "Semiring"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "LE",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "LE.le",
+      "kind": "definition",
+      "depends_on_type": [
+        "LE"
+      ],
+      "depends_on_value_pruned": [
+        "LE"
+      ]
+    },
+    {
+      "id": "LT",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "LT.lt",
+      "kind": "definition",
+      "depends_on_type": [
+        "LT"
+      ],
+      "depends_on_value_pruned": [
+        "LT"
+      ]
+    },
+    {
+      "id": "Lattice",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Lattice.inf",
+      "kind": "definition",
+      "depends_on_type": [
+        "Lattice"
+      ],
+      "depends_on_value_pruned": [
+        "Lattice"
+      ]
+    },
+    {
+      "id": "Lattice.inf_le_left",
+      "kind": "theorem",
+      "depends_on_type": [
+        "LE.le",
+        "Lattice",
+        "Lattice.inf",
+        "Lattice.toSemilatticeSup",
+        "PartialOrder.toPreorder",
+        "Preorder.toLE",
+        "SemilatticeSup.toPartialOrder"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Lattice.inf_le_right",
+      "kind": "theorem",
+      "depends_on_type": [
+        "LE.le",
+        "Lattice",
+        "Lattice.inf",
+        "Lattice.toSemilatticeSup",
+        "PartialOrder.toPreorder",
+        "Preorder.toLE",
+        "SemilatticeSup.toPartialOrder"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Lattice.le_inf",
+      "kind": "theorem",
+      "depends_on_type": [
+        "LE.le",
+        "Lattice",
+        "Lattice.inf",
+        "Lattice.toSemilatticeSup",
+        "PartialOrder.toPreorder",
+        "Preorder.toLE",
+        "SemilatticeSup.toPartialOrder"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Lattice.mk",
+      "kind": "constructor",
+      "depends_on_type": [
+        "LE.le",
+        "Lattice",
+        "PartialOrder.toPreorder",
+        "Preorder.toLE",
+        "SemilatticeSup",
+        "SemilatticeSup.toPartialOrder"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Lattice.toSemilatticeInf",
+      "kind": "definition",
+      "depends_on_type": [
+        "Lattice",
+        "SemilatticeInf"
+      ],
+      "depends_on_value_pruned": [
+        "Lattice",
+        "Lattice.inf",
+        "Lattice.inf_le_left",
+        "Lattice.inf_le_right",
+        "Lattice.le_inf",
+        "Lattice.toSemilatticeSup",
+        "SemilatticeInf.mk",
+        "SemilatticeSup.toPartialOrder"
+      ]
+    },
+    {
+      "id": "Lattice.toSemilatticeSup",
+      "kind": "definition",
+      "depends_on_type": [
+        "Lattice",
+        "SemilatticeSup"
+      ],
+      "depends_on_value_pruned": [
+        "Lattice"
+      ]
+    },
+    {
+      "id": "LinearOrder",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "LinearOrder.toLattice",
+      "kind": "definition",
+      "depends_on_type": [
+        "Lattice",
+        "LinearOrder"
+      ],
+      "depends_on_value_pruned": [
+        "Lattice.mk",
+        "LinearOrder",
+        "LinearOrder.toMax",
+        "LinearOrder.toMin",
+        "LinearOrder.toPartialOrder",
+        "Max.max",
+        "Min.min",
+        "SemilatticeSup.mk",
+        "le_max_left",
+        "le_max_right",
+        "le_min",
+        "max_le",
+        "min_le_left",
+        "min_le_right"
+      ]
+    },
+    {
+      "id": "LinearOrder.toMax",
+      "kind": "definition",
+      "depends_on_type": [
+        "LinearOrder",
+        "Max"
+      ],
+      "depends_on_value_pruned": [
+        "LinearOrder"
+      ]
+    },
+    {
+      "id": "LinearOrder.toMin",
+      "kind": "definition",
+      "depends_on_type": [
+        "LinearOrder",
+        "Min"
+      ],
+      "depends_on_value_pruned": [
+        "LinearOrder"
+      ]
+    },
+    {
+      "id": "LinearOrder.toPartialOrder",
+      "kind": "definition",
+      "depends_on_type": [
+        "LinearOrder",
+        "PartialOrder"
+      ],
+      "depends_on_value_pruned": [
+        "LinearOrder"
+      ]
+    },
+    {
+      "id": "Max",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Max.max",
+      "kind": "definition",
+      "depends_on_type": [
+        "Max"
+      ],
+      "depends_on_value_pruned": [
+        "Max"
+      ]
+    },
+    {
+      "id": "Max.mk",
+      "kind": "constructor",
+      "depends_on_type": [
+        "Max"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Membership",
+      "kind": "inductive",
+      "depends_on_type": [
+        "outParam"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Membership.mem",
+      "kind": "definition",
+      "depends_on_type": [
+        "Membership",
+        "outParam"
+      ],
+      "depends_on_value_pruned": [
+        "Membership",
+        "outParam"
+      ]
+    },
+    {
+      "id": "Membership.mk",
+      "kind": "constructor",
+      "depends_on_type": [
+        "Membership",
+        "outParam"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Min",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Min.min",
+      "kind": "definition",
+      "depends_on_type": [
+        "Min"
+      ],
+      "depends_on_value_pruned": [
+        "Min"
+      ]
+    },
+    {
+      "id": "Min.mk",
+      "kind": "constructor",
+      "depends_on_type": [
+        "Min"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Monoid",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Monoid.mul_one",
+      "kind": "theorem",
+      "depends_on_type": [
+        "Eq",
+        "HMul.hMul",
+        "Monoid",
+        "Monoid.toMul",
+        "Monoid.toOne",
+        "OfNat.ofNat",
+        "One.toOfNat1",
+        "instHMul"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Monoid.one_mul",
+      "kind": "theorem",
+      "depends_on_type": [
+        "Eq",
+        "HMul.hMul",
+        "Monoid",
+        "Monoid.toMul",
+        "Monoid.toOne",
+        "OfNat.ofNat",
+        "One.toOfNat1",
+        "instHMul"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Monoid.toMul",
+      "kind": "definition",
+      "depends_on_type": [
+        "Monoid",
+        "Mul"
+      ],
+      "depends_on_value_pruned": [
+        "Monoid"
+      ]
+    },
+    {
+      "id": "Monoid.toOne",
+      "kind": "definition",
+      "depends_on_type": [
+        "Monoid",
+        "One"
+      ],
+      "depends_on_value_pruned": [
+        "Monoid"
+      ]
+    },
+    {
+      "id": "MonovaryOn",
+      "kind": "definition",
+      "depends_on_type": [
+        "Preorder",
+        "Set"
+      ],
+      "depends_on_value_pruned": [
+        "LE.le",
+        "LT.lt",
+        "Membership.mem",
+        "Preorder",
+        "Preorder.toLE",
+        "Preorder.toLT",
+        "Set",
+        "Set.instMembership"
+      ]
+    },
+    {
+      "id": "Mul",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Mul.mul",
+      "kind": "definition",
+      "depends_on_type": [
+        "Mul"
+      ],
+      "depends_on_value_pruned": [
+        "Mul"
+      ]
+    },
+    {
+      "id": "MulZeroClass",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "MulZeroClass.mk",
+      "kind": "constructor",
+      "depends_on_type": [
+        "Eq",
+        "HMul.hMul",
+        "Mul",
+        "MulZeroClass",
+        "OfNat.ofNat",
+        "Zero",
+        "Zero.toOfNat0",
+        "instHMul"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "MulZeroClass.toZero",
+      "kind": "definition",
+      "depends_on_type": [
+        "MulZeroClass",
+        "Zero"
+      ],
+      "depends_on_value_pruned": [
+        "MulZeroClass"
+      ]
+    },
+    {
+      "id": "Nat",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Nat.add",
+      "kind": "definition",
+      "depends_on_type": [
+        "Nat"
+      ],
+      "depends_on_value_pruned": [
+        "Nat",
+        "Nat.brecOn"
+      ]
+    },
+    {
+      "id": "Nat.below",
+      "kind": "definition",
+      "depends_on_type": [
+        "Nat"
+      ],
+      "depends_on_value_pruned": [
+        "Nat",
+        "Nat.rec",
+        "PProd",
+        "PUnit"
+      ]
+    },
+    {
+      "id": "Nat.brecOn",
+      "kind": "definition",
+      "depends_on_type": [
+        "Nat",
+        "Nat.below"
+      ],
+      "depends_on_value_pruned": [
+        "Nat",
+        "Nat.below",
+        "Nat.brecOn.go",
+        "PProd"
+      ]
+    },
+    {
+      "id": "Nat.brecOn.go",
+      "kind": "definition",
+      "depends_on_type": [
+        "Nat",
+        "Nat.below",
+        "PProd"
+      ],
+      "depends_on_value_pruned": [
+        "Nat",
+        "Nat.below",
+        "Nat.rec",
+        "Nat.succ",
+        "Nat.zero",
+        "PProd",
+        "PProd.mk",
+        "PUnit",
+        "PUnit.unit"
+      ]
+    },
+    {
+      "id": "Nat.cast",
+      "kind": "definition",
+      "depends_on_type": [
+        "Nat",
+        "NatCast"
+      ],
+      "depends_on_value_pruned": [
+        "NatCast",
+        "NatCast.natCast"
+      ]
+    },
+    {
+      "id": "Nat.rec",
+      "kind": "recursor",
+      "depends_on_type": [
+        "Nat",
+        "Nat.succ",
+        "Nat.zero"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Nat.succ",
+      "kind": "constructor",
+      "depends_on_type": [
+        "Nat"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Nat.zero",
+      "kind": "constructor",
+      "depends_on_type": [
+        "Nat"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "NatCast",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "NatCast.mk",
+      "kind": "constructor",
+      "depends_on_type": [
+        "Nat",
+        "NatCast"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "NatCast.natCast",
+      "kind": "definition",
+      "depends_on_type": [
+        "Nat",
+        "NatCast"
+      ],
+      "depends_on_value_pruned": [
+        "NatCast"
+      ]
+    },
+    {
+      "id": "Neg",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Neg.neg",
+      "kind": "definition",
+      "depends_on_type": [
+        "Neg"
+      ],
+      "depends_on_value_pruned": [
+        "Neg"
+      ]
+    },
+    {
+      "id": "NonAssocSemiring",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "NonAssocSemiring.mk",
+      "kind": "constructor",
+      "depends_on_type": [
+        "AddCommMonoid.toAddMonoid",
+        "AddMonoid.toAdd",
+        "AddMonoid.toZero",
+        "Eq",
+        "HAdd.hAdd",
+        "HMul.hMul",
+        "Nat",
+        "NatCast",
+        "NatCast.natCast",
+        "NonAssocSemiring",
+        "NonUnitalNonAssocSemiring",
+        "NonUnitalNonAssocSemiring.toAddCommMonoid",
+        "NonUnitalNonAssocSemiring.toMul",
+        "OfNat.ofNat",
+        "One",
+        "One.toOfNat1",
+        "Zero.toOfNat0",
+        "autoParam",
+        "instAddNat",
+        "instHAdd",
+        "instHMul",
+        "instOfNatNat"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "NonAssocSemiring.toNonUnitalNonAssocSemiring",
+      "kind": "definition",
+      "depends_on_type": [
+        "NonAssocSemiring",
+        "NonUnitalNonAssocSemiring"
+      ],
+      "depends_on_value_pruned": [
+        "NonAssocSemiring"
+      ]
+    },
+    {
+      "id": "NonUnitalNonAssocSemiring",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "NonUnitalNonAssocSemiring.left_distrib",
+      "kind": "theorem",
+      "depends_on_type": [
+        "AddCommMonoid.toAddMonoid",
+        "AddMonoid.toAdd",
+        "Eq",
+        "HAdd.hAdd",
+        "HMul.hMul",
+        "NonUnitalNonAssocSemiring",
+        "NonUnitalNonAssocSemiring.toAddCommMonoid",
+        "NonUnitalNonAssocSemiring.toMul",
+        "instHAdd",
+        "instHMul"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "NonUnitalNonAssocSemiring.mk",
+      "kind": "constructor",
+      "depends_on_type": [
+        "AddCommMonoid",
+        "AddCommMonoid.toAddMonoid",
+        "AddMonoid.toAdd",
+        "AddMonoid.toZero",
+        "Eq",
+        "HAdd.hAdd",
+        "HMul.hMul",
+        "Mul",
+        "NonUnitalNonAssocSemiring",
+        "OfNat.ofNat",
+        "Zero.toOfNat0",
+        "instHAdd",
+        "instHMul"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "NonUnitalNonAssocSemiring.mul_zero",
+      "kind": "theorem",
+      "depends_on_type": [
+        "AddCommMonoid.toAddMonoid",
+        "AddMonoid.toZero",
+        "Eq",
+        "HMul.hMul",
+        "NonUnitalNonAssocSemiring",
+        "NonUnitalNonAssocSemiring.toAddCommMonoid",
+        "NonUnitalNonAssocSemiring.toMul",
+        "OfNat.ofNat",
+        "Zero.toOfNat0",
+        "instHMul"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "NonUnitalNonAssocSemiring.right_distrib",
+      "kind": "theorem",
+      "depends_on_type": [
+        "AddCommMonoid.toAddMonoid",
+        "AddMonoid.toAdd",
+        "Eq",
+        "HAdd.hAdd",
+        "HMul.hMul",
+        "NonUnitalNonAssocSemiring",
+        "NonUnitalNonAssocSemiring.toAddCommMonoid",
+        "NonUnitalNonAssocSemiring.toMul",
+        "instHAdd",
+        "instHMul"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "NonUnitalNonAssocSemiring.toAddCommMonoid",
+      "kind": "definition",
+      "depends_on_type": [
+        "AddCommMonoid",
+        "NonUnitalNonAssocSemiring"
+      ],
+      "depends_on_value_pruned": [
+        "NonUnitalNonAssocSemiring"
+      ]
+    },
+    {
+      "id": "NonUnitalNonAssocSemiring.toDistrib",
+      "kind": "definition",
+      "depends_on_type": [
+        "Distrib",
+        "NonUnitalNonAssocSemiring"
+      ],
+      "depends_on_value_pruned": [
+        "AddCommMonoid.toAddMonoid",
+        "AddMonoid.toAdd",
+        "Distrib.mk",
+        "NonUnitalNonAssocSemiring",
+        "NonUnitalNonAssocSemiring.left_distrib",
+        "NonUnitalNonAssocSemiring.right_distrib",
+        "NonUnitalNonAssocSemiring.toAddCommMonoid",
+        "NonUnitalNonAssocSemiring.toMul"
+      ]
+    },
+    {
+      "id": "NonUnitalNonAssocSemiring.toMul",
+      "kind": "definition",
+      "depends_on_type": [
+        "Mul",
+        "NonUnitalNonAssocSemiring"
+      ],
+      "depends_on_value_pruned": [
+        "NonUnitalNonAssocSemiring"
+      ]
+    },
+    {
+      "id": "NonUnitalNonAssocSemiring.toMulZeroClass",
+      "kind": "definition",
+      "depends_on_type": [
+        "MulZeroClass",
+        "NonUnitalNonAssocSemiring"
+      ],
+      "depends_on_value_pruned": [
+        "AddCommMonoid.toAddMonoid",
+        "AddMonoid.toZero",
+        "MulZeroClass.mk",
+        "NonUnitalNonAssocSemiring",
+        "NonUnitalNonAssocSemiring.mul_zero",
+        "NonUnitalNonAssocSemiring.toAddCommMonoid",
+        "NonUnitalNonAssocSemiring.toMul",
+        "NonUnitalNonAssocSemiring.zero_mul"
+      ]
+    },
+    {
+      "id": "NonUnitalNonAssocSemiring.zero_mul",
+      "kind": "theorem",
+      "depends_on_type": [
+        "AddCommMonoid.toAddMonoid",
+        "AddMonoid.toZero",
+        "Eq",
+        "HMul.hMul",
+        "NonUnitalNonAssocSemiring",
+        "NonUnitalNonAssocSemiring.toAddCommMonoid",
+        "NonUnitalNonAssocSemiring.toMul",
+        "OfNat.ofNat",
+        "Zero.toOfNat0",
+        "instHMul"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "OfNat",
+      "kind": "inductive",
+      "depends_on_type": [
+        "Nat"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "OfNat.mk",
+      "kind": "constructor",
+      "depends_on_type": [
+        "Nat",
+        "OfNat"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "OfNat.ofNat",
+      "kind": "definition",
+      "depends_on_type": [
+        "Nat",
+        "OfNat"
+      ],
+      "depends_on_value_pruned": [
+        "Nat",
+        "OfNat"
+      ]
+    },
+    {
+      "id": "One",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "One.one",
+      "kind": "definition",
+      "depends_on_type": [
+        "One"
+      ],
+      "depends_on_value_pruned": [
+        "One"
+      ]
+    },
+    {
+      "id": "One.toOfNat1",
+      "kind": "definition",
+      "depends_on_type": [
+        "OfNat",
+        "One"
+      ],
+      "depends_on_value_pruned": [
+        "OfNat.mk",
+        "One",
+        "One.one"
+      ]
+    },
+    {
+      "id": "PProd",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "PProd.mk",
+      "kind": "constructor",
+      "depends_on_type": [
+        "PProd"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "PUnit",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "PUnit.unit",
+      "kind": "constructor",
+      "depends_on_type": [
+        "PUnit"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "PartialOrder",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "PartialOrder.toPreorder",
+      "kind": "definition",
+      "depends_on_type": [
+        "PartialOrder",
+        "Preorder"
+      ],
+      "depends_on_value_pruned": [
+        "PartialOrder"
+      ]
+    },
+    {
+      "id": "Preorder",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Preorder.toLE",
+      "kind": "definition",
+      "depends_on_type": [
+        "LE",
+        "Preorder"
+      ],
+      "depends_on_value_pruned": [
+        "Preorder"
+      ]
+    },
+    {
+      "id": "Preorder.toLT",
+      "kind": "definition",
+      "depends_on_type": [
+        "LT",
+        "Preorder"
+      ],
+      "depends_on_value_pruned": [
+        "Preorder"
+      ]
+    },
+    {
+      "id": "Ring",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Ring.intCast_negSucc",
+      "kind": "theorem",
+      "depends_on_type": [
+        "Eq",
+        "HAdd.hAdd",
+        "Int.negSucc",
+        "IntCast.intCast",
+        "Nat",
+        "Nat.cast",
+        "Neg.neg",
+        "OfNat.ofNat",
+        "Ring",
+        "Ring.toIntCast",
+        "Ring.toNeg",
+        "Ring.toSemiring",
+        "Semiring.toNatCast",
+        "instAddNat",
+        "instHAdd",
+        "instOfNatNat"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Ring.intCast_ofNat",
+      "kind": "theorem",
+      "depends_on_type": [
+        "Eq",
+        "Int",
+        "IntCast.intCast",
+        "Nat",
+        "Nat.cast",
+        "Ring",
+        "Ring.toIntCast",
+        "Ring.toSemiring",
+        "Semiring.toNatCast",
+        "instNatCastInt"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Ring.neg_add_cancel",
+      "kind": "theorem",
+      "depends_on_type": [
+        "AddCommMonoid.toAddMonoid",
+        "AddMonoid.toAdd",
+        "AddMonoid.toZero",
+        "Eq",
+        "HAdd.hAdd",
+        "Neg.neg",
+        "OfNat.ofNat",
+        "Ring",
+        "Ring.toNeg",
+        "Ring.toSemiring",
+        "Semiring.toAddCommMonoid",
+        "Zero.toOfNat0",
+        "instHAdd"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Ring.sub_eq_add_neg",
+      "kind": "theorem",
+      "depends_on_type": [
+        "AddCommMonoid.toAddMonoid",
+        "AddMonoid.toAdd",
+        "Eq",
+        "HAdd.hAdd",
+        "HSub.hSub",
+        "Neg.neg",
+        "Ring",
+        "Ring.toNeg",
+        "Ring.toSemiring",
+        "Ring.toSub",
+        "Semiring.toAddCommMonoid",
+        "instHAdd",
+        "instHSub"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Ring.toAddGroupWithOne",
+      "kind": "definition",
+      "depends_on_type": [
+        "AddGroupWithOne",
+        "Ring"
+      ],
+      "depends_on_value_pruned": [
+        "AddCommMonoid.toAddMonoid",
+        "AddGroupWithOne.mk",
+        "AddMonoidWithOne.mk",
+        "Monoid.toOne",
+        "Ring",
+        "Ring.intCast_negSucc",
+        "Ring.intCast_ofNat",
+        "Ring.neg_add_cancel",
+        "Ring.sub_eq_add_neg",
+        "Ring.toIntCast",
+        "Ring.toNeg",
+        "Ring.toSemiring",
+        "Ring.toSub",
+        "Ring.toZSMul",
+        "Ring.zsmul_neg'",
+        "Ring.zsmul_succ'",
+        "Ring.zsmul_zero'",
+        "Semiring.natCast_succ",
+        "Semiring.natCast_zero",
+        "Semiring.toAddCommMonoid",
+        "Semiring.toMonoid",
+        "Semiring.toNatCast"
+      ]
+    },
+    {
+      "id": "Ring.toIntCast",
+      "kind": "definition",
+      "depends_on_type": [
+        "IntCast",
+        "Ring"
+      ],
+      "depends_on_value_pruned": [
+        "Ring"
+      ]
+    },
+    {
+      "id": "Ring.toNeg",
+      "kind": "definition",
+      "depends_on_type": [
+        "Neg",
+        "Ring"
+      ],
+      "depends_on_value_pruned": [
+        "Ring"
+      ]
+    },
+    {
+      "id": "Ring.toSemiring",
+      "kind": "definition",
+      "depends_on_type": [
+        "Ring",
+        "Semiring"
+      ],
+      "depends_on_value_pruned": [
+        "Ring"
+      ]
+    },
+    {
+      "id": "Ring.toSub",
+      "kind": "definition",
+      "depends_on_type": [
+        "Ring",
+        "Sub"
+      ],
+      "depends_on_value_pruned": [
+        "Ring"
+      ]
+    },
+    {
+      "id": "Ring.toZSMul",
+      "kind": "definition",
+      "depends_on_type": [
+        "Ring",
+        "ZSMul"
+      ],
+      "depends_on_value_pruned": [
+        "Ring"
+      ]
+    },
+    {
+      "id": "Ring.zsmul_neg'",
+      "kind": "theorem",
+      "depends_on_type": [
+        "Eq",
+        "HSMul.hSMul",
+        "Int",
+        "Int.negSucc",
+        "Nat",
+        "Nat.cast",
+        "Nat.succ",
+        "Neg.neg",
+        "Ring",
+        "Ring.toNeg",
+        "Ring.toZSMul",
+        "ZSMul.toSMul",
+        "instHSMul",
+        "instNatCastInt"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Ring.zsmul_succ'",
+      "kind": "theorem",
+      "depends_on_type": [
+        "AddCommMonoid.toAddMonoid",
+        "AddMonoid.toAdd",
+        "Eq",
+        "HAdd.hAdd",
+        "HSMul.hSMul",
+        "Int",
+        "Nat",
+        "Nat.cast",
+        "Nat.succ",
+        "Ring",
+        "Ring.toSemiring",
+        "Ring.toZSMul",
+        "Semiring.toAddCommMonoid",
+        "ZSMul.toSMul",
+        "instHAdd",
+        "instHSMul",
+        "instNatCastInt"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Ring.zsmul_zero'",
+      "kind": "theorem",
+      "depends_on_type": [
+        "AddCommMonoid.toAddMonoid",
+        "AddMonoid.toZero",
+        "Eq",
+        "HSMul.hSMul",
+        "Int",
+        "OfNat.ofNat",
+        "Ring",
+        "Ring.toSemiring",
+        "Ring.toZSMul",
+        "Semiring.toAddCommMonoid",
+        "ZSMul.toSMul",
+        "Zero.toOfNat0",
+        "instHSMul",
+        "instOfNat"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "SMul",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "SMul.mk",
+      "kind": "constructor",
+      "depends_on_type": [
+        "SMul"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "SMul.smul",
+      "kind": "definition",
+      "depends_on_type": [
+        "SMul"
+      ],
+      "depends_on_value_pruned": [
+        "SMul"
+      ]
+    },
+    {
+      "id": "SemilatticeInf",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "SemilatticeInf.inf",
+      "kind": "definition",
+      "depends_on_type": [
+        "SemilatticeInf"
+      ],
+      "depends_on_value_pruned": [
+        "SemilatticeInf"
+      ]
+    },
+    {
+      "id": "SemilatticeInf.mk",
+      "kind": "constructor",
+      "depends_on_type": [
+        "LE.le",
+        "PartialOrder",
+        "PartialOrder.toPreorder",
+        "Preorder.toLE",
+        "SemilatticeInf"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "SemilatticeInf.toMin",
+      "kind": "definition",
+      "depends_on_type": [
+        "Min",
+        "SemilatticeInf"
+      ],
+      "depends_on_value_pruned": [
+        "Min.mk",
+        "SemilatticeInf",
+        "SemilatticeInf.inf"
+      ]
+    },
+    {
+      "id": "SemilatticeInf.toPartialOrder",
+      "kind": "definition",
+      "depends_on_type": [
+        "PartialOrder",
+        "SemilatticeInf"
+      ],
+      "depends_on_value_pruned": [
+        "SemilatticeInf"
+      ]
+    },
+    {
+      "id": "SemilatticeSup",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "SemilatticeSup.mk",
+      "kind": "constructor",
+      "depends_on_type": [
+        "LE.le",
+        "PartialOrder",
+        "PartialOrder.toPreorder",
+        "Preorder.toLE",
+        "SemilatticeSup"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "SemilatticeSup.sup",
+      "kind": "definition",
+      "depends_on_type": [
+        "SemilatticeSup"
+      ],
+      "depends_on_value_pruned": [
+        "SemilatticeSup"
+      ]
+    },
+    {
+      "id": "SemilatticeSup.toMax",
+      "kind": "definition",
+      "depends_on_type": [
+        "Max",
+        "SemilatticeSup"
+      ],
+      "depends_on_value_pruned": [
+        "Max.mk",
+        "SemilatticeSup",
+        "SemilatticeSup.sup"
+      ]
+    },
+    {
+      "id": "SemilatticeSup.toPartialOrder",
+      "kind": "definition",
+      "depends_on_type": [
+        "PartialOrder",
+        "SemilatticeSup"
+      ],
+      "depends_on_value_pruned": [
+        "SemilatticeSup"
+      ]
+    },
+    {
+      "id": "Semiring",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Semiring.left_distrib",
+      "kind": "theorem",
+      "depends_on_type": [
+        "AddCommMonoid.toAddMonoid",
+        "AddMonoid.toAdd",
+        "Eq",
+        "HAdd.hAdd",
+        "HMul.hMul",
+        "Monoid.toMul",
+        "Semiring",
+        "Semiring.toAddCommMonoid",
+        "Semiring.toMonoid",
+        "instHAdd",
+        "instHMul"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Semiring.mul_zero",
+      "kind": "theorem",
+      "depends_on_type": [
+        "AddCommMonoid.toAddMonoid",
+        "AddMonoid.toZero",
+        "Eq",
+        "HMul.hMul",
+        "Monoid.toMul",
+        "OfNat.ofNat",
+        "Semiring",
+        "Semiring.toAddCommMonoid",
+        "Semiring.toMonoid",
+        "Zero.toOfNat0",
+        "instHMul"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Semiring.natCast_succ",
+      "kind": "theorem",
+      "depends_on_type": [
+        "AddCommMonoid.toAddMonoid",
+        "AddMonoid.toAdd",
+        "Eq",
+        "HAdd.hAdd",
+        "Monoid.toOne",
+        "Nat",
+        "NatCast.natCast",
+        "OfNat.ofNat",
+        "One.toOfNat1",
+        "Semiring",
+        "Semiring.toAddCommMonoid",
+        "Semiring.toMonoid",
+        "Semiring.toNatCast",
+        "instAddNat",
+        "instHAdd",
+        "instOfNatNat"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Semiring.natCast_zero",
+      "kind": "theorem",
+      "depends_on_type": [
+        "AddCommMonoid.toAddMonoid",
+        "AddMonoid.toZero",
+        "Eq",
+        "Nat",
+        "NatCast.natCast",
+        "OfNat.ofNat",
+        "Semiring",
+        "Semiring.toAddCommMonoid",
+        "Semiring.toNatCast",
+        "Zero.toOfNat0",
+        "instOfNatNat"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Semiring.right_distrib",
+      "kind": "theorem",
+      "depends_on_type": [
+        "AddCommMonoid.toAddMonoid",
+        "AddMonoid.toAdd",
+        "Eq",
+        "HAdd.hAdd",
+        "HMul.hMul",
+        "Monoid.toMul",
+        "Semiring",
+        "Semiring.toAddCommMonoid",
+        "Semiring.toMonoid",
+        "instHAdd",
+        "instHMul"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Semiring.toAddCommMonoid",
+      "kind": "definition",
+      "depends_on_type": [
+        "AddCommMonoid",
+        "Semiring"
+      ],
+      "depends_on_value_pruned": [
+        "Semiring"
+      ]
+    },
+    {
+      "id": "Semiring.toMonoid",
+      "kind": "definition",
+      "depends_on_type": [
+        "Monoid",
+        "Semiring"
+      ],
+      "depends_on_value_pruned": [
+        "Semiring"
+      ]
+    },
+    {
+      "id": "Semiring.toNatCast",
+      "kind": "definition",
+      "depends_on_type": [
+        "NatCast",
+        "Semiring"
+      ],
+      "depends_on_value_pruned": [
+        "Semiring"
+      ]
+    },
+    {
+      "id": "Semiring.toNonAssocSemiring",
+      "kind": "definition",
+      "depends_on_type": [
+        "NonAssocSemiring",
+        "Semiring"
+      ],
+      "depends_on_value_pruned": [
+        "Monoid.mul_one",
+        "Monoid.one_mul",
+        "Monoid.toMul",
+        "Monoid.toOne",
+        "NonAssocSemiring.mk",
+        "NonUnitalNonAssocSemiring.mk",
+        "Semiring",
+        "Semiring.left_distrib",
+        "Semiring.mul_zero",
+        "Semiring.natCast_succ",
+        "Semiring.natCast_zero",
+        "Semiring.right_distrib",
+        "Semiring.toAddCommMonoid",
+        "Semiring.toMonoid",
+        "Semiring.toNatCast",
+        "Semiring.zero_mul"
+      ]
+    },
+    {
+      "id": "Semiring.zero_mul",
+      "kind": "theorem",
+      "depends_on_type": [
+        "AddCommMonoid.toAddMonoid",
+        "AddMonoid.toZero",
+        "Eq",
+        "HMul.hMul",
+        "Monoid.toMul",
+        "OfNat.ofNat",
+        "Semiring",
+        "Semiring.toAddCommMonoid",
+        "Semiring.toMonoid",
+        "Zero.toOfNat0",
+        "instHMul"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Set",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Set.Mem",
+      "kind": "definition",
+      "depends_on_type": [
+        "Set"
+      ],
+      "depends_on_value_pruned": [
+        "Set"
+      ]
+    },
+    {
+      "id": "Set.instMembership",
+      "kind": "definition",
+      "depends_on_type": [
+        "Membership",
+        "Set"
+      ],
+      "depends_on_value_pruned": [
+        "Membership.mk",
+        "Set",
+        "Set.Mem"
+      ]
+    },
+    {
+      "id": "Sub",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Sub.sub",
+      "kind": "definition",
+      "depends_on_type": [
+        "Sub"
+      ],
+      "depends_on_value_pruned": [
+        "Sub"
+      ]
+    },
+    {
+      "id": "SubNegMonoid",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "SubNegMonoid.mk",
+      "kind": "constructor",
+      "depends_on_type": [
+        "AddMonoid",
+        "AddMonoid.toAdd",
+        "AddMonoid.toZero",
+        "Eq",
+        "HAdd.hAdd",
+        "HSMul.hSMul",
+        "HSub.hSub",
+        "Int",
+        "Int.negSucc",
+        "Nat",
+        "Nat.cast",
+        "Nat.succ",
+        "Neg",
+        "Neg.neg",
+        "OfNat.ofNat",
+        "Sub",
+        "SubNegMonoid",
+        "ZSMul",
+        "ZSMul.toSMul",
+        "Zero.toOfNat0",
+        "autoParam",
+        "instHAdd",
+        "instHSMul",
+        "instHSub",
+        "instNatCastInt",
+        "instOfNat"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "SubNegMonoid.toAddMonoid",
+      "kind": "definition",
+      "depends_on_type": [
+        "AddMonoid",
+        "SubNegMonoid"
+      ],
+      "depends_on_value_pruned": [
+        "SubNegMonoid"
+      ]
+    },
+    {
+      "id": "SubNegMonoid.toNeg",
+      "kind": "definition",
+      "depends_on_type": [
+        "Neg",
+        "SubNegMonoid"
+      ],
+      "depends_on_value_pruned": [
+        "SubNegMonoid"
+      ]
+    },
+    {
+      "id": "SubNegMonoid.toSub",
+      "kind": "definition",
+      "depends_on_type": [
+        "Sub",
+        "SubNegMonoid"
+      ],
+      "depends_on_value_pruned": [
+        "SubNegMonoid"
+      ]
+    },
+    {
+      "id": "ZSMul",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "ZSMul.toSMul",
+      "kind": "definition",
+      "depends_on_type": [
+        "Int",
+        "SMul",
+        "ZSMul"
+      ],
+      "depends_on_value_pruned": [
+        "Int",
+        "SMul.mk",
+        "ZSMul",
+        "ZSMul.zsmul"
+      ]
+    },
+    {
+      "id": "ZSMul.zsmul",
+      "kind": "definition",
+      "depends_on_type": [
+        "Int",
+        "ZSMul"
+      ],
+      "depends_on_value_pruned": [
+        "ZSMul"
+      ]
+    },
+    {
+      "id": "Zero",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "Zero.toOfNat0",
+      "kind": "definition",
+      "depends_on_type": [
+        "OfNat",
+        "Zero"
+      ],
+      "depends_on_value_pruned": [
+        "OfNat.mk",
+        "Zero",
+        "Zero.zero"
+      ]
+    },
+    {
+      "id": "Zero.zero",
+      "kind": "definition",
+      "depends_on_type": [
+        "Zero"
+      ],
+      "depends_on_value_pruned": [
+        "Zero"
+      ]
+    },
+    {
+      "id": "autoParam",
+      "kind": "definition",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "inferInstance",
+      "kind": "definition",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "instAddNat",
+      "kind": "definition",
+      "depends_on_type": [
+        "Add",
+        "Nat"
+      ],
+      "depends_on_value_pruned": [
+        "Add.mk",
+        "Nat",
+        "Nat.add"
+      ]
+    },
+    {
+      "id": "instDistribLatticeOfLinearOrder",
+      "kind": "definition",
+      "depends_on_type": [
+        "DistribLattice",
+        "LinearOrder"
+      ],
+      "depends_on_value_pruned": [
+        "DistribLattice.mk",
+        "LinearOrder",
+        "LinearOrder.toLattice"
+      ]
+    },
+    {
+      "id": "instDistribOfSemiring",
+      "kind": "definition",
+      "depends_on_type": [
+        "Distrib",
+        "Semiring"
+      ],
+      "depends_on_value_pruned": [
+        "Distrib",
+        "NonAssocSemiring.toNonUnitalNonAssocSemiring",
+        "NonUnitalNonAssocSemiring.toDistrib",
+        "Semiring",
+        "Semiring.toNonAssocSemiring",
+        "inferInstance"
+      ]
+    },
+    {
+      "id": "instHAdd",
+      "kind": "definition",
+      "depends_on_type": [
+        "Add",
+        "HAdd"
+      ],
+      "depends_on_value_pruned": [
+        "Add",
+        "Add.add",
+        "HAdd.mk"
+      ]
+    },
+    {
+      "id": "instHMul",
+      "kind": "definition",
+      "depends_on_type": [
+        "HMul",
+        "Mul"
+      ],
+      "depends_on_value_pruned": [
+        "HMul.mk",
+        "Mul",
+        "Mul.mul"
+      ]
+    },
+    {
+      "id": "instHSMul",
+      "kind": "definition",
+      "depends_on_type": [
+        "HSMul",
+        "SMul"
+      ],
+      "depends_on_value_pruned": [
+        "HSMul.mk",
+        "SMul",
+        "SMul.smul"
+      ]
+    },
+    {
+      "id": "instHSub",
+      "kind": "definition",
+      "depends_on_type": [
+        "HSub",
+        "Sub"
+      ],
+      "depends_on_value_pruned": [
+        "HSub.mk",
+        "Sub",
+        "Sub.sub"
+      ]
+    },
+    {
+      "id": "instMulZeroClassOfSemiring",
+      "kind": "definition",
+      "depends_on_type": [
+        "MulZeroClass",
+        "Semiring"
+      ],
+      "depends_on_value_pruned": [
+        "MulZeroClass",
+        "NonAssocSemiring.toNonUnitalNonAssocSemiring",
+        "NonUnitalNonAssocSemiring.toMulZeroClass",
+        "Semiring",
+        "Semiring.toNonAssocSemiring",
+        "inferInstance"
+      ]
+    },
+    {
+      "id": "instNatCastInt",
+      "kind": "definition",
+      "depends_on_type": [
+        "Int",
+        "NatCast"
+      ],
+      "depends_on_value_pruned": [
+        "Int",
+        "Int.ofNat",
+        "Nat",
+        "NatCast.mk"
+      ]
+    },
+    {
+      "id": "instOfNat",
+      "kind": "definition",
+      "depends_on_type": [
+        "Int",
+        "Nat",
+        "OfNat"
+      ],
+      "depends_on_value_pruned": [
+        "Int",
+        "Int.ofNat",
+        "Nat",
+        "OfNat.mk"
+      ]
+    },
+    {
+      "id": "instOfNatNat",
+      "kind": "definition",
+      "depends_on_type": [
+        "Nat",
+        "OfNat"
+      ],
+      "depends_on_value_pruned": [
+        "Nat",
+        "OfNat.mk"
+      ]
+    },
+    {
+      "id": "le_max_left",
+      "kind": "theorem",
+      "depends_on_type": [
+        "LE.le",
+        "LinearOrder",
+        "LinearOrder.toMax",
+        "LinearOrder.toPartialOrder",
+        "Max.max",
+        "PartialOrder.toPreorder",
+        "Preorder.toLE"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "le_max_right",
+      "kind": "theorem",
+      "depends_on_type": [
+        "LE.le",
+        "LinearOrder",
+        "LinearOrder.toMax",
+        "LinearOrder.toPartialOrder",
+        "Max.max",
+        "PartialOrder.toPreorder",
+        "Preorder.toLE"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "le_min",
+      "kind": "theorem",
+      "depends_on_type": [
+        "LE.le",
+        "LinearOrder",
+        "LinearOrder.toMin",
+        "LinearOrder.toPartialOrder",
+        "Min.min",
+        "PartialOrder.toPreorder",
+        "Preorder.toLE"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "max_le",
+      "kind": "theorem",
+      "depends_on_type": [
+        "LE.le",
+        "LinearOrder",
+        "LinearOrder.toMax",
+        "LinearOrder.toPartialOrder",
+        "Max.max",
+        "PartialOrder.toPreorder",
+        "Preorder.toLE"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "min_le_left",
+      "kind": "theorem",
+      "depends_on_type": [
+        "LE.le",
+        "LinearOrder",
+        "LinearOrder.toMin",
+        "LinearOrder.toPartialOrder",
+        "Min.min",
+        "PartialOrder.toPreorder",
+        "Preorder.toLE"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "min_le_right",
+      "kind": "theorem",
+      "depends_on_type": [
+        "LE.le",
+        "LinearOrder",
+        "LinearOrder.toMin",
+        "LinearOrder.toPartialOrder",
+        "Min.min",
+        "PartialOrder.toPreorder",
+        "Preorder.toLE"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "monovaryOn_iff_forall_mul_nonneg",
+      "kind": "theorem",
+      "depends_on_type": [
+        "AddGroup.toSubNegMonoid",
+        "AddGroupWithOne.toAddGroup",
+        "Distrib.toMul",
+        "DistribLattice.toLattice",
+        "HMul.hMul",
+        "HSub.hSub",
+        "Iff",
+        "IsStrictOrderedRing",
+        "LE.le",
+        "Lattice.toSemilatticeInf",
+        "LinearOrder",
+        "Membership.mem",
+        "MonovaryOn",
+        "MulZeroClass.toZero",
+        "OfNat.ofNat",
+        "PartialOrder.toPreorder",
+        "Preorder.toLE",
+        "Ring",
+        "Ring.toAddGroupWithOne",
+        "Ring.toSemiring",
+        "SemilatticeInf.toPartialOrder",
+        "Set",
+        "Set.instMembership",
+        "SubNegMonoid.toSub",
+        "Zero.toOfNat0",
+        "instDistribLatticeOfLinearOrder",
+        "instDistribOfSemiring",
+        "instHMul",
+        "instHSub",
+        "instMulZeroClassOfSemiring"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "outParam",
+      "kind": "definition",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    }
+  ]
+}
