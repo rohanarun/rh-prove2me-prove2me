@@ -2,16 +2,16 @@
   "batch_count": 5,
   "batches": [
     [
-      "BSD.TrackA.HeegnerPoints.heegnerPoint"
+      "BSD.TrackA.HeegnerPoints.heegnerFamily"
     ],
     [
-      "BSD.TrackA.DerivedLValue.lDerivativeAtOne"
+      "BSD.TrackA.DerivedLValue.derivativeLValue"
     ],
     [
-      "BSD.TrackA.GZHeight.grossZagierHeightFormula"
+      "BSD.TrackA.GZHeight.grossZagierHeight"
     ],
     [
-      "BSD.TrackA.KolyvaginDescent.kolyvaginEulerSystemBound"
+      "BSD.TrackA.KolyvaginDescent.kolyvaginBound"
     ],
     [
       "BSD.TrackA.Root.solution"

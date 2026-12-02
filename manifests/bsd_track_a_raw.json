@@ -5,7 +5,7 @@
   ],
   "declarations": [
     {
-      "name": "BSD.TrackA.HeegnerPoints.heegnerPoint",
+      "name": "BSD.TrackA.HeegnerPoints.heegnerFamily",
       "kind": "definition",
       "typeConstants": [
         "CommRing"
@@ -13,50 +13,45 @@
       "valueConstants": []
     },
     {
-      "name": "BSD.TrackA.DerivedLValue.lDerivativeAtOne",
+      "name": "BSD.TrackA.DerivedLValue.derivativeLValue",
       "kind": "definition",
       "typeConstants": [
         "CommRing"
       ],
       "valueConstants": [
-        "BSD.TrackA.HeegnerPoints.heegnerPoint"
+        "BSD.TrackA.HeegnerPoints.heegnerFamily"
       ]
     },
     {
-      "name": "BSD.TrackA.GZHeight.grossZagierHeightFormula",
-      "kind": "theorem",
+      "name": "BSD.TrackA.GZHeight.grossZagierHeight",
+      "kind": "definition",
       "typeConstants": [
-        "BSD.TrackA.HeegnerPoints.heegnerPoint",
-        "BSD.TrackA.DerivedLValue.lDerivativeAtOne"
+        "CommRing"
       ],
       "valueConstants": [
-        "BSD.TrackA.HeegnerPoints.heegnerPoint",
-        "BSD.TrackA.DerivedLValue.lDerivativeAtOne"
+        "BSD.TrackA.HeegnerPoints.heegnerFamily",
+        "BSD.TrackA.DerivedLValue.derivativeLValue"
       ]
     },
     {
-      "name": "BSD.TrackA.KolyvaginDescent.kolyvaginEulerSystemBound",
+      "name": "BSD.TrackA.KolyvaginDescent.kolyvaginBound",
       "kind": "theorem",
       "typeConstants": [
-        "BSD.TrackA.HeegnerPoints.heegnerPoint",
-        "BSD.TrackA.GZHeight.grossZagierHeightFormula"
+        "BSD.TrackA.HeegnerPoints.heegnerFamily",
+        "BSD.TrackA.GZHeight.grossZagierHeight"
       ],
       "valueConstants": [
-        "BSD.TrackA.HeegnerPoints.heegnerPoint",
-        "BSD.TrackA.GZHeight.grossZagierHeightFormula"
+        "BSD.TrackA.HeegnerPoints.heegnerFamily"
       ]
     },
     {
       "name": "BSD.TrackA.Root.solution",
       "kind": "theorem",
       "typeConstants": [
-        "BSD.TrackA.GZHeight.grossZagierHeightFormula",
-        "BSD.TrackA.KolyvaginDescent.kolyvaginEulerSystemBound"
+        "BSD.TrackA.GZHeight.grossZagierHeight",
+        "BSD.TrackA.KolyvaginDescent.kolyvaginBound"
       ],
-      "valueConstants": [
-        "BSD.TrackA.GZHeight.grossZagierHeightFormula",
-        "BSD.TrackA.KolyvaginDescent.kolyvaginEulerSystemBound"
-      ]
+      "valueConstants": []
     }
   ]
 }
