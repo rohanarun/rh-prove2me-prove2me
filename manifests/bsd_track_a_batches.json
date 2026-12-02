@@ -1,0 +1,20 @@
+{
+  "batch_count": 5,
+  "batches": [
+    [
+      "BSD.TrackA.HeegnerPoints.heegnerPoint"
+    ],
+    [
+      "BSD.TrackA.DerivedLValue.lDerivativeAtOne"
+    ],
+    [
+      "BSD.TrackA.GZHeight.grossZagierHeightFormula"
+    ],
+    [
+      "BSD.TrackA.KolyvaginDescent.kolyvaginEulerSystemBound"
+    ],
+    [
+      "BSD.TrackA.Root.solution"
+    ]
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "card_count": 5,
+  "cards": [
+    {
+      "card_id": "BSD.TrackA.HeegnerPoints.heegnerPoint",
+      "kind": "definition",
+      "batch_index": 0,
+      "batch_count": 5,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "BSD.TrackA.DerivedLValue.lDerivativeAtOne",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 5,
+      "prerequisites": [
+        "BSD.TrackA.HeegnerPoints.heegnerPoint"
+      ],
+      "prerequisite_batches": {
+        "BSD.TrackA.HeegnerPoints.heegnerPoint": 0
+      }
+    },
+    {
+      "card_id": "BSD.TrackA.GZHeight.grossZagierHeightFormula",
+      "kind": "theorem",
+      "batch_index": 2,
+      "batch_count": 5,
+      "prerequisites": [
+        "BSD.TrackA.DerivedLValue.lDerivativeAtOne",
+        "BSD.TrackA.HeegnerPoints.heegnerPoint"
+      ],
+      "prerequisite_batches": {
+        "BSD.TrackA.DerivedLValue.lDerivativeAtOne": 1,
+        "BSD.TrackA.HeegnerPoints.heegnerPoint": 0
+      }
+    },
+    {
+      "card_id": "BSD.TrackA.KolyvaginDescent.kolyvaginEulerSystemBound",
+      "kind": "theorem",
+      "batch_index": 3,
+      "batch_count": 5,
+      "prerequisites": [
+        "BSD.TrackA.GZHeight.grossZagierHeightFormula",
+        "BSD.TrackA.HeegnerPoints.heegnerPoint"
+      ],
+      "prerequisite_batches": {
+        "BSD.TrackA.GZHeight.grossZagierHeightFormula": 2,
+        "BSD.TrackA.HeegnerPoints.heegnerPoint": 0
+      }
+    },
+    {
+      "card_id": "BSD.TrackA.Root.solution",
+      "kind": "theorem",
+      "batch_index": 4,
+      "batch_count": 5,
+      "prerequisites": [
+        "BSD.TrackA.GZHeight.grossZagierHeightFormula",
+        "BSD.TrackA.KolyvaginDescent.kolyvaginEulerSystemBound"
+      ],
+      "prerequisite_batches": {
+        "BSD.TrackA.GZHeight.grossZagierHeightFormula": 2,
+        "BSD.TrackA.KolyvaginDescent.kolyvaginEulerSystemBound": 3
+      }
+    }
+  ]
+}

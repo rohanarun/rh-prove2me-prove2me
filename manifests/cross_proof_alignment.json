@@ -23,9 +23,17 @@
       ],
       "missing_targets": [],
       "milestone_count": 3
+    },
+    {
+      "proof_label": "bsd-track-a",
+      "targets": [
+        "BSD.TrackA.Root.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 5
     }
   ],
-  "aligned_group_count": 7,
+  "aligned_group_count": 12,
   "aligned_groups": [
     {
       "canonical_key": "conductorsubring",
@@ -52,6 +60,54 @@
       ]
     },
     {
+      "canonical_key": "grosszagierheightformula",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a",
+          "node_id": "BSD.TrackA.GZHeight.grossZagierHeightFormula",
+          "kind": "theorem",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "heegnerpoint",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a",
+          "node_id": "BSD.TrackA.HeegnerPoints.heegnerPoint",
+          "kind": "definition",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "kolyvagineulersystembound",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a",
+          "node_id": "BSD.TrackA.KolyvaginDescent.kolyvaginEulerSystemBound",
+          "kind": "theorem",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "lderivativeatone",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a",
+          "node_id": "BSD.TrackA.DerivedLValue.lDerivativeAtOne",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
       "canonical_key": "riemannzetazerosonline",
       "proof_count": 1,
       "nodes": [
@@ -60,6 +116,18 @@
           "node_id": "RiemannZetaZerosOnLine",
           "kind": "definition",
           "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "root",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a",
+          "node_id": "BSD.TrackA.Root.solution",
+          "kind": "theorem",
+          "prereq_count": 2
         }
       ]
     },

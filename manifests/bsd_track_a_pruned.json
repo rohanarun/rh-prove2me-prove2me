@@ -1,0 +1,50 @@
+{
+  "targets": [
+    "BSD.TrackA.Root.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 5,
+  "milestones": [
+    {
+      "id": "BSD.TrackA.DerivedLValue.lDerivativeAtOne",
+      "kind": "definition",
+      "depends_on_type": [],
+      "depends_on_value_pruned": [
+        "BSD.TrackA.HeegnerPoints.heegnerPoint"
+      ]
+    },
+    {
+      "id": "BSD.TrackA.GZHeight.grossZagierHeightFormula",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackA.DerivedLValue.lDerivativeAtOne",
+        "BSD.TrackA.HeegnerPoints.heegnerPoint"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackA.HeegnerPoints.heegnerPoint",
+      "kind": "definition",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackA.KolyvaginDescent.kolyvaginEulerSystemBound",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackA.GZHeight.grossZagierHeightFormula",
+        "BSD.TrackA.HeegnerPoints.heegnerPoint"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackA.Root.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackA.GZHeight.grossZagierHeightFormula",
+        "BSD.TrackA.KolyvaginDescent.kolyvaginEulerSystemBound"
+      ],
+      "depends_on_value_pruned": []
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "moduleCount": 5,
+  "directImports": [
+    "Mathlib"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.TrackA.HeegnerPoints.heegnerPoint",
+      "kind": "definition",
+      "typeConstants": [
+        "CommRing"
+      ],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.TrackA.DerivedLValue.lDerivativeAtOne",
+      "kind": "definition",
+      "typeConstants": [
+        "CommRing"
+      ],
+      "valueConstants": [
+        "BSD.TrackA.HeegnerPoints.heegnerPoint"
+      ]
+    },
+    {
+      "name": "BSD.TrackA.GZHeight.grossZagierHeightFormula",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.TrackA.HeegnerPoints.heegnerPoint",
+        "BSD.TrackA.DerivedLValue.lDerivativeAtOne"
+      ],
+      "valueConstants": [
+        "BSD.TrackA.HeegnerPoints.heegnerPoint",
+        "BSD.TrackA.DerivedLValue.lDerivativeAtOne"
+      ]
+    },
+    {
+      "name": "BSD.TrackA.KolyvaginDescent.kolyvaginEulerSystemBound",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.TrackA.HeegnerPoints.heegnerPoint",
+        "BSD.TrackA.GZHeight.grossZagierHeightFormula"
+      ],
+      "valueConstants": [
+        "BSD.TrackA.HeegnerPoints.heegnerPoint",
+        "BSD.TrackA.GZHeight.grossZagierHeightFormula"
+      ]
+    },
+    {
+      "name": "BSD.TrackA.Root.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.TrackA.GZHeight.grossZagierHeightFormula",
+        "BSD.TrackA.KolyvaginDescent.kolyvaginEulerSystemBound"
+      ],
+      "valueConstants": [
+        "BSD.TrackA.GZHeight.grossZagierHeightFormula",
+        "BSD.TrackA.KolyvaginDescent.kolyvaginEulerSystemBound"
+      ]
+    }
+  ]
+}
