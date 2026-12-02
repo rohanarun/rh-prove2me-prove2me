@@ -1,0 +1,22 @@
+{
+  "published_items": [
+    {
+      "kind": "definition",
+      "name": "RiemannZetaZerosOnLineProp",
+      "job_id": "920c77e2-f1e0-4902-a5e1-5e4f4058b17a",
+      "theorem_id": "53c94f79-c78c-58ed-be62-a050240b4bde",
+      "status": "PUBLISHED",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "rh-main-repo/src/Statements.lean (RiemannZetaZerosOnLine)"
+    },
+    {
+      "kind": "problem",
+      "name": "RiemannZetaZerosOnLineTheorem",
+      "job_id": "9e358ebc-91c2-4170-afee-9007c6dfb14b",
+      "theorem_id": "8c7bc2d5-a3b7-5bfc-a0b4-ea59ec1e1493",
+      "status": "PUBLISHED",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "rh-main-repo/src/Statements.lean (RiemannZetaZerosOnLine)"
+    }
+  ]
+}
