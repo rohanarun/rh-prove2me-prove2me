@@ -45,7 +45,7 @@ def classifyConstant (ci : ConstantInfo) : String :=
 
 def extractFromEnv (env : Environment) : ProofDagExport :=
   let directImports := env.header.imports.map (·.module)
-  let decls := env.constants.foldl (init := (#[] : Array DeclNode)) fun acc name ci =>
+  let decls := env.constants.map₁.foldl (init := (#[] : Array DeclNode)) fun acc name ci =>
     let typeConsts := collectConstantsFromExpr ci.type
     let valueConsts := match ci.value? with
       | some v => collectConstantsFromExpr v
@@ -70,3 +70,8 @@ def dumpDagJson (modules : Array Name) : IO String := do
   return (toJson exported).compress
 
 end RhProve2Me
+
+def main (args : List String) : IO Unit := do
+  let mods := (args.map String.toName).toArray
+  let jsonStr ← RhProve2Me.dumpDagJson mods
+  IO.println jsonStr
