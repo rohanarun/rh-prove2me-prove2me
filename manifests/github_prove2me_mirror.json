@@ -1,0 +1,202 @@
+{
+  "repository": "rohanarun/rh-prove2me-prove2me",
+  "branch": "main",
+  "published_count": 11,
+  "published_items": [
+    {
+      "kind": "definition",
+      "name": "RiemannZetaZerosOnLineProp",
+      "job_id": "920c77e2-f1e0-4902-a5e1-5e4f4058b17a",
+      "theorem_id": "53c94f79-c78c-58ed-be62-a050240b4bde",
+      "status": "PUBLISHED",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "rh-main-repo/src/Statements.lean (RiemannZetaZerosOnLine)"
+    },
+    {
+      "kind": "problem",
+      "name": "RiemannZetaZerosOnLineTheorem",
+      "job_id": "9e358ebc-91c2-4170-afee-9007c6dfb14b",
+      "theorem_id": "8c7bc2d5-a3b7-5bfc-a0b4-ea59ec1e1493",
+      "status": "PUBLISHED",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "rh-main-repo/src/Statements.lean (RiemannZetaZerosOnLine)"
+    },
+    {
+      "kind": "definition",
+      "name": "GU31DivisibilityProp",
+      "job_id": "be7f66e4-c8be-4b03-a88a-4c42d0ba0917",
+      "theorem_id": "c845068e-7339-5324-be03-0cba83536d6b",
+      "status": "PUBLISHED",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Definitions/BSDTrackC.lean (BSD-P2M-TrackC-GU31)"
+    },
+    {
+      "kind": "problem",
+      "name": "GU31DivisibilityTheorem",
+      "job_id": "4a19d9b3-5048-4857-b6f3-3c51875c5e8e",
+      "theorem_id": "c723b301-5c27-5b5a-89ae-f494f7911744",
+      "status": "PUBLISHED",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Theorems/Thm_C_GU31_Divisibility.lean (BSD-P2M-TrackC-GU31)"
+    },
+    {
+      "kind": "definition",
+      "name": "RhDirichletLNonTrivialZerosProp",
+      "job_id": "19874499-4534-4c35-a647-ca5121f3f931",
+      "theorem_id": "61cb6132-2b05-57ab-bc04-f253b5818ff1",
+      "status": "PUBLISHED",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "rh_dirichlet_l"
+    },
+    {
+      "kind": "problem",
+      "name": "RhDirichletLNonTrivialZerosTheorem",
+      "job_id": "8ebfe061-e164-4b28-842e-720c8deac5ee",
+      "theorem_id": "4d5e5e5a-a9c5-53d5-b974-1aaf9c40cb5a",
+      "status": "PUBLISHED",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "rh_dirichlet_l"
+    },
+    {
+      "kind": "definition",
+      "name": "PrimitiveDirichletLZerosOnLine",
+      "theorem_title": "Critical-line zero condition for primitive Dirichlet L-functions",
+      "job_id": "7bd0646a-73be-4637-b240-300bee20d776",
+      "theorem_id": "c3a09d6d-8f4d-5bad-8c14-4d4dfbe377e8",
+      "status": "PUBLISHED",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Definitions/RHStatements.lean (PrimitiveDirichletLZerosOnLine)"
+    },
+    {
+      "kind": "definition",
+      "name": "BsdL0ConductorInclusionProp",
+      "job_id": "d90c2026-76d7-4a78-b413-052a886a781a",
+      "theorem_id": "154b4a5a-d692-5fe0-8586-5e834b60a99a",
+      "status": "PUBLISHED",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Definitions/BSDFoundation.lean (L0-CM-Quadratic)"
+    },
+    {
+      "kind": "problem",
+      "name": "BsdL0ConductorInclusionTheorem",
+      "job_id": "222f3b02-f686-47b6-b961-2d8619a4affc",
+      "theorem_id": "78d1568f-cd9b-5486-9cef-e22228728ad7",
+      "status": "PUBLISHED",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Theorems/Thm_L0_CM_ConductorInclusion.lean (L0-CM-Quadratic)"
+    },
+    {
+      "kind": "definition",
+      "name": "BsdTrackBKatoEulerSystemProp",
+      "theorem_title": "Skinner-Urban Eisenstein and Kato Euler System Relation",
+      "job_id": "063a2c96-7b2e-4106-bd0a-430189ffdf3c",
+      "theorem_id": "dfc18871-268c-58af-926a-9ae31225d461",
+      "status": "PUBLISHED",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Definitions/BSDTrackB.lean (BSD-P2M-TrackB-GU22-Kato)"
+    },
+    {
+      "kind": "definition",
+      "name": "BsdTrackADerivedLValueProp",
+      "theorem_title": "Analytic Rank One and Nonvanishing Derivative Condition",
+      "job_id": "5ed29db3-b844-4106-a540-c1a6c063d3f3",
+      "theorem_id": "0d1adcf2-6a89-5cc8-ba66-4ae8611e346b",
+      "status": "PUBLISHED",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Definitions/BSDTrackA.lean (BSD-P2M-TrackA-GZ-Kolyvagin)"
+    }
+  ],
+  "aligned_proofs": [
+    {
+      "proof_label": "rh-statements",
+      "targets": [
+        "RH.Thm_RiemannZetaZerosOnLine.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 2
+    },
+    {
+      "proof_label": "bsd-l0-cm",
+      "targets": [
+        "BSD.Thm_L0_CM_ConductorInclusion.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 2
+    },
+    {
+      "proof_label": "bsd-l0-elliptic-selmer",
+      "targets": [
+        "BSD.Thm_L0_Elliptic_Selmer.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
+    },
+    {
+      "proof_label": "bsd-l0-modularity-galois",
+      "targets": [
+        "BSD.Thm_L0_Modularity_Galois.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
+    },
+    {
+      "proof_label": "bsd-l0-foundation",
+      "targets": [
+        "BSD.L0.TargetInterface.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
+    },
+    {
+      "proof_label": "bsd-track-a",
+      "targets": [
+        "BSD.TrackA.Root.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 5
+    },
+    {
+      "proof_label": "bsd-track-b",
+      "targets": [
+        "BSD.TrackB.Root.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 5
+    },
+    {
+      "proof_label": "bsd-track-c",
+      "targets": [
+        "BSD.TrackC.Root.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "bsd-track-c-gu31",
+      "targets": [
+        "BSD.Thm_C_GU31_Divisibility.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    }
+  ],
+  "aligned_group_count": 29,
+  "graph_comparison_summary": {
+    "proof_count": 12,
+    "shared_node_count": 207,
+    "shared_canonical_key_count": 135
+  },
+  "theorem_ids_indexed": [
+    "0d1adcf2-6a89-5cc8-ba66-4ae8611e346b",
+    "154b4a5a-d692-5fe0-8586-5e834b60a99a",
+    "4d5e5e5a-a9c5-53d5-b974-1aaf9c40cb5a",
+    "53c94f79-c78c-58ed-be62-a050240b4bde",
+    "61cb6132-2b05-57ab-bc04-f253b5818ff1",
+    "78d1568f-cd9b-5486-9cef-e22228728ad7",
+    "8c7bc2d5-a3b7-5bfc-a0b4-ea59ec1e1493",
+    "c3a09d6d-8f4d-5bad-8c14-4d4dfbe377e8",
+    "c723b301-5c27-5b5a-89ae-f494f7911744",
+    "c845068e-7339-5324-be03-0cba83536d6b",
+    "dfc18871-268c-58af-926a-9ae31225d461"
+  ]
+}
