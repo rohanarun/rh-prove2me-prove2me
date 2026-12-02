@@ -1,0 +1,32 @@
+{
+  "targets": [
+    "BSD.Thm_L0_Modularity_Galois.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 3,
+  "milestones": [
+    {
+      "id": "BSD.L0.ModularityGalois.GaloisConditionData",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.L0.ModularityGalois.ModularitySelmerCompatStatement",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.L0.ModularityGalois.GaloisConditionData"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.Thm_L0_Modularity_Galois.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.L0.ModularityGalois.GaloisConditionData",
+        "BSD.L0.ModularityGalois.ModularitySelmerCompatStatement"
+      ],
+      "depends_on_value_pruned": []
+    }
+  ]
+}

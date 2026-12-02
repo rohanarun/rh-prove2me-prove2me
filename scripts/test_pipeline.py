@@ -151,6 +151,12 @@ def main() -> None:
             )
         )
         assert track_c_batches["batch_count"] == 4
+        galois_batches = json.loads(
+            (ROOT / "manifests" / "bsd_l0_modularity_galois_batches.json").read_text(
+                encoding="utf-8"
+            )
+        )
+        assert galois_batches["batch_count"] == 3
 
 
         cmp_out = tmp / "cmp_all.json"

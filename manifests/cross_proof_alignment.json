@@ -25,6 +25,14 @@
       "milestone_count": 3
     },
     {
+      "proof_label": "bsd-l0-modularity-galois",
+      "targets": [
+        "BSD.Thm_L0_Modularity_Galois.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
+    },
+    {
       "proof_label": "bsd-l0-foundation",
       "targets": [
         "BSD.L0.TargetInterface.solution"
@@ -65,7 +73,7 @@
       "milestone_count": 4
     }
   ],
-  "aligned_group_count": 26,
+  "aligned_group_count": 29,
   "aligned_groups": [
     {
       "canonical_key": "conductorsubring",
@@ -100,6 +108,18 @@
           "node_id": "BSD.TrackA.DerivedLValue.derivativeLValue",
           "kind": "definition",
           "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "galoisconditiondata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-l0-modularity-galois",
+          "node_id": "BSD.L0.ModularityGalois.GaloisConditionData",
+          "kind": "inductive",
+          "prereq_count": 0
         }
       ]
     },
@@ -248,6 +268,18 @@
       ]
     },
     {
+      "canonical_key": "modularityselmercompatstatement",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-l0-modularity-galois",
+          "node_id": "BSD.L0.ModularityGalois.ModularitySelmerCompatStatement",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
       "canonical_key": "riemannzetazerosonline",
       "proof_count": 1,
       "nodes": [
@@ -362,6 +394,18 @@
         {
           "proof_label": "bsd-l0-elliptic-selmer",
           "node_id": "BSD.Thm_L0_Elliptic_Selmer.solution",
+          "kind": "theorem",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_l0_modularity_galois",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-l0-modularity-galois",
+          "node_id": "BSD.Thm_L0_Modularity_Galois.solution",
           "kind": "theorem",
           "prereq_count": 2
         }

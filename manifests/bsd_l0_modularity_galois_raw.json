@@ -1,0 +1,46 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "Mathlib"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.L0.ModularityGalois.GaloisConditionData",
+      "kind": "inductive",
+      "typeConstants": [
+        "AddCommGroup",
+        "AddHom",
+        "AddSubgroup",
+        "Prop"
+      ],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.L0.ModularityGalois.ModularitySelmerCompatStatement",
+      "kind": "definition",
+      "typeConstants": [
+        "AddCommGroup",
+        "BSD.L0.ModularityGalois.GaloisConditionData",
+        "Prop"
+      ],
+      "valueConstants": [
+        "BSD.L0.ModularityGalois.GaloisConditionData.galois_map",
+        "BSD.L0.ModularityGalois.GaloisConditionData.local_condition_closed",
+        "BSD.L0.ModularityGalois.GaloisConditionData.modularity_lifted"
+      ]
+    },
+    {
+      "name": "BSD.Thm_L0_Modularity_Galois.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "AddCommGroup",
+        "BSD.L0.ModularityGalois.GaloisConditionData",
+        "BSD.L0.ModularityGalois.ModularitySelmerCompatStatement"
+      ],
+      "valueConstants": [
+        "BSD.L0.ModularityGalois.GaloisConditionData",
+        "BSD.L0.ModularityGalois.ModularitySelmerCompatStatement"
+      ]
+    }
+  ]
+}
