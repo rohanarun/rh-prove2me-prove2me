@@ -125,6 +125,26 @@ def main() -> None:
         assert cards_by_id["RH.main_thm"]["batch_index"] == 2
         assert cards_by_id["RH.main_thm"]["prerequisite_batches"] == {"BSD.helper_thm": 1}
 
+
+        align_out = tmp / "aligned.json"
+        subprocess.run(
+            [
+                "python3",
+                str(ROOT / "scripts" / "align_proofs.py"),
+                str(align_out),
+                "--proof",
+                "p1",
+                str(pruned_path),
+                "--proof",
+                "p2",
+                str(pruned_path),
+            ],
+            check=True,
+        )
+        aligned_data = json.loads(align_out.read_text(encoding="utf-8"))
+        assert aligned_data["aligned_group_count"] == 3
+        assert all(g["proof_count"] == 2 for g in aligned_data["aligned_groups"])
+
     print(
         f"ALL TESTS PASSED: live Init export ({len(init_export['declarations'])} decls), "
         f"prune_to_milestones.py, and upload_to_prove2me.py verified."

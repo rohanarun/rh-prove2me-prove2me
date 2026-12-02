@@ -1,0 +1,14 @@
+{
+  "batch_count": 3,
+  "batches": [
+    [
+      "BSD.L0.EllipticSelmer.selmerGroup"
+    ],
+    [
+      "BSD.L0.ModularityGalois.galoisRep"
+    ],
+    [
+      "BSD.L0.TargetInterface.solution"
+    ]
+  ]
+}

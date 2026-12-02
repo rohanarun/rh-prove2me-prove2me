@@ -1,0 +1,31 @@
+{
+  "targets": [
+    "BSD.L0.TargetInterface.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 3,
+  "milestones": [
+    {
+      "id": "BSD.L0.EllipticSelmer.selmerGroup",
+      "kind": "definition",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.L0.ModularityGalois.galoisRep",
+      "kind": "definition",
+      "depends_on_type": [],
+      "depends_on_value_pruned": [
+        "BSD.L0.EllipticSelmer.selmerGroup"
+      ]
+    },
+    {
+      "id": "BSD.L0.TargetInterface.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.L0.ModularityGalois.galoisRep"
+      ],
+      "depends_on_value_pruned": []
+    }
+  ]
+}

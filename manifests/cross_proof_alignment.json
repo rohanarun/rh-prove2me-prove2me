@@ -1,0 +1,115 @@
+{
+  "proofs": [
+    {
+      "proof_label": "rh-statements",
+      "targets": [
+        "RH.Thm_RiemannZetaZerosOnLine.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 2
+    },
+    {
+      "proof_label": "bsd-l0-cm",
+      "targets": [
+        "BSD.Thm_L0_CM_ConductorInclusion.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 2
+    },
+    {
+      "proof_label": "bsd-l0-foundation",
+      "targets": [
+        "BSD.L0.TargetInterface.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
+    }
+  ],
+  "aligned_group_count": 7,
+  "aligned_groups": [
+    {
+      "canonical_key": "conductorsubring",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-l0-cm",
+          "node_id": "BSD.Foundation.ConductorSubring",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "galoisrep",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-l0-foundation",
+          "node_id": "BSD.L0.ModularityGalois.galoisRep",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "riemannzetazerosonline",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-statements",
+          "node_id": "RiemannZetaZerosOnLine",
+          "kind": "definition",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "selmergroup",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-l0-foundation",
+          "node_id": "BSD.L0.EllipticSelmer.selmerGroup",
+          "kind": "definition",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "targetinterface",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-l0-foundation",
+          "node_id": "BSD.L0.TargetInterface.solution",
+          "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_l0_cm_conductorinclusion",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-l0-cm",
+          "node_id": "BSD.Thm_L0_CM_ConductorInclusion.solution",
+          "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_riemannzetazerosonline",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-statements",
+          "node_id": "RH.Thm_RiemannZetaZerosOnLine.solution",
+          "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    }
+  ]
+}

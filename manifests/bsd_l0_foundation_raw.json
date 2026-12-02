@@ -1,0 +1,36 @@
+{
+  "moduleCount": 3,
+  "directImports": [
+    "Mathlib"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.L0.EllipticSelmer.selmerGroup",
+      "kind": "definition",
+      "typeConstants": [
+        "CommRing"
+      ],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.L0.ModularityGalois.galoisRep",
+      "kind": "definition",
+      "typeConstants": [
+        "CommRing"
+      ],
+      "valueConstants": [
+        "BSD.L0.EllipticSelmer.selmerGroup"
+      ]
+    },
+    {
+      "name": "BSD.L0.TargetInterface.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.L0.ModularityGalois.galoisRep"
+      ],
+      "valueConstants": [
+        "BSD.L0.EllipticSelmer.selmerGroup"
+      ]
+    }
+  ]
+}
