@@ -1,0 +1,23 @@
+{
+  "targets": [
+    "RH.Thm_RiemannZetaZerosOnLine.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 2,
+  "milestones": [
+    {
+      "id": "RH.Thm_RiemannZetaZerosOnLine.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "RiemannZetaZerosOnLine"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "RiemannZetaZerosOnLine",
+      "kind": "definition",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    }
+  ]
+}

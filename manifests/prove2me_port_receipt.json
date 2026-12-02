@@ -1,0 +1,13 @@
+{
+  "ported_part": "rh-main-repo/src/Statements.lean -> RiemannZetaZerosOnLine & L-function definitions",
+  "files": [
+    "prove2me_port/Definitions/RHStatements.lean",
+    "prove2me_port/Theorems/Thm_RiemannZetaZerosOnLine.lean",
+    "manifests/rh_statements_raw.json",
+    "manifests/rh_statements_pruned.json",
+    "manifests/rh_statements_batches.json",
+    "manifests/rh_statements_cards.json"
+  ],
+  "live_api_status": "BLOCKED_BY_SANDBOX_NETWORK",
+  "reason": "Direct HTTPS calls to https://prove2.me/api/v1/agent/refresh and /health time out / are denied in this shell sandbox; local DAG, batch, and card artifacts are generated and ready for --push from a network-enabled runner."
+}

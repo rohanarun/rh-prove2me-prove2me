@@ -1,0 +1,61 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "Mathlib"
+  ],
+  "declarations": [
+    {
+      "name": "RiemannZetaZerosOnLine",
+      "kind": "definition",
+      "typeConstants": [
+        "Prop"
+      ],
+      "valueConstants": [
+        "riemannZeta"
+      ]
+    },
+    {
+      "name": "DirichletLNonvanishingRightOfHalf",
+      "kind": "definition",
+      "typeConstants": [
+        "Prop"
+      ],
+      "valueConstants": [
+        "DirichletCharacter.LFunction",
+        "DirichletCharacter"
+      ]
+    },
+    {
+      "name": "DirichletLZerosOnLine",
+      "kind": "definition",
+      "typeConstants": [
+        "Prop"
+      ],
+      "valueConstants": [
+        "DirichletCharacter.LFunction",
+        "DirichletCharacter"
+      ]
+    },
+    {
+      "name": "PrimitiveDirichletLZerosOnLine",
+      "kind": "definition",
+      "typeConstants": [
+        "Prop"
+      ],
+      "valueConstants": [
+        "DirichletCharacter.LFunction",
+        "DirichletCharacter"
+      ]
+    },
+    {
+      "name": "RH.Thm_RiemannZetaZerosOnLine.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "RiemannZetaZerosOnLine"
+      ],
+      "valueConstants": [
+        "RiemannZetaZerosOnLine"
+      ]
+    }
+  ]
+}
