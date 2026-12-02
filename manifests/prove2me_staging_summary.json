@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "pipeline_head": "0457487",
+  "target_api": "https://prove2.me/api/v1",
+  "live_published_count": 2,
+  "staged_track_count": 9,
+  "total_staged_cards": 439,
+  "tracks": [
+    {
+      "track": "rh-statements",
+      "batches": 2,
+      "cards": 2,
+      "status": "STAGED_PENDING_NETWORK_AND_KEY"
+    },
+    {
+      "track": "rh-isotropic-splitting",
+      "batches": 12,
+      "cards": 207,
+      "status": "STAGED_PENDING_NETWORK_AND_KEY"
+    },
+    {
+      "track": "rh-label-characters",
+      "batches": 12,
+      "cards": 207,
+      "status": "STAGED_PENDING_NETWORK_AND_KEY"
+    },
+    {
+      "track": "bsd-l0-cm",
+      "batches": 2,
+      "cards": 2,
+      "status": "STAGED_PENDING_NETWORK_AND_KEY"
+    },
+    {
+      "track": "bsd-l0-foundation",
+      "batches": 3,
+      "cards": 3,
+      "status": "STAGED_PENDING_NETWORK_AND_KEY"
+    },
+    {
+      "track": "bsd-track-a",
+      "batches": 5,
+      "cards": 5,
+      "status": "STAGED_PENDING_NETWORK_AND_KEY"
+    },
+    {
+      "track": "bsd-track-b",
+      "batches": 4,
+      "cards": 5,
+      "status": "STAGED_PENDING_NETWORK_AND_KEY"
+    },
+    {
+      "track": "bsd-track-c",
+      "batches": 4,
+      "cards": 4,
+      "status": "STAGED_PENDING_NETWORK_AND_KEY"
+    },
+    {
+      "track": "bsd-track-c-gu31",
+      "batches": 4,
+      "cards": 4,
+      "status": "STAGED_PENDING_NETWORK_AND_KEY"
+    }
+  ]
+}
