@@ -1,0 +1,45 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "Mathlib"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.TrackB.GU22EisensteinData",
+      "kind": "inductive",
+      "typeConstants": [
+        "CommRing"
+      ],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.TrackB.KatoEulerSystemData",
+      "kind": "inductive",
+      "typeConstants": [
+        "CommRing",
+        "BSD.TrackB.GU22EisensteinData"
+      ],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.TrackB.SkinnerUrbanKatoStatement",
+      "kind": "definition",
+      "typeConstants": [
+        "CommRing",
+        "BSD.TrackB.KatoEulerSystemData"
+      ],
+      "valueConstants": [
+        "BSD.TrackB.KatoEulerSystemData"
+      ]
+    },
+    {
+      "name": "BSD.TrackB.Thm_B_GU22_Kato.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.TrackB.KatoEulerSystemData",
+        "BSD.TrackB.SkinnerUrbanKatoStatement"
+      ],
+      "valueConstants": []
+    }
+  ]
+}

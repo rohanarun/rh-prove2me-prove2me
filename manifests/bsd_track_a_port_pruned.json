@@ -1,0 +1,42 @@
+{
+  "targets": [
+    "BSD.TrackA.Thm_A_GZ_Kolyvagin.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "BSD.TrackA.DerivedLValueData",
+      "kind": "inductive",
+      "depends_on_type": [
+        "BSD.TrackA.HeegnerFamilyData"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackA.GrossZagierKolyvaginStatement",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.TrackA.DerivedLValueData"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackA.DerivedLValueData"
+      ]
+    },
+    {
+      "id": "BSD.TrackA.HeegnerFamilyData",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackA.Thm_A_GZ_Kolyvagin.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackA.DerivedLValueData",
+        "BSD.TrackA.GrossZagierKolyvaginStatement"
+      ],
+      "depends_on_value_pruned": []
+    }
+  ]
+}

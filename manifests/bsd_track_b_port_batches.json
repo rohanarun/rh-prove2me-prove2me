@@ -1,0 +1,17 @@
+{
+  "batch_count": 4,
+  "batches": [
+    [
+      "BSD.TrackB.GU22EisensteinData"
+    ],
+    [
+      "BSD.TrackB.KatoEulerSystemData"
+    ],
+    [
+      "BSD.TrackB.SkinnerUrbanKatoStatement"
+    ],
+    [
+      "BSD.TrackB.Thm_B_GU22_Kato.solution"
+    ]
+  ]
+}

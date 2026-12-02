@@ -544,6 +544,46 @@
         "BSD.Thm_C_GU31_Divisibility.solution"
       ],
       "live_status": "STAGED_PENDING_NETWORK_AND_KEY"
+    },
+    {
+      "track": "bsd-track-a-port",
+      "manifest_prefix": "bsd_track_a_port",
+      "batch_count": 4,
+      "card_count": 4,
+      "card_ids": [
+        "BSD.TrackA.HeegnerFamilyData",
+        "BSD.TrackA.DerivedLValueData",
+        "BSD.TrackA.GrossZagierKolyvaginStatement",
+        "BSD.TrackA.Thm_A_GZ_Kolyvagin.solution"
+      ],
+      "live_status": "STAGED_PENDING_NETWORK_AND_KEY"
+    },
+    {
+      "track": "bsd-track-b-port",
+      "manifest_prefix": "bsd_track_b_port",
+      "batch_count": 4,
+      "card_count": 4,
+      "card_ids": [
+        "BSD.TrackB.GU22EisensteinData",
+        "BSD.TrackB.KatoEulerSystemData",
+        "BSD.TrackB.SkinnerUrbanKatoStatement",
+        "BSD.TrackB.Thm_B_GU22_Kato.solution"
+      ],
+      "live_status": "STAGED_PENDING_NETWORK_AND_KEY"
+    },
+    {
+      "track": "rh-dirichlet-l",
+      "manifest_prefix": "rh_dirichlet_l",
+      "batch_count": 2,
+      "card_count": 4,
+      "card_ids": [
+        "DirichletLNonvanishingRightOfHalf",
+        "DirichletLZerosOnLine",
+        "RH.Thm_DirichletLZerosOnLine.dirichletL_nonvanishing_right_of_half",
+        "RH.Thm_DirichletLZerosOnLine.dirichletL_zeros_on_line"
+      ],
+      "live_status": "STAGED_PENDING_NETWORK_AND_KEY"
     }
-  ]
+  ],
+  "total_staged_cards": 451
 }

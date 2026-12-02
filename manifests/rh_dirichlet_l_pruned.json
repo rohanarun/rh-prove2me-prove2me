@@ -1,0 +1,38 @@
+{
+  "targets": [
+    "RH.Thm_DirichletLZerosOnLine.dirichletL_nonvanishing_right_of_half",
+    "RH.Thm_DirichletLZerosOnLine.dirichletL_zeros_on_line"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "DirichletLNonvanishingRightOfHalf",
+      "kind": "definition",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "DirichletLZerosOnLine",
+      "kind": "definition",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "RH.Thm_DirichletLZerosOnLine.dirichletL_nonvanishing_right_of_half",
+      "kind": "theorem",
+      "depends_on_type": [
+        "DirichletLNonvanishingRightOfHalf"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "RH.Thm_DirichletLZerosOnLine.dirichletL_zeros_on_line",
+      "kind": "theorem",
+      "depends_on_type": [
+        "DirichletLZerosOnLine"
+      ],
+      "depends_on_value_pruned": []
+    }
+  ]
+}

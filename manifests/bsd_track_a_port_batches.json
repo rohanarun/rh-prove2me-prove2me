@@ -1,0 +1,17 @@
+{
+  "batch_count": 4,
+  "batches": [
+    [
+      "BSD.TrackA.HeegnerFamilyData"
+    ],
+    [
+      "BSD.TrackA.DerivedLValueData"
+    ],
+    [
+      "BSD.TrackA.GrossZagierKolyvaginStatement"
+    ],
+    [
+      "BSD.TrackA.Thm_A_GZ_Kolyvagin.solution"
+    ]
+  ]
+}

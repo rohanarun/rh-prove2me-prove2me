@@ -1,0 +1,45 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "Mathlib"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.TrackA.HeegnerFamilyData",
+      "kind": "inductive",
+      "typeConstants": [
+        "CommRing"
+      ],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.TrackA.DerivedLValueData",
+      "kind": "inductive",
+      "typeConstants": [
+        "CommRing",
+        "BSD.TrackA.HeegnerFamilyData"
+      ],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.TrackA.GrossZagierKolyvaginStatement",
+      "kind": "definition",
+      "typeConstants": [
+        "CommRing",
+        "BSD.TrackA.DerivedLValueData"
+      ],
+      "valueConstants": [
+        "BSD.TrackA.DerivedLValueData"
+      ]
+    },
+    {
+      "name": "BSD.TrackA.Thm_A_GZ_Kolyvagin.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.TrackA.DerivedLValueData",
+        "BSD.TrackA.GrossZagierKolyvaginStatement"
+      ],
+      "valueConstants": []
+    }
+  ]
+}

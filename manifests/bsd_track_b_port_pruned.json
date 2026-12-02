@@ -1,0 +1,42 @@
+{
+  "targets": [
+    "BSD.TrackB.Thm_B_GU22_Kato.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "BSD.TrackB.GU22EisensteinData",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackB.KatoEulerSystemData",
+      "kind": "inductive",
+      "depends_on_type": [
+        "BSD.TrackB.GU22EisensteinData"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackB.SkinnerUrbanKatoStatement",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.TrackB.KatoEulerSystemData"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackB.KatoEulerSystemData"
+      ]
+    },
+    {
+      "id": "BSD.TrackB.Thm_B_GU22_Kato.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackB.KatoEulerSystemData",
+        "BSD.TrackB.SkinnerUrbanKatoStatement"
+      ],
+      "depends_on_value_pruned": []
+    }
+  ]
+}

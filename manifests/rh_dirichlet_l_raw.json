@@ -1,0 +1,57 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "Mathlib"
+  ],
+  "declarations": [
+    {
+      "name": "DirichletLNonvanishingRightOfHalf",
+      "kind": "definition",
+      "typeConstants": [
+        "Prop"
+      ],
+      "valueConstants": [
+        "DirichletCharacter.LFunction",
+        "DirichletCharacter"
+      ]
+    },
+    {
+      "name": "DirichletLZerosOnLine",
+      "kind": "definition",
+      "typeConstants": [
+        "Prop"
+      ],
+      "valueConstants": [
+        "DirichletCharacter.LFunction",
+        "DirichletCharacter"
+      ]
+    },
+    {
+      "name": "PrimitiveDirichletLZerosOnLine",
+      "kind": "definition",
+      "typeConstants": [
+        "Prop"
+      ],
+      "valueConstants": [
+        "DirichletCharacter.LFunction",
+        "DirichletCharacter"
+      ]
+    },
+    {
+      "name": "RH.Thm_DirichletLZerosOnLine.dirichletL_nonvanishing_right_of_half",
+      "kind": "theorem",
+      "typeConstants": [
+        "DirichletLNonvanishingRightOfHalf"
+      ],
+      "valueConstants": []
+    },
+    {
+      "name": "RH.Thm_DirichletLZerosOnLine.dirichletL_zeros_on_line",
+      "kind": "theorem",
+      "typeConstants": [
+        "DirichletLZerosOnLine"
+      ],
+      "valueConstants": []
+    }
+  ]
+}

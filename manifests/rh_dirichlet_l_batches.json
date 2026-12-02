@@ -1,0 +1,13 @@
+{
+  "batch_count": 2,
+  "batches": [
+    [
+      "DirichletLNonvanishingRightOfHalf",
+      "DirichletLZerosOnLine"
+    ],
+    [
+      "RH.Thm_DirichletLZerosOnLine.dirichletL_nonvanishing_right_of_half",
+      "RH.Thm_DirichletLZerosOnLine.dirichletL_zeros_on_line"
+    ]
+  ]
+}

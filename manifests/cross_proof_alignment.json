@@ -1,6 +1,39 @@
 {
   "proofs": [
     {
+      "proof_label": "rh-statements",
+      "targets": [
+        "RH.Thm_RiemannZetaZerosOnLine.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 2
+    },
+    {
+      "proof_label": "rh-dirichlet-l",
+      "targets": [
+        "RH.Thm_DirichletLZerosOnLine.dirichletL_nonvanishing_right_of_half",
+        "RH.Thm_DirichletLZerosOnLine.dirichletL_zeros_on_line"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "rh-isotropic-splitting",
+      "targets": [
+        "monovaryOn_iff_forall_mul_nonneg"
+      ],
+      "missing_targets": [],
+      "milestone_count": 207
+    },
+    {
+      "proof_label": "rh-label-characters",
+      "targets": [
+        "monovaryOn_iff_forall_mul_nonneg"
+      ],
+      "missing_targets": [],
+      "milestone_count": 207
+    },
+    {
       "proof_label": "bsd-l0-cm",
       "targets": [
         "BSD.Thm_L0_CM_ConductorInclusion.solution"
@@ -25,6 +58,14 @@
       "milestone_count": 5
     },
     {
+      "proof_label": "bsd-track-a-port",
+      "targets": [
+        "BSD.TrackA.Thm_A_GZ_Kolyvagin.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
       "proof_label": "bsd-track-b",
       "targets": [
         "BSD.TrackB.Root.solution"
@@ -33,9 +74,9 @@
       "milestone_count": 5
     },
     {
-      "proof_label": "bsd-track-c-gu31",
+      "proof_label": "bsd-track-b-port",
       "targets": [
-        "BSD.Thm_C_GU31_Divisibility.solution"
+        "BSD.TrackB.Thm_B_GU22_Kato.solution"
       ],
       "missing_targets": [],
       "milestone_count": 4
@@ -49,31 +90,15 @@
       "milestone_count": 4
     },
     {
-      "proof_label": "rh-isotropic-splitting",
+      "proof_label": "bsd-track-c-gu31",
       "targets": [
-        "monovaryOn_iff_forall_mul_nonneg"
+        "BSD.Thm_C_GU31_Divisibility.solution"
       ],
       "missing_targets": [],
-      "milestone_count": 207
-    },
-    {
-      "proof_label": "rh-label-characters",
-      "targets": [
-        "monovaryOn_iff_forall_mul_nonneg"
-      ],
-      "missing_targets": [],
-      "milestone_count": 207
-    },
-    {
-      "proof_label": "rh-statements",
-      "targets": [
-        "RH.Thm_RiemannZetaZerosOnLine.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 2
+      "milestone_count": 4
     }
   ],
-  "aligned_group_count": 157,
+  "aligned_group_count": 169,
   "aligned_groups": [
     {
       "canonical_key": "add",
@@ -316,6 +341,66 @@
       ]
     },
     {
+      "canonical_key": "derivedlvaluedata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a-port",
+          "node_id": "BSD.TrackA.DerivedLValueData",
+          "kind": "inductive",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "dirichletl_nonvanishing_right_of_half",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-dirichlet-l",
+          "node_id": "RH.Thm_DirichletLZerosOnLine.dirichletL_nonvanishing_right_of_half",
+          "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "dirichletl_zeros_on_line",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-dirichlet-l",
+          "node_id": "RH.Thm_DirichletLZerosOnLine.dirichletL_zeros_on_line",
+          "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "dirichletlnonvanishingrightofhalf",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-dirichlet-l",
+          "node_id": "DirichletLNonvanishingRightOfHalf",
+          "kind": "definition",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "dirichletlzerosonline",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-dirichlet-l",
+          "node_id": "DirichletLZerosOnLine",
+          "kind": "definition",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
       "canonical_key": "distrib",
       "proof_count": 2,
       "nodes": [
@@ -408,6 +493,30 @@
           "node_id": "BSD.TrackA.GZHeight.grossZagierHeight",
           "kind": "definition",
           "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "grosszagierkolyvaginstatement",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a-port",
+          "node_id": "BSD.TrackA.GrossZagierKolyvaginStatement",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "gu22eisensteindata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-port",
+          "node_id": "BSD.TrackB.GU22EisensteinData",
+          "kind": "inductive",
+          "prereq_count": 0
         }
       ]
     },
@@ -509,6 +618,18 @@
           "proof_label": "bsd-track-a",
           "node_id": "BSD.TrackA.HeegnerPoints.heegnerFamily",
           "kind": "definition",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "heegnerfamilydata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a-port",
+          "node_id": "BSD.TrackA.HeegnerFamilyData",
+          "kind": "inductive",
           "prereq_count": 0
         }
       ]
@@ -1031,6 +1152,18 @@
           "proof_label": "bsd-track-b",
           "node_id": "BSD.TrackB.KatoDivisibility.katoEulerBound",
           "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "katoeulersystemdata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-port",
+          "node_id": "BSD.TrackB.KatoEulerSystemData",
+          "kind": "inductive",
           "prereq_count": 1
         }
       ]
@@ -2440,6 +2573,18 @@
       ]
     },
     {
+      "canonical_key": "skinnerurbankatostatement",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-port",
+          "node_id": "BSD.TrackB.SkinnerUrbanKatoStatement",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
       "canonical_key": "smul",
       "proof_count": 2,
       "nodes": [
@@ -2592,6 +2737,30 @@
           "node_id": "BSD.L0.TargetInterface.solution",
           "kind": "theorem",
           "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_a_gz_kolyvagin",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a-port",
+          "node_id": "BSD.TrackA.Thm_A_GZ_Kolyvagin.solution",
+          "kind": "theorem",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_b_gu22_kato",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-port",
+          "node_id": "BSD.TrackB.Thm_B_GU22_Kato.solution",
+          "kind": "theorem",
+          "prereq_count": 2
         }
       ]
     },
