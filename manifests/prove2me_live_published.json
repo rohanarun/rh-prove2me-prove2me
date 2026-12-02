@@ -17,6 +17,24 @@
       "status": "PUBLISHED",
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
       "source": "rh-main-repo/src/Statements.lean (RiemannZetaZerosOnLine)"
+    },
+    {
+      "kind": "definition",
+      "name": "GU31DivisibilityProp",
+      "job_id": "be7f66e4-c8be-4b03-a88a-4c42d0ba0917",
+      "theorem_id": "c845068e-7339-5324-be03-0cba83536d6b",
+      "status": "PUBLISHED",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Definitions/BSDTrackC.lean (BSD-P2M-TrackC-GU31)"
+    },
+    {
+      "kind": "problem",
+      "name": "GU31DivisibilityTheorem",
+      "job_id": "4a19d9b3-5048-4857-b6f3-3c51875c5e8e",
+      "theorem_id": "c723b301-5c27-5b5a-89ae-f494f7911744",
+      "status": "PUBLISHED",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Theorems/Thm_C_GU31_Divisibility.lean (BSD-P2M-TrackC-GU31)"
     }
   ]
 }
