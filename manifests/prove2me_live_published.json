@@ -91,6 +91,16 @@
       "status": "PUBLISHED",
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
       "source": "prove2me_port/Definitions/BSDTrackB.lean (BSD-P2M-TrackB-GU22-Kato)"
+    },
+    {
+      "kind": "definition",
+      "name": "BsdTrackADerivedLValueProp",
+      "theorem_title": "Analytic Rank One and Nonvanishing Derivative Condition",
+      "job_id": "5ed29db3-b844-4106-a540-c1a6c063d3f3",
+      "theorem_id": "0d1adcf2-6a89-5cc8-ba66-4ae8611e346b",
+      "status": "PUBLISHED",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Definitions/BSDTrackA.lean (BSD-P2M-TrackA-GZ-Kolyvagin)"
     }
   ]
 }
