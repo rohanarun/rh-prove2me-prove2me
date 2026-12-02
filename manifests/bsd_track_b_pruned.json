@@ -6,17 +6,16 @@
   "milestone_count": 5,
   "milestones": [
     {
-      "id": "BSD.TrackB.GU22Eisenstein.gu22EisensteinMeasure",
+      "id": "BSD.TrackB.GU22Eisenstein.gu22EisensteinIdeal",
       "kind": "definition",
       "depends_on_type": [],
       "depends_on_value_pruned": []
     },
     {
-      "id": "BSD.TrackB.KatoDivisibility.katoEulerSystemDivisibility",
+      "id": "BSD.TrackB.KatoDivisibility.katoEulerBound",
       "kind": "theorem",
       "depends_on_type": [
-        "BSD.TrackB.GU22Eisenstein.gu22EisensteinMeasure",
-        "BSD.TrackB.SUCyclotomicDiv.suCyclotomicDivisibility"
+        "BSD.TrackB.GU22Eisenstein.gu22EisensteinIdeal"
       ],
       "depends_on_value_pruned": []
     },
@@ -24,24 +23,24 @@
       "id": "BSD.TrackB.Root.solution",
       "kind": "theorem",
       "depends_on_type": [
-        "BSD.TrackB.KatoDivisibility.katoEulerSystemDivisibility",
-        "BSD.TrackB.SUTwoVarDiv.suTwoVarDivisibility"
+        "BSD.TrackB.KatoDivisibility.katoEulerBound",
+        "BSD.TrackB.SUCyclotomicDiv.cyclotomicDivisibility"
       ],
       "depends_on_value_pruned": []
     },
     {
-      "id": "BSD.TrackB.SUCyclotomicDiv.suCyclotomicDivisibility",
+      "id": "BSD.TrackB.SUCyclotomicDiv.cyclotomicDivisibility",
       "kind": "theorem",
       "depends_on_type": [
-        "BSD.TrackB.SUTwoVarDiv.suTwoVarDivisibility"
+        "BSD.TrackB.SUTwoVarDiv.twoVarDivisibility"
       ],
       "depends_on_value_pruned": []
     },
     {
-      "id": "BSD.TrackB.SUTwoVarDiv.suTwoVarDivisibility",
+      "id": "BSD.TrackB.SUTwoVarDiv.twoVarDivisibility",
       "kind": "theorem",
       "depends_on_type": [
-        "BSD.TrackB.GU22Eisenstein.gu22EisensteinMeasure"
+        "BSD.TrackB.GU22Eisenstein.gu22EisensteinIdeal"
       ],
       "depends_on_value_pruned": []
     }

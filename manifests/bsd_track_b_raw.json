@@ -5,7 +5,7 @@
   ],
   "declarations": [
     {
-      "name": "BSD.TrackB.GU22Eisenstein.gu22EisensteinMeasure",
+      "name": "BSD.TrackB.GU22Eisenstein.gu22EisensteinIdeal",
       "kind": "definition",
       "typeConstants": [
         "CommRing"
@@ -13,49 +13,43 @@
       "valueConstants": []
     },
     {
-      "name": "BSD.TrackB.SUTwoVarDiv.suTwoVarDivisibility",
+      "name": "BSD.TrackB.SUTwoVarDiv.twoVarDivisibility",
       "kind": "theorem",
       "typeConstants": [
-        "CommRing",
-        "BSD.TrackB.GU22Eisenstein.gu22EisensteinMeasure"
+        "BSD.TrackB.GU22Eisenstein.gu22EisensteinIdeal"
       ],
       "valueConstants": [
-        "BSD.TrackB.GU22Eisenstein.gu22EisensteinMeasure"
+        "BSD.TrackB.GU22Eisenstein.gu22EisensteinIdeal"
       ]
     },
     {
-      "name": "BSD.TrackB.SUCyclotomicDiv.suCyclotomicDivisibility",
+      "name": "BSD.TrackB.SUCyclotomicDiv.cyclotomicDivisibility",
       "kind": "theorem",
       "typeConstants": [
-        "BSD.TrackB.SUTwoVarDiv.suTwoVarDivisibility"
+        "BSD.TrackB.SUTwoVarDiv.twoVarDivisibility"
       ],
       "valueConstants": [
-        "BSD.TrackB.SUTwoVarDiv.suTwoVarDivisibility"
+        "BSD.TrackB.SUTwoVarDiv.twoVarDivisibility"
       ]
     },
     {
-      "name": "BSD.TrackB.KatoDivisibility.katoEulerSystemDivisibility",
+      "name": "BSD.TrackB.KatoDivisibility.katoEulerBound",
       "kind": "theorem",
       "typeConstants": [
-        "BSD.TrackB.GU22Eisenstein.gu22EisensteinMeasure",
-        "BSD.TrackB.SUCyclotomicDiv.suCyclotomicDivisibility"
+        "BSD.TrackB.GU22Eisenstein.gu22EisensteinIdeal"
       ],
       "valueConstants": [
-        "BSD.TrackB.GU22Eisenstein.gu22EisensteinMeasure",
-        "BSD.TrackB.SUCyclotomicDiv.suCyclotomicDivisibility"
+        "BSD.TrackB.GU22Eisenstein.gu22EisensteinIdeal"
       ]
     },
     {
       "name": "BSD.TrackB.Root.solution",
       "kind": "theorem",
       "typeConstants": [
-        "BSD.TrackB.SUTwoVarDiv.suTwoVarDivisibility",
-        "BSD.TrackB.KatoDivisibility.katoEulerSystemDivisibility"
+        "BSD.TrackB.SUCyclotomicDiv.cyclotomicDivisibility",
+        "BSD.TrackB.KatoDivisibility.katoEulerBound"
       ],
-      "valueConstants": [
-        "BSD.TrackB.SUTwoVarDiv.suTwoVarDivisibility",
-        "BSD.TrackB.KatoDivisibility.katoEulerSystemDivisibility"
-      ]
+      "valueConstants": []
     }
   ]
 }

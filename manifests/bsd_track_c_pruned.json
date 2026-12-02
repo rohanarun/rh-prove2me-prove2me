@@ -1,0 +1,42 @@
+{
+  "targets": [
+    "BSD.TrackC.Root.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "BSD.TrackC.GU31Divisibility.wanDivisibility",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackC.GU31Families.gu31Family",
+        "BSD.TrackC.KlingenEisenstein.klingenEisensteinTerm"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackC.GU31Families.gu31Family",
+      "kind": "definition",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackC.KlingenEisenstein.klingenEisensteinTerm",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.TrackC.GU31Families.gu31Family"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackC.GU31Families.gu31Family"
+      ]
+    },
+    {
+      "id": "BSD.TrackC.Root.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackC.GU31Divisibility.wanDivisibility"
+      ],
+      "depends_on_value_pruned": []
+    }
+  ]
+}

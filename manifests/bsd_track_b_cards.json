@@ -2,63 +2,61 @@
   "card_count": 5,
   "cards": [
     {
-      "card_id": "BSD.TrackB.GU22Eisenstein.gu22EisensteinMeasure",
+      "card_id": "BSD.TrackB.GU22Eisenstein.gu22EisensteinIdeal",
       "kind": "definition",
       "batch_index": 0,
-      "batch_count": 5,
+      "batch_count": 4,
       "prerequisites": [],
       "prerequisite_batches": {}
     },
     {
-      "card_id": "BSD.TrackB.SUTwoVarDiv.suTwoVarDivisibility",
+      "card_id": "BSD.TrackB.KatoDivisibility.katoEulerBound",
       "kind": "theorem",
       "batch_index": 1,
-      "batch_count": 5,
+      "batch_count": 4,
       "prerequisites": [
-        "BSD.TrackB.GU22Eisenstein.gu22EisensteinMeasure"
+        "BSD.TrackB.GU22Eisenstein.gu22EisensteinIdeal"
       ],
       "prerequisite_batches": {
-        "BSD.TrackB.GU22Eisenstein.gu22EisensteinMeasure": 0
+        "BSD.TrackB.GU22Eisenstein.gu22EisensteinIdeal": 0
       }
     },
     {
-      "card_id": "BSD.TrackB.SUCyclotomicDiv.suCyclotomicDivisibility",
+      "card_id": "BSD.TrackB.SUTwoVarDiv.twoVarDivisibility",
+      "kind": "theorem",
+      "batch_index": 1,
+      "batch_count": 4,
+      "prerequisites": [
+        "BSD.TrackB.GU22Eisenstein.gu22EisensteinIdeal"
+      ],
+      "prerequisite_batches": {
+        "BSD.TrackB.GU22Eisenstein.gu22EisensteinIdeal": 0
+      }
+    },
+    {
+      "card_id": "BSD.TrackB.SUCyclotomicDiv.cyclotomicDivisibility",
       "kind": "theorem",
       "batch_index": 2,
-      "batch_count": 5,
+      "batch_count": 4,
       "prerequisites": [
-        "BSD.TrackB.SUTwoVarDiv.suTwoVarDivisibility"
+        "BSD.TrackB.SUTwoVarDiv.twoVarDivisibility"
       ],
       "prerequisite_batches": {
-        "BSD.TrackB.SUTwoVarDiv.suTwoVarDivisibility": 1
-      }
-    },
-    {
-      "card_id": "BSD.TrackB.KatoDivisibility.katoEulerSystemDivisibility",
-      "kind": "theorem",
-      "batch_index": 3,
-      "batch_count": 5,
-      "prerequisites": [
-        "BSD.TrackB.GU22Eisenstein.gu22EisensteinMeasure",
-        "BSD.TrackB.SUCyclotomicDiv.suCyclotomicDivisibility"
-      ],
-      "prerequisite_batches": {
-        "BSD.TrackB.GU22Eisenstein.gu22EisensteinMeasure": 0,
-        "BSD.TrackB.SUCyclotomicDiv.suCyclotomicDivisibility": 2
+        "BSD.TrackB.SUTwoVarDiv.twoVarDivisibility": 1
       }
     },
     {
       "card_id": "BSD.TrackB.Root.solution",
       "kind": "theorem",
-      "batch_index": 4,
-      "batch_count": 5,
+      "batch_index": 3,
+      "batch_count": 4,
       "prerequisites": [
-        "BSD.TrackB.KatoDivisibility.katoEulerSystemDivisibility",
-        "BSD.TrackB.SUTwoVarDiv.suTwoVarDivisibility"
+        "BSD.TrackB.KatoDivisibility.katoEulerBound",
+        "BSD.TrackB.SUCyclotomicDiv.cyclotomicDivisibility"
       ],
       "prerequisite_batches": {
-        "BSD.TrackB.KatoDivisibility.katoEulerSystemDivisibility": 3,
-        "BSD.TrackB.SUTwoVarDiv.suTwoVarDivisibility": 1
+        "BSD.TrackB.KatoDivisibility.katoEulerBound": 1,
+        "BSD.TrackB.SUCyclotomicDiv.cyclotomicDivisibility": 2
       }
     }
   ]

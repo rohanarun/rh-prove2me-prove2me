@@ -39,9 +39,17 @@
       ],
       "missing_targets": [],
       "milestone_count": 5
+    },
+    {
+      "proof_label": "bsd-track-c",
+      "targets": [
+        "BSD.TrackC.Root.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
     }
   ],
-  "aligned_group_count": 16,
+  "aligned_group_count": 19,
   "aligned_groups": [
     {
       "canonical_key": "conductorsubring",
@@ -52,6 +60,30 @@
           "node_id": "BSD.Foundation.ConductorSubring",
           "kind": "inductive",
           "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "cyclotomicdivisibility",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b",
+          "node_id": "BSD.TrackB.SUCyclotomicDiv.cyclotomicDivisibility",
+          "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "derivativelvalue",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a",
+          "node_id": "BSD.TrackA.DerivedLValue.derivativeLValue",
+          "kind": "definition",
+          "prereq_count": 1
         }
       ]
     },
@@ -68,74 +100,86 @@
       ]
     },
     {
-      "canonical_key": "grosszagierheightformula",
+      "canonical_key": "grosszagierheight",
       "proof_count": 1,
       "nodes": [
         {
           "proof_label": "bsd-track-a",
-          "node_id": "BSD.TrackA.GZHeight.grossZagierHeightFormula",
-          "kind": "theorem",
+          "node_id": "BSD.TrackA.GZHeight.grossZagierHeight",
+          "kind": "definition",
           "prereq_count": 2
         }
       ]
     },
     {
-      "canonical_key": "gu22eisensteinmeasure",
+      "canonical_key": "gu22eisensteinideal",
       "proof_count": 1,
       "nodes": [
         {
           "proof_label": "bsd-track-b",
-          "node_id": "BSD.TrackB.GU22Eisenstein.gu22EisensteinMeasure",
+          "node_id": "BSD.TrackB.GU22Eisenstein.gu22EisensteinIdeal",
           "kind": "definition",
           "prereq_count": 0
         }
       ]
     },
     {
-      "canonical_key": "heegnerpoint",
+      "canonical_key": "gu31family",
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd-track-a",
-          "node_id": "BSD.TrackA.HeegnerPoints.heegnerPoint",
+          "proof_label": "bsd-track-c",
+          "node_id": "BSD.TrackC.GU31Families.gu31Family",
           "kind": "definition",
           "prereq_count": 0
         }
       ]
     },
     {
-      "canonical_key": "katoeulersystemdivisibility",
+      "canonical_key": "heegnerfamily",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a",
+          "node_id": "BSD.TrackA.HeegnerPoints.heegnerFamily",
+          "kind": "definition",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "katoeulerbound",
       "proof_count": 1,
       "nodes": [
         {
           "proof_label": "bsd-track-b",
-          "node_id": "BSD.TrackB.KatoDivisibility.katoEulerSystemDivisibility",
+          "node_id": "BSD.TrackB.KatoDivisibility.katoEulerBound",
           "kind": "theorem",
-          "prereq_count": 2
+          "prereq_count": 1
         }
       ]
     },
     {
-      "canonical_key": "kolyvagineulersystembound",
+      "canonical_key": "klingeneisensteinterm",
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd-track-a",
-          "node_id": "BSD.TrackA.KolyvaginDescent.kolyvaginEulerSystemBound",
-          "kind": "theorem",
-          "prereq_count": 2
-        }
-      ]
-    },
-    {
-      "canonical_key": "lderivativeatone",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "bsd-track-a",
-          "node_id": "BSD.TrackA.DerivedLValue.lDerivativeAtOne",
+          "proof_label": "bsd-track-c",
+          "node_id": "BSD.TrackC.KlingenEisenstein.klingenEisensteinTerm",
           "kind": "definition",
           "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "kolyvaginbound",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a",
+          "node_id": "BSD.TrackA.KolyvaginDescent.kolyvaginBound",
+          "kind": "theorem",
+          "prereq_count": 2
         }
       ]
     },
@@ -153,7 +197,7 @@
     },
     {
       "canonical_key": "root",
-      "proof_count": 2,
+      "proof_count": 3,
       "nodes": [
         {
           "proof_label": "bsd-track-a",
@@ -166,6 +210,12 @@
           "node_id": "BSD.TrackB.Root.solution",
           "kind": "theorem",
           "prereq_count": 2
+        },
+        {
+          "proof_label": "bsd-track-c",
+          "node_id": "BSD.TrackC.Root.solution",
+          "kind": "theorem",
+          "prereq_count": 1
         }
       ]
     },
@@ -178,30 +228,6 @@
           "node_id": "BSD.L0.EllipticSelmer.selmerGroup",
           "kind": "definition",
           "prereq_count": 0
-        }
-      ]
-    },
-    {
-      "canonical_key": "sucyclotomicdivisibility",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "bsd-track-b",
-          "node_id": "BSD.TrackB.SUCyclotomicDiv.suCyclotomicDivisibility",
-          "kind": "theorem",
-          "prereq_count": 1
-        }
-      ]
-    },
-    {
-      "canonical_key": "sutwovardivisibility",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "bsd-track-b",
-          "node_id": "BSD.TrackB.SUTwoVarDiv.suTwoVarDivisibility",
-          "kind": "theorem",
-          "prereq_count": 1
         }
       ]
     },
@@ -238,6 +264,30 @@
           "node_id": "RH.Thm_RiemannZetaZerosOnLine.solution",
           "kind": "theorem",
           "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "twovardivisibility",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b",
+          "node_id": "BSD.TrackB.SUTwoVarDiv.twoVarDivisibility",
+          "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "wandivisibility",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-c",
+          "node_id": "BSD.TrackC.GU31Divisibility.wanDivisibility",
+          "kind": "theorem",
+          "prereq_count": 2
         }
       ]
     }

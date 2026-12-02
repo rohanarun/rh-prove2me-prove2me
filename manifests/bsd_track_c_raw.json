@@ -1,0 +1,45 @@
+{
+  "moduleCount": 4,
+  "directImports": [
+    "Mathlib"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.TrackC.GU31Families.gu31Family",
+      "kind": "definition",
+      "typeConstants": [
+        "CommRing"
+      ],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.TrackC.KlingenEisenstein.klingenEisensteinTerm",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.TrackC.GU31Families.gu31Family"
+      ],
+      "valueConstants": [
+        "BSD.TrackC.GU31Families.gu31Family"
+      ]
+    },
+    {
+      "name": "BSD.TrackC.GU31Divisibility.wanDivisibility",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.TrackC.GU31Families.gu31Family",
+        "BSD.TrackC.KlingenEisenstein.klingenEisensteinTerm"
+      ],
+      "valueConstants": [
+        "BSD.TrackC.KlingenEisenstein.klingenEisensteinTerm"
+      ]
+    },
+    {
+      "name": "BSD.TrackC.Root.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.TrackC.GU31Divisibility.wanDivisibility"
+      ],
+      "valueConstants": []
+    }
+  ]
+}

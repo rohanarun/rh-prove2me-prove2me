@@ -1,0 +1,17 @@
+{
+  "batch_count": 4,
+  "batches": [
+    [
+      "BSD.TrackC.GU31Families.gu31Family"
+    ],
+    [
+      "BSD.TrackC.KlingenEisenstein.klingenEisensteinTerm"
+    ],
+    [
+      "BSD.TrackC.GU31Divisibility.wanDivisibility"
+    ],
+    [
+      "BSD.TrackC.Root.solution"
+    ]
+  ]
+}
