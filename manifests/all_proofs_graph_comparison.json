@@ -1,32 +1,297 @@
 {
   "proof_count": 12,
   "proofs": {
-    "rh-statements": {
+    "bsd-l0-cm": {
       "targets": [
-        "RH.Thm_RiemannZetaZerosOnLine.solution"
+        "BSD.Thm_L0_CM_ConductorInclusion.solution"
       ],
       "node_count": 2,
       "edge_count": 1,
       "root_count": 1,
       "roots": [
-        "RiemannZetaZerosOnLine"
+        "BSD.Foundation.ConductorSubring"
       ],
       "sinks": [
-        "RH.Thm_RiemannZetaZerosOnLine.solution",
-        "RiemannZetaZerosOnLine"
+        "BSD.Foundation.ConductorSubring",
+        "BSD.Thm_L0_CM_ConductorInclusion.solution"
       ],
       "max_depth": 1,
       "node_depths": {
-        "RH.Thm_RiemannZetaZerosOnLine.solution": 1,
-        "RiemannZetaZerosOnLine": 0
+        "BSD.Foundation.ConductorSubring": 0,
+        "BSD.Thm_L0_CM_ConductorInclusion.solution": 1
       },
       "canonical_key_count": 2,
       "canonical_keys": [
-        "riemannzetazerosonline",
-        "thm_riemannzetazerosonline"
+        "conductorsubring",
+        "thm_l0_cm_conductorinclusion"
       ],
       "edge_sample": [
-        "RiemannZetaZerosOnLine -> RH.Thm_RiemannZetaZerosOnLine.solution"
+        "BSD.Foundation.ConductorSubring -> BSD.Thm_L0_CM_ConductorInclusion.solution"
+      ]
+    },
+    "bsd-l0-foundation": {
+      "targets": [
+        "BSD.L0.TargetInterface.solution"
+      ],
+      "node_count": 3,
+      "edge_count": 2,
+      "root_count": 1,
+      "roots": [
+        "BSD.L0.EllipticSelmer.selmerGroup"
+      ],
+      "sinks": [
+        "BSD.L0.EllipticSelmer.selmerGroup",
+        "BSD.L0.ModularityGalois.galoisRep",
+        "BSD.L0.TargetInterface.solution"
+      ],
+      "max_depth": 2,
+      "node_depths": {
+        "BSD.L0.EllipticSelmer.selmerGroup": 0,
+        "BSD.L0.ModularityGalois.galoisRep": 1,
+        "BSD.L0.TargetInterface.solution": 2
+      },
+      "canonical_key_count": 3,
+      "canonical_keys": [
+        "galoisrep",
+        "selmergroup",
+        "targetinterface"
+      ],
+      "edge_sample": [
+        "BSD.L0.EllipticSelmer.selmerGroup -> BSD.L0.ModularityGalois.galoisRep",
+        "BSD.L0.ModularityGalois.galoisRep -> BSD.L0.TargetInterface.solution"
+      ]
+    },
+    "bsd-track-a-port": {
+      "targets": [
+        "BSD.TrackA.Thm_A_GZ_Kolyvagin.solution"
+      ],
+      "node_count": 4,
+      "edge_count": 4,
+      "root_count": 1,
+      "roots": [
+        "BSD.TrackA.HeegnerFamilyData"
+      ],
+      "sinks": [
+        "BSD.TrackA.DerivedLValueData",
+        "BSD.TrackA.GrossZagierKolyvaginStatement",
+        "BSD.TrackA.HeegnerFamilyData",
+        "BSD.TrackA.Thm_A_GZ_Kolyvagin.solution"
+      ],
+      "max_depth": 3,
+      "node_depths": {
+        "BSD.TrackA.DerivedLValueData": 1,
+        "BSD.TrackA.GrossZagierKolyvaginStatement": 2,
+        "BSD.TrackA.HeegnerFamilyData": 0,
+        "BSD.TrackA.Thm_A_GZ_Kolyvagin.solution": 3
+      },
+      "canonical_key_count": 4,
+      "canonical_keys": [
+        "derivedlvaluedata",
+        "grosszagierkolyvaginstatement",
+        "heegnerfamilydata",
+        "thm_a_gz_kolyvagin"
+      ],
+      "edge_sample": [
+        "BSD.TrackA.DerivedLValueData -> BSD.TrackA.GrossZagierKolyvaginStatement",
+        "BSD.TrackA.DerivedLValueData -> BSD.TrackA.Thm_A_GZ_Kolyvagin.solution",
+        "BSD.TrackA.GrossZagierKolyvaginStatement -> BSD.TrackA.Thm_A_GZ_Kolyvagin.solution",
+        "BSD.TrackA.HeegnerFamilyData -> BSD.TrackA.DerivedLValueData"
+      ]
+    },
+    "bsd-track-a": {
+      "targets": [
+        "BSD.TrackA.Root.solution"
+      ],
+      "node_count": 5,
+      "edge_count": 7,
+      "root_count": 1,
+      "roots": [
+        "BSD.TrackA.HeegnerPoints.heegnerFamily"
+      ],
+      "sinks": [
+        "BSD.TrackA.DerivedLValue.derivativeLValue",
+        "BSD.TrackA.GZHeight.grossZagierHeight",
+        "BSD.TrackA.HeegnerPoints.heegnerFamily",
+        "BSD.TrackA.KolyvaginDescent.kolyvaginBound",
+        "BSD.TrackA.Root.solution"
+      ],
+      "max_depth": 4,
+      "node_depths": {
+        "BSD.TrackA.DerivedLValue.derivativeLValue": 1,
+        "BSD.TrackA.GZHeight.grossZagierHeight": 2,
+        "BSD.TrackA.HeegnerPoints.heegnerFamily": 0,
+        "BSD.TrackA.KolyvaginDescent.kolyvaginBound": 3,
+        "BSD.TrackA.Root.solution": 4
+      },
+      "canonical_key_count": 5,
+      "canonical_keys": [
+        "derivativelvalue",
+        "grosszagierheight",
+        "heegnerfamily",
+        "kolyvaginbound",
+        "root"
+      ],
+      "edge_sample": [
+        "BSD.TrackA.DerivedLValue.derivativeLValue -> BSD.TrackA.GZHeight.grossZagierHeight",
+        "BSD.TrackA.GZHeight.grossZagierHeight -> BSD.TrackA.KolyvaginDescent.kolyvaginBound",
+        "BSD.TrackA.GZHeight.grossZagierHeight -> BSD.TrackA.Root.solution",
+        "BSD.TrackA.HeegnerPoints.heegnerFamily -> BSD.TrackA.DerivedLValue.derivativeLValue",
+        "BSD.TrackA.HeegnerPoints.heegnerFamily -> BSD.TrackA.GZHeight.grossZagierHeight",
+        "BSD.TrackA.HeegnerPoints.heegnerFamily -> BSD.TrackA.KolyvaginDescent.kolyvaginBound",
+        "BSD.TrackA.KolyvaginDescent.kolyvaginBound -> BSD.TrackA.Root.solution"
+      ]
+    },
+    "bsd-track-b-port": {
+      "targets": [
+        "BSD.TrackB.Thm_B_GU22_Kato.solution"
+      ],
+      "node_count": 4,
+      "edge_count": 4,
+      "root_count": 1,
+      "roots": [
+        "BSD.TrackB.GU22EisensteinData"
+      ],
+      "sinks": [
+        "BSD.TrackB.GU22EisensteinData",
+        "BSD.TrackB.KatoEulerSystemData",
+        "BSD.TrackB.SkinnerUrbanKatoStatement",
+        "BSD.TrackB.Thm_B_GU22_Kato.solution"
+      ],
+      "max_depth": 3,
+      "node_depths": {
+        "BSD.TrackB.GU22EisensteinData": 0,
+        "BSD.TrackB.KatoEulerSystemData": 1,
+        "BSD.TrackB.SkinnerUrbanKatoStatement": 2,
+        "BSD.TrackB.Thm_B_GU22_Kato.solution": 3
+      },
+      "canonical_key_count": 4,
+      "canonical_keys": [
+        "gu22eisensteindata",
+        "katoeulersystemdata",
+        "skinnerurbankatostatement",
+        "thm_b_gu22_kato"
+      ],
+      "edge_sample": [
+        "BSD.TrackB.GU22EisensteinData -> BSD.TrackB.KatoEulerSystemData",
+        "BSD.TrackB.KatoEulerSystemData -> BSD.TrackB.SkinnerUrbanKatoStatement",
+        "BSD.TrackB.KatoEulerSystemData -> BSD.TrackB.Thm_B_GU22_Kato.solution",
+        "BSD.TrackB.SkinnerUrbanKatoStatement -> BSD.TrackB.Thm_B_GU22_Kato.solution"
+      ]
+    },
+    "bsd-track-b": {
+      "targets": [
+        "BSD.TrackB.Root.solution"
+      ],
+      "node_count": 5,
+      "edge_count": 5,
+      "root_count": 1,
+      "roots": [
+        "BSD.TrackB.GU22Eisenstein.gu22EisensteinIdeal"
+      ],
+      "sinks": [
+        "BSD.TrackB.GU22Eisenstein.gu22EisensteinIdeal",
+        "BSD.TrackB.KatoDivisibility.katoEulerBound",
+        "BSD.TrackB.Root.solution",
+        "BSD.TrackB.SUCyclotomicDiv.cyclotomicDivisibility",
+        "BSD.TrackB.SUTwoVarDiv.twoVarDivisibility"
+      ],
+      "max_depth": 3,
+      "node_depths": {
+        "BSD.TrackB.GU22Eisenstein.gu22EisensteinIdeal": 0,
+        "BSD.TrackB.KatoDivisibility.katoEulerBound": 1,
+        "BSD.TrackB.Root.solution": 3,
+        "BSD.TrackB.SUCyclotomicDiv.cyclotomicDivisibility": 2,
+        "BSD.TrackB.SUTwoVarDiv.twoVarDivisibility": 1
+      },
+      "canonical_key_count": 5,
+      "canonical_keys": [
+        "cyclotomicdivisibility",
+        "gu22eisensteinideal",
+        "katoeulerbound",
+        "root",
+        "twovardivisibility"
+      ],
+      "edge_sample": [
+        "BSD.TrackB.GU22Eisenstein.gu22EisensteinIdeal -> BSD.TrackB.KatoDivisibility.katoEulerBound",
+        "BSD.TrackB.GU22Eisenstein.gu22EisensteinIdeal -> BSD.TrackB.SUTwoVarDiv.twoVarDivisibility",
+        "BSD.TrackB.KatoDivisibility.katoEulerBound -> BSD.TrackB.Root.solution",
+        "BSD.TrackB.SUCyclotomicDiv.cyclotomicDivisibility -> BSD.TrackB.Root.solution",
+        "BSD.TrackB.SUTwoVarDiv.twoVarDivisibility -> BSD.TrackB.SUCyclotomicDiv.cyclotomicDivisibility"
+      ]
+    },
+    "bsd-track-c-gu31": {
+      "targets": [
+        "BSD.Thm_C_GU31_Divisibility.solution"
+      ],
+      "node_count": 4,
+      "edge_count": 4,
+      "root_count": 1,
+      "roots": [
+        "BSD.TrackC.GU31FamilyData"
+      ],
+      "sinks": [
+        "BSD.Thm_C_GU31_Divisibility.solution",
+        "BSD.TrackC.GU31DivisibilityStatement",
+        "BSD.TrackC.GU31FamilyData",
+        "BSD.TrackC.KlingenEisensteinData"
+      ],
+      "max_depth": 3,
+      "node_depths": {
+        "BSD.Thm_C_GU31_Divisibility.solution": 3,
+        "BSD.TrackC.GU31DivisibilityStatement": 2,
+        "BSD.TrackC.GU31FamilyData": 0,
+        "BSD.TrackC.KlingenEisensteinData": 1
+      },
+      "canonical_key_count": 4,
+      "canonical_keys": [
+        "gu31divisibilitystatement",
+        "gu31familydata",
+        "klingeneisensteindata",
+        "thm_c_gu31_divisibility"
+      ],
+      "edge_sample": [
+        "BSD.TrackC.GU31DivisibilityStatement -> BSD.Thm_C_GU31_Divisibility.solution",
+        "BSD.TrackC.GU31FamilyData -> BSD.TrackC.KlingenEisensteinData",
+        "BSD.TrackC.KlingenEisensteinData -> BSD.Thm_C_GU31_Divisibility.solution",
+        "BSD.TrackC.KlingenEisensteinData -> BSD.TrackC.GU31DivisibilityStatement"
+      ]
+    },
+    "bsd-track-c": {
+      "targets": [
+        "BSD.TrackC.Root.solution"
+      ],
+      "node_count": 4,
+      "edge_count": 5,
+      "root_count": 1,
+      "roots": [
+        "BSD.TrackC.GU31Families.gu31HidaFamily"
+      ],
+      "sinks": [
+        "BSD.TrackC.GU31Divisibility.gu31IwasawaDivisibility",
+        "BSD.TrackC.GU31Families.gu31HidaFamily",
+        "BSD.TrackC.KlingenEisenstein.klingenEisensteinSeries",
+        "BSD.TrackC.Root.solution"
+      ],
+      "max_depth": 3,
+      "node_depths": {
+        "BSD.TrackC.GU31Divisibility.gu31IwasawaDivisibility": 2,
+        "BSD.TrackC.GU31Families.gu31HidaFamily": 0,
+        "BSD.TrackC.KlingenEisenstein.klingenEisensteinSeries": 1,
+        "BSD.TrackC.Root.solution": 3
+      },
+      "canonical_key_count": 4,
+      "canonical_keys": [
+        "gu31hidafamily",
+        "gu31iwasawadivisibility",
+        "klingeneisensteinseries",
+        "root"
+      ],
+      "edge_sample": [
+        "BSD.TrackC.GU31Divisibility.gu31IwasawaDivisibility -> BSD.TrackC.Root.solution",
+        "BSD.TrackC.GU31Families.gu31HidaFamily -> BSD.TrackC.GU31Divisibility.gu31IwasawaDivisibility",
+        "BSD.TrackC.GU31Families.gu31HidaFamily -> BSD.TrackC.KlingenEisenstein.klingenEisensteinSeries",
+        "BSD.TrackC.KlingenEisenstein.klingenEisensteinSeries -> BSD.TrackC.GU31Divisibility.gu31IwasawaDivisibility",
+        "BSD.TrackC.KlingenEisenstein.klingenEisensteinSeries -> BSD.TrackC.Root.solution"
       ]
     },
     "rh-dirichlet-l": {
@@ -1330,297 +1595,32 @@
         "AddCommMonoid.toAddMonoid -> NonUnitalNonAssocSemiring.zero_mul"
       ]
     },
-    "bsd-l0-cm": {
+    "rh-statements": {
       "targets": [
-        "BSD.Thm_L0_CM_ConductorInclusion.solution"
+        "RH.Thm_RiemannZetaZerosOnLine.solution"
       ],
       "node_count": 2,
       "edge_count": 1,
       "root_count": 1,
       "roots": [
-        "BSD.Foundation.ConductorSubring"
+        "RiemannZetaZerosOnLine"
       ],
       "sinks": [
-        "BSD.Foundation.ConductorSubring",
-        "BSD.Thm_L0_CM_ConductorInclusion.solution"
+        "RH.Thm_RiemannZetaZerosOnLine.solution",
+        "RiemannZetaZerosOnLine"
       ],
       "max_depth": 1,
       "node_depths": {
-        "BSD.Foundation.ConductorSubring": 0,
-        "BSD.Thm_L0_CM_ConductorInclusion.solution": 1
+        "RH.Thm_RiemannZetaZerosOnLine.solution": 1,
+        "RiemannZetaZerosOnLine": 0
       },
       "canonical_key_count": 2,
       "canonical_keys": [
-        "conductorsubring",
-        "thm_l0_cm_conductorinclusion"
+        "riemannzetazerosonline",
+        "thm_riemannzetazerosonline"
       ],
       "edge_sample": [
-        "BSD.Foundation.ConductorSubring -> BSD.Thm_L0_CM_ConductorInclusion.solution"
-      ]
-    },
-    "bsd-l0-foundation": {
-      "targets": [
-        "BSD.L0.TargetInterface.solution"
-      ],
-      "node_count": 3,
-      "edge_count": 2,
-      "root_count": 1,
-      "roots": [
-        "BSD.L0.EllipticSelmer.selmerGroup"
-      ],
-      "sinks": [
-        "BSD.L0.EllipticSelmer.selmerGroup",
-        "BSD.L0.ModularityGalois.galoisRep",
-        "BSD.L0.TargetInterface.solution"
-      ],
-      "max_depth": 2,
-      "node_depths": {
-        "BSD.L0.EllipticSelmer.selmerGroup": 0,
-        "BSD.L0.ModularityGalois.galoisRep": 1,
-        "BSD.L0.TargetInterface.solution": 2
-      },
-      "canonical_key_count": 3,
-      "canonical_keys": [
-        "galoisrep",
-        "selmergroup",
-        "targetinterface"
-      ],
-      "edge_sample": [
-        "BSD.L0.EllipticSelmer.selmerGroup -> BSD.L0.ModularityGalois.galoisRep",
-        "BSD.L0.ModularityGalois.galoisRep -> BSD.L0.TargetInterface.solution"
-      ]
-    },
-    "bsd-track-a": {
-      "targets": [
-        "BSD.TrackA.Root.solution"
-      ],
-      "node_count": 5,
-      "edge_count": 7,
-      "root_count": 1,
-      "roots": [
-        "BSD.TrackA.HeegnerPoints.heegnerFamily"
-      ],
-      "sinks": [
-        "BSD.TrackA.DerivedLValue.derivativeLValue",
-        "BSD.TrackA.GZHeight.grossZagierHeight",
-        "BSD.TrackA.HeegnerPoints.heegnerFamily",
-        "BSD.TrackA.KolyvaginDescent.kolyvaginBound",
-        "BSD.TrackA.Root.solution"
-      ],
-      "max_depth": 4,
-      "node_depths": {
-        "BSD.TrackA.DerivedLValue.derivativeLValue": 1,
-        "BSD.TrackA.GZHeight.grossZagierHeight": 2,
-        "BSD.TrackA.HeegnerPoints.heegnerFamily": 0,
-        "BSD.TrackA.KolyvaginDescent.kolyvaginBound": 3,
-        "BSD.TrackA.Root.solution": 4
-      },
-      "canonical_key_count": 5,
-      "canonical_keys": [
-        "derivativelvalue",
-        "grosszagierheight",
-        "heegnerfamily",
-        "kolyvaginbound",
-        "root"
-      ],
-      "edge_sample": [
-        "BSD.TrackA.DerivedLValue.derivativeLValue -> BSD.TrackA.GZHeight.grossZagierHeight",
-        "BSD.TrackA.GZHeight.grossZagierHeight -> BSD.TrackA.KolyvaginDescent.kolyvaginBound",
-        "BSD.TrackA.GZHeight.grossZagierHeight -> BSD.TrackA.Root.solution",
-        "BSD.TrackA.HeegnerPoints.heegnerFamily -> BSD.TrackA.DerivedLValue.derivativeLValue",
-        "BSD.TrackA.HeegnerPoints.heegnerFamily -> BSD.TrackA.GZHeight.grossZagierHeight",
-        "BSD.TrackA.HeegnerPoints.heegnerFamily -> BSD.TrackA.KolyvaginDescent.kolyvaginBound",
-        "BSD.TrackA.KolyvaginDescent.kolyvaginBound -> BSD.TrackA.Root.solution"
-      ]
-    },
-    "bsd-track-a-port": {
-      "targets": [
-        "BSD.TrackA.Thm_A_GZ_Kolyvagin.solution"
-      ],
-      "node_count": 4,
-      "edge_count": 4,
-      "root_count": 1,
-      "roots": [
-        "BSD.TrackA.HeegnerFamilyData"
-      ],
-      "sinks": [
-        "BSD.TrackA.DerivedLValueData",
-        "BSD.TrackA.GrossZagierKolyvaginStatement",
-        "BSD.TrackA.HeegnerFamilyData",
-        "BSD.TrackA.Thm_A_GZ_Kolyvagin.solution"
-      ],
-      "max_depth": 3,
-      "node_depths": {
-        "BSD.TrackA.DerivedLValueData": 1,
-        "BSD.TrackA.GrossZagierKolyvaginStatement": 2,
-        "BSD.TrackA.HeegnerFamilyData": 0,
-        "BSD.TrackA.Thm_A_GZ_Kolyvagin.solution": 3
-      },
-      "canonical_key_count": 4,
-      "canonical_keys": [
-        "derivedlvaluedata",
-        "grosszagierkolyvaginstatement",
-        "heegnerfamilydata",
-        "thm_a_gz_kolyvagin"
-      ],
-      "edge_sample": [
-        "BSD.TrackA.DerivedLValueData -> BSD.TrackA.GrossZagierKolyvaginStatement",
-        "BSD.TrackA.DerivedLValueData -> BSD.TrackA.Thm_A_GZ_Kolyvagin.solution",
-        "BSD.TrackA.GrossZagierKolyvaginStatement -> BSD.TrackA.Thm_A_GZ_Kolyvagin.solution",
-        "BSD.TrackA.HeegnerFamilyData -> BSD.TrackA.DerivedLValueData"
-      ]
-    },
-    "bsd-track-b": {
-      "targets": [
-        "BSD.TrackB.Root.solution"
-      ],
-      "node_count": 5,
-      "edge_count": 5,
-      "root_count": 1,
-      "roots": [
-        "BSD.TrackB.GU22Eisenstein.gu22EisensteinIdeal"
-      ],
-      "sinks": [
-        "BSD.TrackB.GU22Eisenstein.gu22EisensteinIdeal",
-        "BSD.TrackB.KatoDivisibility.katoEulerBound",
-        "BSD.TrackB.Root.solution",
-        "BSD.TrackB.SUCyclotomicDiv.cyclotomicDivisibility",
-        "BSD.TrackB.SUTwoVarDiv.twoVarDivisibility"
-      ],
-      "max_depth": 3,
-      "node_depths": {
-        "BSD.TrackB.GU22Eisenstein.gu22EisensteinIdeal": 0,
-        "BSD.TrackB.KatoDivisibility.katoEulerBound": 1,
-        "BSD.TrackB.Root.solution": 3,
-        "BSD.TrackB.SUCyclotomicDiv.cyclotomicDivisibility": 2,
-        "BSD.TrackB.SUTwoVarDiv.twoVarDivisibility": 1
-      },
-      "canonical_key_count": 5,
-      "canonical_keys": [
-        "cyclotomicdivisibility",
-        "gu22eisensteinideal",
-        "katoeulerbound",
-        "root",
-        "twovardivisibility"
-      ],
-      "edge_sample": [
-        "BSD.TrackB.GU22Eisenstein.gu22EisensteinIdeal -> BSD.TrackB.KatoDivisibility.katoEulerBound",
-        "BSD.TrackB.GU22Eisenstein.gu22EisensteinIdeal -> BSD.TrackB.SUTwoVarDiv.twoVarDivisibility",
-        "BSD.TrackB.KatoDivisibility.katoEulerBound -> BSD.TrackB.Root.solution",
-        "BSD.TrackB.SUCyclotomicDiv.cyclotomicDivisibility -> BSD.TrackB.Root.solution",
-        "BSD.TrackB.SUTwoVarDiv.twoVarDivisibility -> BSD.TrackB.SUCyclotomicDiv.cyclotomicDivisibility"
-      ]
-    },
-    "bsd-track-b-port": {
-      "targets": [
-        "BSD.TrackB.Thm_B_GU22_Kato.solution"
-      ],
-      "node_count": 4,
-      "edge_count": 4,
-      "root_count": 1,
-      "roots": [
-        "BSD.TrackB.GU22EisensteinData"
-      ],
-      "sinks": [
-        "BSD.TrackB.GU22EisensteinData",
-        "BSD.TrackB.KatoEulerSystemData",
-        "BSD.TrackB.SkinnerUrbanKatoStatement",
-        "BSD.TrackB.Thm_B_GU22_Kato.solution"
-      ],
-      "max_depth": 3,
-      "node_depths": {
-        "BSD.TrackB.GU22EisensteinData": 0,
-        "BSD.TrackB.KatoEulerSystemData": 1,
-        "BSD.TrackB.SkinnerUrbanKatoStatement": 2,
-        "BSD.TrackB.Thm_B_GU22_Kato.solution": 3
-      },
-      "canonical_key_count": 4,
-      "canonical_keys": [
-        "gu22eisensteindata",
-        "katoeulersystemdata",
-        "skinnerurbankatostatement",
-        "thm_b_gu22_kato"
-      ],
-      "edge_sample": [
-        "BSD.TrackB.GU22EisensteinData -> BSD.TrackB.KatoEulerSystemData",
-        "BSD.TrackB.KatoEulerSystemData -> BSD.TrackB.SkinnerUrbanKatoStatement",
-        "BSD.TrackB.KatoEulerSystemData -> BSD.TrackB.Thm_B_GU22_Kato.solution",
-        "BSD.TrackB.SkinnerUrbanKatoStatement -> BSD.TrackB.Thm_B_GU22_Kato.solution"
-      ]
-    },
-    "bsd-track-c": {
-      "targets": [
-        "BSD.TrackC.Root.solution"
-      ],
-      "node_count": 4,
-      "edge_count": 5,
-      "root_count": 1,
-      "roots": [
-        "BSD.TrackC.GU31Families.gu31HidaFamily"
-      ],
-      "sinks": [
-        "BSD.TrackC.GU31Divisibility.gu31IwasawaDivisibility",
-        "BSD.TrackC.GU31Families.gu31HidaFamily",
-        "BSD.TrackC.KlingenEisenstein.klingenEisensteinSeries",
-        "BSD.TrackC.Root.solution"
-      ],
-      "max_depth": 3,
-      "node_depths": {
-        "BSD.TrackC.GU31Divisibility.gu31IwasawaDivisibility": 2,
-        "BSD.TrackC.GU31Families.gu31HidaFamily": 0,
-        "BSD.TrackC.KlingenEisenstein.klingenEisensteinSeries": 1,
-        "BSD.TrackC.Root.solution": 3
-      },
-      "canonical_key_count": 4,
-      "canonical_keys": [
-        "gu31hidafamily",
-        "gu31iwasawadivisibility",
-        "klingeneisensteinseries",
-        "root"
-      ],
-      "edge_sample": [
-        "BSD.TrackC.GU31Divisibility.gu31IwasawaDivisibility -> BSD.TrackC.Root.solution",
-        "BSD.TrackC.GU31Families.gu31HidaFamily -> BSD.TrackC.GU31Divisibility.gu31IwasawaDivisibility",
-        "BSD.TrackC.GU31Families.gu31HidaFamily -> BSD.TrackC.KlingenEisenstein.klingenEisensteinSeries",
-        "BSD.TrackC.KlingenEisenstein.klingenEisensteinSeries -> BSD.TrackC.GU31Divisibility.gu31IwasawaDivisibility",
-        "BSD.TrackC.KlingenEisenstein.klingenEisensteinSeries -> BSD.TrackC.Root.solution"
-      ]
-    },
-    "bsd-track-c-gu31": {
-      "targets": [
-        "BSD.Thm_C_GU31_Divisibility.solution"
-      ],
-      "node_count": 4,
-      "edge_count": 4,
-      "root_count": 1,
-      "roots": [
-        "BSD.TrackC.GU31FamilyData"
-      ],
-      "sinks": [
-        "BSD.Thm_C_GU31_Divisibility.solution",
-        "BSD.TrackC.GU31DivisibilityStatement",
-        "BSD.TrackC.GU31FamilyData",
-        "BSD.TrackC.KlingenEisensteinData"
-      ],
-      "max_depth": 3,
-      "node_depths": {
-        "BSD.Thm_C_GU31_Divisibility.solution": 3,
-        "BSD.TrackC.GU31DivisibilityStatement": 2,
-        "BSD.TrackC.GU31FamilyData": 0,
-        "BSD.TrackC.KlingenEisensteinData": 1
-      },
-      "canonical_key_count": 4,
-      "canonical_keys": [
-        "gu31divisibilitystatement",
-        "gu31familydata",
-        "klingeneisensteindata",
-        "thm_c_gu31_divisibility"
-      ],
-      "edge_sample": [
-        "BSD.TrackC.GU31DivisibilityStatement -> BSD.Thm_C_GU31_Divisibility.solution",
-        "BSD.TrackC.GU31FamilyData -> BSD.TrackC.KlingenEisensteinData",
-        "BSD.TrackC.KlingenEisensteinData -> BSD.Thm_C_GU31_Divisibility.solution",
-        "BSD.TrackC.KlingenEisensteinData -> BSD.TrackC.GU31DivisibilityStatement"
+        "RiemannZetaZerosOnLine -> RH.Thm_RiemannZetaZerosOnLine.solution"
       ]
     }
   },

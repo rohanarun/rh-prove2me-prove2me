@@ -1,12 +1,68 @@
 {
   "proofs": [
     {
-      "proof_label": "rh-statements",
+      "proof_label": "bsd-l0-cm",
       "targets": [
-        "RH.Thm_RiemannZetaZerosOnLine.solution"
+        "BSD.Thm_L0_CM_ConductorInclusion.solution"
       ],
       "missing_targets": [],
       "milestone_count": 2
+    },
+    {
+      "proof_label": "bsd-l0-foundation",
+      "targets": [
+        "BSD.L0.TargetInterface.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
+    },
+    {
+      "proof_label": "bsd-track-a-port",
+      "targets": [
+        "BSD.TrackA.Thm_A_GZ_Kolyvagin.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "bsd-track-a",
+      "targets": [
+        "BSD.TrackA.Root.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 5
+    },
+    {
+      "proof_label": "bsd-track-b-port",
+      "targets": [
+        "BSD.TrackB.Thm_B_GU22_Kato.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "bsd-track-b",
+      "targets": [
+        "BSD.TrackB.Root.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 5
+    },
+    {
+      "proof_label": "bsd-track-c-gu31",
+      "targets": [
+        "BSD.Thm_C_GU31_Divisibility.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "bsd-track-c",
+      "targets": [
+        "BSD.TrackC.Root.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
     },
     {
       "proof_label": "rh-dirichlet-l",
@@ -34,68 +90,12 @@
       "milestone_count": 207
     },
     {
-      "proof_label": "bsd-l0-cm",
+      "proof_label": "rh-statements",
       "targets": [
-        "BSD.Thm_L0_CM_ConductorInclusion.solution"
+        "RH.Thm_RiemannZetaZerosOnLine.solution"
       ],
       "missing_targets": [],
       "milestone_count": 2
-    },
-    {
-      "proof_label": "bsd-l0-foundation",
-      "targets": [
-        "BSD.L0.TargetInterface.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 3
-    },
-    {
-      "proof_label": "bsd-track-a",
-      "targets": [
-        "BSD.TrackA.Root.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 5
-    },
-    {
-      "proof_label": "bsd-track-a-port",
-      "targets": [
-        "BSD.TrackA.Thm_A_GZ_Kolyvagin.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "bsd-track-b",
-      "targets": [
-        "BSD.TrackB.Root.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 5
-    },
-    {
-      "proof_label": "bsd-track-b-port",
-      "targets": [
-        "BSD.TrackB.Thm_B_GU22_Kato.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "bsd-track-c",
-      "targets": [
-        "BSD.TrackC.Root.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "bsd-track-c-gu31",
-      "targets": [
-        "BSD.Thm_C_GU31_Divisibility.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
     }
   ],
   "aligned_group_count": 169,
