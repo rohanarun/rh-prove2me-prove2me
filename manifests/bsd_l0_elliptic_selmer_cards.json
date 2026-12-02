@@ -1,0 +1,39 @@
+{
+  "card_count": 3,
+  "cards": [
+    {
+      "card_id": "BSD.L0.EllipticSelmer.SelmerData",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 3,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "BSD.L0.EllipticSelmer.SelmerFinitenessStatement",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 3,
+      "prerequisites": [
+        "BSD.L0.EllipticSelmer.SelmerData"
+      ],
+      "prerequisite_batches": {
+        "BSD.L0.EllipticSelmer.SelmerData": 0
+      }
+    },
+    {
+      "card_id": "BSD.Thm_L0_Elliptic_Selmer.solution",
+      "kind": "theorem",
+      "batch_index": 2,
+      "batch_count": 3,
+      "prerequisites": [
+        "BSD.L0.EllipticSelmer.SelmerData",
+        "BSD.L0.EllipticSelmer.SelmerFinitenessStatement"
+      ],
+      "prerequisite_batches": {
+        "BSD.L0.EllipticSelmer.SelmerData": 0,
+        "BSD.L0.EllipticSelmer.SelmerFinitenessStatement": 1
+      }
+    }
+  ]
+}

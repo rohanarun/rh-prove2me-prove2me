@@ -1,0 +1,45 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "Mathlib"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.L0.EllipticSelmer.SelmerData",
+      "kind": "inductive",
+      "typeConstants": [
+        "AddCommGroup",
+        "AddHom",
+        "Function.Surjective",
+        "Nat"
+      ],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.L0.EllipticSelmer.SelmerFinitenessStatement",
+      "kind": "definition",
+      "typeConstants": [
+        "AddCommGroup",
+        "BSD.L0.EllipticSelmer.SelmerData",
+        "Prop"
+      ],
+      "valueConstants": [
+        "BSD.L0.EllipticSelmer.SelmerData.selmer_to_sha",
+        "BSD.L0.EllipticSelmer.SelmerData.sha_torsion_bound"
+      ]
+    },
+    {
+      "name": "BSD.Thm_L0_Elliptic_Selmer.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "AddCommGroup",
+        "BSD.L0.EllipticSelmer.SelmerData",
+        "BSD.L0.EllipticSelmer.SelmerFinitenessStatement"
+      ],
+      "valueConstants": [
+        "BSD.L0.EllipticSelmer.SelmerData",
+        "BSD.L0.EllipticSelmer.SelmerFinitenessStatement"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "targets": [
+    "BSD.Thm_L0_Elliptic_Selmer.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 3,
+  "milestones": [
+    {
+      "id": "BSD.L0.EllipticSelmer.SelmerData",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.L0.EllipticSelmer.SelmerFinitenessStatement",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.L0.EllipticSelmer.SelmerData"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.Thm_L0_Elliptic_Selmer.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.L0.EllipticSelmer.SelmerData",
+        "BSD.L0.EllipticSelmer.SelmerFinitenessStatement"
+      ],
+      "depends_on_value_pruned": []
+    }
+  ]
+}

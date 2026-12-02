@@ -1,0 +1,14 @@
+{
+  "batch_count": 3,
+  "batches": [
+    [
+      "BSD.L0.EllipticSelmer.SelmerData"
+    ],
+    [
+      "BSD.L0.EllipticSelmer.SelmerFinitenessStatement"
+    ],
+    [
+      "BSD.Thm_L0_Elliptic_Selmer.solution"
+    ]
+  ]
+}
