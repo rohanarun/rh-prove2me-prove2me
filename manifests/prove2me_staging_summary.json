@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "pipeline_head": "0457487",
+  "pipeline_head": "7a426e9",
   "target_api": "https://prove2.me/api/v1",
   "live_published_count": 2,
   "staged_track_count": 9,
