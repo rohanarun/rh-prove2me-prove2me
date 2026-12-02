@@ -1,0 +1,20 @@
+{
+  "batch_count": 5,
+  "batches": [
+    [
+      "BSD.TrackB.GU22Eisenstein.gu22EisensteinMeasure"
+    ],
+    [
+      "BSD.TrackB.SUTwoVarDiv.suTwoVarDivisibility"
+    ],
+    [
+      "BSD.TrackB.SUCyclotomicDiv.suCyclotomicDivisibility"
+    ],
+    [
+      "BSD.TrackB.KatoDivisibility.katoEulerSystemDivisibility"
+    ],
+    [
+      "BSD.TrackB.Root.solution"
+    ]
+  ]
+}

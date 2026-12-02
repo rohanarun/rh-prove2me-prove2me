@@ -31,9 +31,17 @@
       ],
       "missing_targets": [],
       "milestone_count": 5
+    },
+    {
+      "proof_label": "bsd-track-b",
+      "targets": [
+        "BSD.TrackB.Root.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 5
     }
   ],
-  "aligned_group_count": 12,
+  "aligned_group_count": 16,
   "aligned_groups": [
     {
       "canonical_key": "conductorsubring",
@@ -72,6 +80,18 @@
       ]
     },
     {
+      "canonical_key": "gu22eisensteinmeasure",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b",
+          "node_id": "BSD.TrackB.GU22Eisenstein.gu22EisensteinMeasure",
+          "kind": "definition",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
       "canonical_key": "heegnerpoint",
       "proof_count": 1,
       "nodes": [
@@ -80,6 +100,18 @@
           "node_id": "BSD.TrackA.HeegnerPoints.heegnerPoint",
           "kind": "definition",
           "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "katoeulersystemdivisibility",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b",
+          "node_id": "BSD.TrackB.KatoDivisibility.katoEulerSystemDivisibility",
+          "kind": "theorem",
+          "prereq_count": 2
         }
       ]
     },
@@ -121,11 +153,17 @@
     },
     {
       "canonical_key": "root",
-      "proof_count": 1,
+      "proof_count": 2,
       "nodes": [
         {
           "proof_label": "bsd-track-a",
           "node_id": "BSD.TrackA.Root.solution",
+          "kind": "theorem",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "bsd-track-b",
+          "node_id": "BSD.TrackB.Root.solution",
           "kind": "theorem",
           "prereq_count": 2
         }
@@ -140,6 +178,30 @@
           "node_id": "BSD.L0.EllipticSelmer.selmerGroup",
           "kind": "definition",
           "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "sucyclotomicdivisibility",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b",
+          "node_id": "BSD.TrackB.SUCyclotomicDiv.suCyclotomicDivisibility",
+          "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "sutwovardivisibility",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b",
+          "node_id": "BSD.TrackB.SUTwoVarDiv.suTwoVarDivisibility",
+          "kind": "theorem",
+          "prereq_count": 1
         }
       ]
     },

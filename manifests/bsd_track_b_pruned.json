@@ -1,0 +1,49 @@
+{
+  "targets": [
+    "BSD.TrackB.Root.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 5,
+  "milestones": [
+    {
+      "id": "BSD.TrackB.GU22Eisenstein.gu22EisensteinMeasure",
+      "kind": "definition",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackB.KatoDivisibility.katoEulerSystemDivisibility",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackB.GU22Eisenstein.gu22EisensteinMeasure",
+        "BSD.TrackB.SUCyclotomicDiv.suCyclotomicDivisibility"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackB.Root.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackB.KatoDivisibility.katoEulerSystemDivisibility",
+        "BSD.TrackB.SUTwoVarDiv.suTwoVarDivisibility"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackB.SUCyclotomicDiv.suCyclotomicDivisibility",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackB.SUTwoVarDiv.suTwoVarDivisibility"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackB.SUTwoVarDiv.suTwoVarDivisibility",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackB.GU22Eisenstein.gu22EisensteinMeasure"
+      ],
+      "depends_on_value_pruned": []
+    }
+  ]
+}
