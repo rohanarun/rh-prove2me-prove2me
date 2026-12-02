@@ -13,7 +13,6 @@ UPLOAD = ROOT / "scripts" / "upload_to_prove2me.py"
 
 
 def main() -> None:
-    # 1. Live Lean environment export on Init
     lean_run = subprocess.run(
         ["lean", "--run", str(EXTRACT), "Init"],
         capture_output=True,
@@ -25,7 +24,6 @@ def main() -> None:
     assert init_export["moduleCount"] > 0
     assert len(init_export["declarations"]) > 1000
 
-    # 2. Pruning & topological batching on a proof graph with thm-value, def-value, and ._proof noise
     sample_raw = {
         "moduleCount": 2,
         "directImports": ["Init"],
@@ -74,6 +72,7 @@ def main() -> None:
         raw_path = tmp / "raw.json"
         pruned_path = tmp / "pruned.json"
         batches_path = tmp / "batches.json"
+        cards_path = tmp / "cards.json"
         raw_path.write_text(json.dumps(sample_raw), encoding="utf-8")
 
         subprocess.run(
@@ -84,10 +83,13 @@ def main() -> None:
                 str(pruned_path),
                 "--target",
                 "RH.main_thm",
+                "--target",
+                "RH.missing_thm",
             ],
             check=True,
         )
         pruned = json.loads(pruned_path.read_text(encoding="utf-8"))
+        assert pruned["missing_targets"] == ["RH.missing_thm"]
         ids = [m["id"] for m in pruned["milestones"]]
         assert ids == ["BSD.base_def", "BSD.helper_thm", "RH.main_thm"], f"Unexpected ids: {ids}"
 
@@ -98,7 +100,14 @@ def main() -> None:
         assert by_id["BSD.helper_thm"]["depends_on_type"] == ["BSD.base_def"]
 
         subprocess.run(
-            ["python3", str(UPLOAD), str(pruned_path), str(batches_path)],
+            [
+                "python3",
+                str(UPLOAD),
+                str(pruned_path),
+                str(batches_path),
+                "--cards-json",
+                str(cards_path),
+            ],
             check=True,
         )
         batches_data = json.loads(batches_path.read_text(encoding="utf-8"))
@@ -107,6 +116,14 @@ def main() -> None:
             ["BSD.helper_thm"],
             ["RH.main_thm"],
         ], f"Unexpected batches: {batches_data['batches']}"
+
+        cards_data = json.loads(cards_path.read_text(encoding="utf-8"))
+        assert cards_data["card_count"] == 3
+        cards_by_id = {c["card_id"]: c for c in cards_data["cards"]}
+        assert cards_by_id["BSD.base_def"]["batch_index"] == 0
+        assert cards_by_id["BSD.helper_thm"]["batch_index"] == 1
+        assert cards_by_id["RH.main_thm"]["batch_index"] == 2
+        assert cards_by_id["RH.main_thm"]["prerequisite_batches"] == {"BSD.helper_thm": 1}
 
     print(
         f"ALL TESTS PASSED: live Init export ({len(init_export['declarations'])} decls), "

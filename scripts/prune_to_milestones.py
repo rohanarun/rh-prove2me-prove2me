@@ -49,7 +49,9 @@ def prune_dag(raw: dict, targets: list[str], exclude_prefixes: list[str]) -> dic
         adj[name].update(val_deps)
 
     # Backward reachability from requested targets (or all kept nodes if none specified).
-    seeds = [t for t in targets if t in kept_nodes] or list(kept_nodes.keys())
+    requested = [t for t in targets if t]
+    missing_targets = [t for t in requested if t not in kept_nodes]
+    seeds = [t for t in requested if t in kept_nodes] if requested else list(kept_nodes.keys())
     reachable: set[str] = set(seeds)
     queue: deque[str] = deque(seeds)
     while queue:
@@ -70,7 +72,8 @@ def prune_dag(raw: dict, targets: list[str], exclude_prefixes: list[str]) -> dic
         for nid in sorted(reachable)
     ]
     return {
-        "targets": targets,
+        "targets": requested,
+        "missing_targets": missing_targets,
         "milestone_count": len(milestones),
         "milestones": milestones,
     }

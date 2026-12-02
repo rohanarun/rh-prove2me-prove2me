@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Emit topological upload batches for Prove2Me comparison cards."""
+"""Emit topological upload batches and Prove2Me card specs for comparison DAGs."""
 
 from __future__ import annotations
 
@@ -46,20 +46,55 @@ def topological_batches(milestones: list[dict]) -> list[list[str]]:
     return batches
 
 
+def build_card_payloads(milestones: list[dict], batches: list[list[str]]) -> list[dict]:
+    by_id = {m["id"]: m for m in milestones}
+    batch_index = {
+        mid: idx
+        for idx, batch in enumerate(batches)
+        for mid in batch
+    }
+    cards: list[dict] = []
+    for idx, batch in enumerate(batches):
+        for mid in batch:
+            node = by_id.get(mid, {"id": mid, "kind": "theorem"})
+            prereqs = sorted(
+                set(node.get("depends_on_type", [])) | set(node.get("depends_on_value_pruned", []))
+            )
+            cards.append({
+                "card_id": mid,
+                "kind": node.get("kind", "theorem"),
+                "batch_index": idx,
+                "batch_count": len(batches),
+                "prerequisites": prereqs,
+                "prerequisite_batches": {p: batch_index.get(p) for p in prereqs},
+            })
+    return cards
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("pruned_json", type=Path)
     parser.add_argument("batches_json", type=Path)
+    parser.add_argument("--cards-json", type=Path, default=None)
     args = parser.parse_args()
 
     data = json.loads(args.pruned_json.read_text(encoding="utf-8"))
-    batches = topological_batches(data.get("milestones", []))
+    milestones = data.get("milestones", [])
+    batches = topological_batches(milestones)
     payload = {
         "batch_count": len(batches),
         "batches": batches,
     }
     args.batches_json.parent.mkdir(parents=True, exist_ok=True)
     args.batches_json.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+
+    if args.cards_json is not None:
+        cards = build_card_payloads(milestones, batches)
+        args.cards_json.parent.mkdir(parents=True, exist_ok=True)
+        args.cards_json.write_text(
+            json.dumps({"card_count": len(cards), "cards": cards}, indent=2) + "\n",
+            encoding="utf-8",
+        )
 
 
 if __name__ == "__main__":
