@@ -81,6 +81,16 @@
       "status": "PUBLISHED",
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
       "source": "prove2me_port/Theorems/Thm_L0_CM_ConductorInclusion.lean (L0-CM-Quadratic)"
+    },
+    {
+      "kind": "definition",
+      "name": "BsdTrackBKatoEulerSystemProp",
+      "theorem_title": "Skinner-Urban Eisenstein and Kato Euler System Relation",
+      "job_id": "063a2c96-7b2e-4106-bd0a-430189ffdf3c",
+      "theorem_id": "dfc18871-268c-58af-926a-9ae31225d461",
+      "status": "PUBLISHED",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Definitions/BSDTrackB.lean (BSD-P2M-TrackB-GU22-Kato)"
     }
   ]
 }
