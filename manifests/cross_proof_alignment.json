@@ -9,6 +9,14 @@
       "milestone_count": 2
     },
     {
+      "proof_label": "rh-lib-new-milestones",
+      "targets": [
+        "RH.LibNew.Thm_RH_LibNew_Milestones.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 11
+    },
+    {
       "proof_label": "bsd-l0-cm",
       "targets": [
         "BSD.Thm_L0_CM_ConductorInclusion.solution"
@@ -17,41 +25,9 @@
       "milestone_count": 2
     },
     {
-      "proof_label": "bsd-l0-elliptic-selmer",
-      "targets": [
-        "BSD.Thm_L0_Elliptic_Selmer.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 3
-    },
-    {
-      "proof_label": "bsd-l0-modularity-galois",
-      "targets": [
-        "BSD.Thm_L0_Modularity_Galois.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 3
-    },
-    {
       "proof_label": "bsd-l0-foundation",
       "targets": [
         "BSD.L0.TargetInterface.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 3
-    },
-    {
-      "proof_label": "bsd-track-a-heegner-points",
-      "targets": [
-        "BSD.Thm_A_Heegner_Points.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 3
-    },
-    {
-      "proof_label": "bsd-track-a-derived-l-value",
-      "targets": [
-        "BSD.Thm_A_Derived_L_Value.solution"
       ],
       "missing_targets": [],
       "milestone_count": 3
@@ -63,6 +39,14 @@
       ],
       "missing_targets": [],
       "milestone_count": 5
+    },
+    {
+      "proof_label": "bsd-track-a-gz-kolyvagin",
+      "targets": [
+        "BSD.TrackA.GZ.Thm_A_GZ_Kolyvagin_Bound.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
     },
     {
       "proof_label": "bsd-track-b",
@@ -79,27 +63,79 @@
       ],
       "missing_targets": [],
       "milestone_count": 4
-    },
-    {
-      "proof_label": "bsd-track-c-gu31",
-      "targets": [
-        "BSD.Thm_C_GU31_Divisibility.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
     }
   ],
-  "aligned_group_count": 35,
+  "aligned_group_count": 34,
   "aligned_groups": [
     {
-      "canonical_key": "analyticrankdata",
+      "canonical_key": "adelictracedata",
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd-track-a-derived-l-value",
-          "node_id": "BSD.TrackA.DerivedLValue.AnalyticRankData",
+          "proof_label": "rh-lib-new-milestones",
+          "node_id": "RH.LibNew.AdelicTraceData",
           "kind": "inductive",
           "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "adelictracehold",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-lib-new-milestones",
+          "node_id": "RH.LibNew.adelicTraceHold",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "analyticzerodata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-lib-new-milestones",
+          "node_id": "RH.LibNew.AnalyticZeroData",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "analyticzerohold",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-lib-new-milestones",
+          "node_id": "RH.LibNew.analyticZeroHold",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "cohomologycomparisondata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-lib-new-milestones",
+          "node_id": "RH.LibNew.CohomologyComparisonData",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "cohomologycomparisonhold",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-lib-new-milestones",
+          "node_id": "RH.LibNew.cohomologyComparisonHold",
+          "kind": "definition",
+          "prereq_count": 1
         }
       ]
     },
@@ -140,26 +176,26 @@
       ]
     },
     {
-      "canonical_key": "derivedlvaluenonvanishingstatement",
+      "canonical_key": "galoisautomorphicdata",
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd-track-a-derived-l-value",
-          "node_id": "BSD.TrackA.DerivedLValue.DerivedLValueNonvanishingStatement",
-          "kind": "definition",
-          "prereq_count": 1
+          "proof_label": "rh-lib-new-milestones",
+          "node_id": "RH.LibNew.GaloisAutomorphicData",
+          "kind": "inductive",
+          "prereq_count": 0
         }
       ]
     },
     {
-      "canonical_key": "galoisconditiondata",
+      "canonical_key": "galoisautomorphichold",
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd-l0-modularity-galois",
-          "node_id": "BSD.L0.ModularityGalois.GaloisConditionData",
-          "kind": "inductive",
-          "prereq_count": 0
+          "proof_label": "rh-lib-new-milestones",
+          "node_id": "RH.LibNew.galoisAutomorphicHold",
+          "kind": "definition",
+          "prereq_count": 1
         }
       ]
     },
@@ -171,6 +207,18 @@
           "proof_label": "bsd-l0-foundation",
           "node_id": "BSD.L0.ModularityGalois.galoisRep",
           "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "grosszagierdatum",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a-gz-kolyvagin",
+          "node_id": "BSD.TrackA.GZ.GrossZagierDatum",
+          "kind": "inductive",
           "prereq_count": 1
         }
       ]
@@ -195,30 +243,6 @@
           "proof_label": "bsd-track-b",
           "node_id": "BSD.TrackB.GU22Eisenstein.gu22EisensteinIdeal",
           "kind": "definition",
-          "prereq_count": 0
-        }
-      ]
-    },
-    {
-      "canonical_key": "gu31divisibilitystatement",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "bsd-track-c-gu31",
-          "node_id": "BSD.TrackC.GU31DivisibilityStatement",
-          "kind": "definition",
-          "prereq_count": 1
-        }
-      ]
-    },
-    {
-      "canonical_key": "gu31familydata",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "bsd-track-c-gu31",
-          "node_id": "BSD.TrackC.GU31FamilyData",
-          "kind": "inductive",
           "prereq_count": 0
         }
       ]
@@ -260,26 +284,14 @@
       ]
     },
     {
-      "canonical_key": "heegnertowerdata",
+      "canonical_key": "heegnerpointdatum",
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd-track-a-heegner-points",
-          "node_id": "BSD.TrackA.HeegnerPoints.HeegnerTowerData",
+          "proof_label": "bsd-track-a-gz-kolyvagin",
+          "node_id": "BSD.TrackA.GZ.HeegnerPointDatum",
           "kind": "inductive",
           "prereq_count": 0
-        }
-      ]
-    },
-    {
-      "canonical_key": "heegnertracenormstatement",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "bsd-track-a-heegner-points",
-          "node_id": "BSD.TrackA.HeegnerPoints.HeegnerTraceNormStatement",
-          "kind": "definition",
-          "prereq_count": 1
         }
       ]
     },
@@ -291,18 +303,6 @@
           "proof_label": "bsd-track-b",
           "node_id": "BSD.TrackB.KatoDivisibility.katoEulerBound",
           "kind": "theorem",
-          "prereq_count": 1
-        }
-      ]
-    },
-    {
-      "canonical_key": "klingeneisensteindata",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "bsd-track-c-gu31",
-          "node_id": "BSD.TrackC.KlingenEisensteinData",
-          "kind": "inductive",
           "prereq_count": 1
         }
       ]
@@ -332,12 +332,36 @@
       ]
     },
     {
-      "canonical_key": "modularityselmercompatstatement",
+      "canonical_key": "kolyvagindescentbound",
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd-l0-modularity-galois",
-          "node_id": "BSD.L0.ModularityGalois.ModularitySelmerCompatStatement",
+          "proof_label": "bsd-track-a-gz-kolyvagin",
+          "node_id": "BSD.TrackA.GZ.kolyvaginDescentBound",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "newreductionspanningdata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-lib-new-milestones",
+          "node_id": "RH.LibNew.NewReductionSpanningData",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "newreductionspanninghold",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-lib-new-milestones",
+          "node_id": "RH.LibNew.newReductionSpanningHold",
           "kind": "definition",
           "prereq_count": 1
         }
@@ -380,30 +404,6 @@
       ]
     },
     {
-      "canonical_key": "selmerdata",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "bsd-l0-elliptic-selmer",
-          "node_id": "BSD.L0.EllipticSelmer.SelmerData",
-          "kind": "inductive",
-          "prereq_count": 0
-        }
-      ]
-    },
-    {
-      "canonical_key": "selmerfinitenessstatement",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "bsd-l0-elliptic-selmer",
-          "node_id": "BSD.L0.EllipticSelmer.SelmerFinitenessStatement",
-          "kind": "definition",
-          "prereq_count": 1
-        }
-      ]
-    },
-    {
       "canonical_key": "selmergroup",
       "proof_count": 1,
       "nodes": [
@@ -428,38 +428,14 @@
       ]
     },
     {
-      "canonical_key": "thm_a_derived_l_value",
+      "canonical_key": "thm_a_gz_kolyvagin_bound",
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd-track-a-derived-l-value",
-          "node_id": "BSD.Thm_A_Derived_L_Value.solution",
+          "proof_label": "bsd-track-a-gz-kolyvagin",
+          "node_id": "BSD.TrackA.GZ.Thm_A_GZ_Kolyvagin_Bound.solution",
           "kind": "theorem",
-          "prereq_count": 2
-        }
-      ]
-    },
-    {
-      "canonical_key": "thm_a_heegner_points",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "bsd-track-a-heegner-points",
-          "node_id": "BSD.Thm_A_Heegner_Points.solution",
-          "kind": "theorem",
-          "prereq_count": 2
-        }
-      ]
-    },
-    {
-      "canonical_key": "thm_c_gu31_divisibility",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "bsd-track-c-gu31",
-          "node_id": "BSD.Thm_C_GU31_Divisibility.solution",
-          "kind": "theorem",
-          "prereq_count": 2
+          "prereq_count": 1
         }
       ]
     },
@@ -476,26 +452,14 @@
       ]
     },
     {
-      "canonical_key": "thm_l0_elliptic_selmer",
+      "canonical_key": "thm_rh_libnew_milestones",
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd-l0-elliptic-selmer",
-          "node_id": "BSD.Thm_L0_Elliptic_Selmer.solution",
+          "proof_label": "rh-lib-new-milestones",
+          "node_id": "RH.LibNew.Thm_RH_LibNew_Milestones.solution",
           "kind": "theorem",
-          "prereq_count": 2
-        }
-      ]
-    },
-    {
-      "canonical_key": "thm_l0_modularity_galois",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "bsd-l0-modularity-galois",
-          "node_id": "BSD.Thm_L0_Modularity_Galois.solution",
-          "kind": "theorem",
-          "prereq_count": 2
+          "prereq_count": 5
         }
       ]
     },

@@ -1,0 +1,43 @@
+{
+  "targets": [
+    "BSD.TrackA.GZ.Thm_A_GZ_Kolyvagin_Bound.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "BSD.TrackA.GZ.GrossZagierDatum",
+      "kind": "inductive",
+      "depends_on_type": [
+        "BSD.TrackA.GZ.HeegnerPointDatum"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackA.GZ.HeegnerPointDatum"
+      ]
+    },
+    {
+      "id": "BSD.TrackA.GZ.HeegnerPointDatum",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackA.GZ.Thm_A_GZ_Kolyvagin_Bound.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackA.GZ.kolyvaginDescentBound"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackA.GZ.kolyvaginDescentBound",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.TrackA.GZ.GrossZagierDatum"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackA.GZ.GrossZagierDatum"
+      ]
+    }
+  ]
+}

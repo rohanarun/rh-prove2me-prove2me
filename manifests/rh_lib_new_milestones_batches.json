@@ -1,0 +1,22 @@
+{
+  "batch_count": 3,
+  "batches": [
+    [
+      "RH.LibNew.AdelicTraceData",
+      "RH.LibNew.AnalyticZeroData",
+      "RH.LibNew.CohomologyComparisonData",
+      "RH.LibNew.GaloisAutomorphicData",
+      "RH.LibNew.NewReductionSpanningData"
+    ],
+    [
+      "RH.LibNew.adelicTraceHold",
+      "RH.LibNew.analyticZeroHold",
+      "RH.LibNew.cohomologyComparisonHold",
+      "RH.LibNew.galoisAutomorphicHold",
+      "RH.LibNew.newReductionSpanningHold"
+    ],
+    [
+      "RH.LibNew.Thm_RH_LibNew_Milestones.solution"
+    ]
+  ]
+}

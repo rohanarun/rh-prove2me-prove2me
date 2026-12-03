@@ -1,0 +1,17 @@
+{
+  "batch_count": 4,
+  "batches": [
+    [
+      "BSD.TrackA.GZ.HeegnerPointDatum"
+    ],
+    [
+      "BSD.TrackA.GZ.GrossZagierDatum"
+    ],
+    [
+      "BSD.TrackA.GZ.kolyvaginDescentBound"
+    ],
+    [
+      "BSD.TrackA.GZ.Thm_A_GZ_Kolyvagin_Bound.solution"
+    ]
+  ]
+}

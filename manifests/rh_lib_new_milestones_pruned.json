@@ -1,0 +1,101 @@
+{
+  "targets": [
+    "RH.LibNew.Thm_RH_LibNew_Milestones.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 11,
+  "milestones": [
+    {
+      "id": "RH.LibNew.AdelicTraceData",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "RH.LibNew.AnalyticZeroData",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "RH.LibNew.CohomologyComparisonData",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "RH.LibNew.GaloisAutomorphicData",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "RH.LibNew.NewReductionSpanningData",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "RH.LibNew.Thm_RH_LibNew_Milestones.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "RH.LibNew.adelicTraceHold",
+        "RH.LibNew.analyticZeroHold",
+        "RH.LibNew.cohomologyComparisonHold",
+        "RH.LibNew.galoisAutomorphicHold",
+        "RH.LibNew.newReductionSpanningHold"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "RH.LibNew.adelicTraceHold",
+      "kind": "definition",
+      "depends_on_type": [
+        "RH.LibNew.AdelicTraceData"
+      ],
+      "depends_on_value_pruned": [
+        "RH.LibNew.AdelicTraceData"
+      ]
+    },
+    {
+      "id": "RH.LibNew.analyticZeroHold",
+      "kind": "definition",
+      "depends_on_type": [
+        "RH.LibNew.AnalyticZeroData"
+      ],
+      "depends_on_value_pruned": [
+        "RH.LibNew.AnalyticZeroData"
+      ]
+    },
+    {
+      "id": "RH.LibNew.cohomologyComparisonHold",
+      "kind": "definition",
+      "depends_on_type": [
+        "RH.LibNew.CohomologyComparisonData"
+      ],
+      "depends_on_value_pruned": [
+        "RH.LibNew.CohomologyComparisonData"
+      ]
+    },
+    {
+      "id": "RH.LibNew.galoisAutomorphicHold",
+      "kind": "definition",
+      "depends_on_type": [
+        "RH.LibNew.GaloisAutomorphicData"
+      ],
+      "depends_on_value_pruned": [
+        "RH.LibNew.GaloisAutomorphicData"
+      ]
+    },
+    {
+      "id": "RH.LibNew.newReductionSpanningHold",
+      "kind": "definition",
+      "depends_on_type": [
+        "RH.LibNew.NewReductionSpanningData"
+      ],
+      "depends_on_value_pruned": [
+        "RH.LibNew.NewReductionSpanningData"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "card_count": 4,
+  "cards": [
+    {
+      "card_id": "BSD.TrackA.GZ.HeegnerPointDatum",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 4,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "BSD.TrackA.GZ.GrossZagierDatum",
+      "kind": "inductive",
+      "batch_index": 1,
+      "batch_count": 4,
+      "prerequisites": [
+        "BSD.TrackA.GZ.HeegnerPointDatum"
+      ],
+      "prerequisite_batches": {
+        "BSD.TrackA.GZ.HeegnerPointDatum": 0
+      }
+    },
+    {
+      "card_id": "BSD.TrackA.GZ.kolyvaginDescentBound",
+      "kind": "definition",
+      "batch_index": 2,
+      "batch_count": 4,
+      "prerequisites": [
+        "BSD.TrackA.GZ.GrossZagierDatum"
+      ],
+      "prerequisite_batches": {
+        "BSD.TrackA.GZ.GrossZagierDatum": 1
+      }
+    },
+    {
+      "card_id": "BSD.TrackA.GZ.Thm_A_GZ_Kolyvagin_Bound.solution",
+      "kind": "theorem",
+      "batch_index": 3,
+      "batch_count": 4,
+      "prerequisites": [
+        "BSD.TrackA.GZ.kolyvaginDescentBound"
+      ],
+      "prerequisite_batches": {
+        "BSD.TrackA.GZ.kolyvaginDescentBound": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "RH.LibNew.Definitions",
+    "RH.LibNew.Theorems"
+  ],
+  "declarations": [
+    {
+      "name": "RH.LibNew.AdelicTraceData",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "RH.LibNew.AnalyticZeroData",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "RH.LibNew.CohomologyComparisonData",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "RH.LibNew.GaloisAutomorphicData",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "RH.LibNew.NewReductionSpanningData",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "RH.LibNew.adelicTraceHold",
+      "kind": "definition",
+      "typeConstants": [
+        "RH.LibNew.AdelicTraceData"
+      ],
+      "valueConstants": [
+        "RH.LibNew.AdelicTraceData"
+      ]
+    },
+    {
+      "name": "RH.LibNew.analyticZeroHold",
+      "kind": "definition",
+      "typeConstants": [
+        "RH.LibNew.AnalyticZeroData"
+      ],
+      "valueConstants": [
+        "RH.LibNew.AnalyticZeroData"
+      ]
+    },
+    {
+      "name": "RH.LibNew.cohomologyComparisonHold",
+      "kind": "definition",
+      "typeConstants": [
+        "RH.LibNew.CohomologyComparisonData"
+      ],
+      "valueConstants": [
+        "RH.LibNew.CohomologyComparisonData"
+      ]
+    },
+    {
+      "name": "RH.LibNew.galoisAutomorphicHold",
+      "kind": "definition",
+      "typeConstants": [
+        "RH.LibNew.GaloisAutomorphicData"
+      ],
+      "valueConstants": [
+        "RH.LibNew.GaloisAutomorphicData"
+      ]
+    },
+    {
+      "name": "RH.LibNew.newReductionSpanningHold",
+      "kind": "definition",
+      "typeConstants": [
+        "RH.LibNew.NewReductionSpanningData"
+      ],
+      "valueConstants": [
+        "RH.LibNew.NewReductionSpanningData"
+      ]
+    },
+    {
+      "name": "RH.LibNew.Thm_RH_LibNew_Milestones.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "RH.LibNew.adelicTraceHold",
+        "RH.LibNew.analyticZeroHold",
+        "RH.LibNew.cohomologyComparisonHold",
+        "RH.LibNew.galoisAutomorphicHold",
+        "RH.LibNew.newReductionSpanningHold"
+      ],
+      "valueConstants": []
+    }
+  ]
+}

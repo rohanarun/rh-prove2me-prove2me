@@ -3,7 +3,7 @@
   "pipeline_head": "7a426e9",
   "target_api": "https://prove2.me/api/v1",
   "live_api_status": "BLOCKED_BY_SANDBOX_NETWORK",
-  "reason": "Sandbox blocks outbound https://prove2.me/api/v1; stage batches for --push with key.",
+  "reason": "Sandbox blocks outbound https://prove2.me/api/v1 and PROVE2ME_API_KEY is unset; all new RH Lib/New and BSD Track A GZ/Kolyvagin cards are staged for --push.",
   "published_items": [
     {
       "kind": "definition",
@@ -583,7 +583,40 @@
         "RH.Thm_DirichletLZerosOnLine.dirichletL_zeros_on_line"
       ],
       "live_status": "STAGED_PENDING_NETWORK_AND_KEY"
+    },
+    {
+      "track": "rh-lib-new-milestones",
+      "manifest_prefix": "rh_lib_new_milestones",
+      "batch_count": 3,
+      "card_count": 11,
+      "card_ids": [
+        "RH.LibNew.AdelicTraceData",
+        "RH.LibNew.AnalyticZeroData",
+        "RH.LibNew.CohomologyComparisonData",
+        "RH.LibNew.GaloisAutomorphicData",
+        "RH.LibNew.NewReductionSpanningData",
+        "RH.LibNew.adelicTraceHold",
+        "RH.LibNew.analyticZeroHold",
+        "RH.LibNew.cohomologyComparisonHold",
+        "RH.LibNew.galoisAutomorphicHold",
+        "RH.LibNew.newReductionSpanningHold",
+        "RH.LibNew.Thm_RH_LibNew_Milestones.solution"
+      ],
+      "live_status": "STAGED_PENDING_NETWORK_AND_KEY"
+    },
+    {
+      "track": "bsd-track-a-gz-kolyvagin",
+      "manifest_prefix": "bsd_track_a_gz_kolyvagin",
+      "batch_count": 4,
+      "card_count": 4,
+      "card_ids": [
+        "BSD.TrackA.GZ.HeegnerPointDatum",
+        "BSD.TrackA.GZ.GrossZagierDatum",
+        "BSD.TrackA.GZ.kolyvaginDescentBound",
+        "BSD.TrackA.GZ.Thm_A_GZ_Kolyvagin_Bound.solution"
+      ],
+      "live_status": "STAGED_PENDING_NETWORK_AND_KEY"
     }
   ],
-  "total_staged_cards": 451
+  "total_staged_cards": 466
 }
