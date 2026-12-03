@@ -171,6 +171,26 @@
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
       "source": "prove2.me/api/v1/publish-jobs (problem)",
       "theorem_title": "Dirichlet L-function nonvanishing for Re(s) > 1/2"
+    },
+    {
+      "kind": "definition",
+      "name": "BsdL0EllipticSelmerProp",
+      "theorem_title": "Elliptic Selmer and Sha Compatibility",
+      "job_id": "36222a5d-7921-448c-a32a-4bec1c1c2937",
+      "theorem_id": null,
+      "status": "PENDING",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Definitions/BSDEllipticSelmer.lean (L0-Elliptic-Selmer)"
+    },
+    {
+      "kind": "problem",
+      "name": "BsdL0EllipticSelmerThm",
+      "theorem_title": "Elliptic Selmer and Sha Compatibility Theorem",
+      "job_id": "6976bad0-afb0-4bec-a4e9-26d4e8094da5",
+      "theorem_id": null,
+      "status": "PENDING",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Theorems/Thm_L0_Elliptic_Selmer.lean (L0-Elliptic-Selmer)"
     }
   ]
 }
