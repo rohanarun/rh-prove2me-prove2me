@@ -1,0 +1,43 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "BSD.TrackB.GU22EisensteinBridge.Defs",
+    "BSD.TrackB.GU22EisensteinBridge.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.TrackB.GU22EisensteinBridge.GU22AutomorphicDatum",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.TrackB.GU22EisensteinBridge.GU22EisensteinBridge",
+      "kind": "inductive",
+      "typeConstants": [
+        "BSD.TrackB.GU22EisensteinBridge.GU22AutomorphicDatum"
+      ],
+      "valueConstants": [
+        "BSD.TrackB.GU22EisensteinBridge.GU22AutomorphicDatum"
+      ]
+    },
+    {
+      "name": "BSD.TrackB.GU22EisensteinBridge.eisensteinCongruenceBridge",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.TrackB.GU22EisensteinBridge.GU22EisensteinBridge"
+      ],
+      "valueConstants": [
+        "BSD.TrackB.GU22EisensteinBridge.GU22EisensteinBridge"
+      ]
+    },
+    {
+      "name": "BSD.TrackB.GU22EisensteinBridge.Thm_B_GU22_Eisenstein_Bridge.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.TrackB.GU22EisensteinBridge.eisensteinCongruenceBridge"
+      ],
+      "valueConstants": []
+    }
+  ]
+}

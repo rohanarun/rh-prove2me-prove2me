@@ -1,0 +1,43 @@
+{
+  "targets": [
+    "BSD.TrackB.GU22EisensteinBridge.Thm_B_GU22_Eisenstein_Bridge.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "BSD.TrackB.GU22EisensteinBridge.GU22AutomorphicDatum",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackB.GU22EisensteinBridge.GU22EisensteinBridge",
+      "kind": "inductive",
+      "depends_on_type": [
+        "BSD.TrackB.GU22EisensteinBridge.GU22AutomorphicDatum"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackB.GU22EisensteinBridge.GU22AutomorphicDatum"
+      ]
+    },
+    {
+      "id": "BSD.TrackB.GU22EisensteinBridge.Thm_B_GU22_Eisenstein_Bridge.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackB.GU22EisensteinBridge.eisensteinCongruenceBridge"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackB.GU22EisensteinBridge.eisensteinCongruenceBridge",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.TrackB.GU22EisensteinBridge.GU22EisensteinBridge"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackB.GU22EisensteinBridge.GU22EisensteinBridge"
+      ]
+    }
+  ]
+}

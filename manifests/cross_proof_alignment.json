@@ -129,6 +129,14 @@
       "milestone_count": 3
     },
     {
+      "proof_label": "bsd-track-b-gu22-eisenstein-bridge",
+      "targets": [
+        "BSD.TrackB.GU22EisensteinBridge.Thm_B_GU22_Eisenstein_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
       "proof_label": "bsd-track-b-gu22-eisenstein",
       "targets": [
         "BSD.Thm_B_GU22_Eisenstein.solution"
@@ -362,7 +370,7 @@
       "milestone_count": 2
     }
   ],
-  "aligned_group_count": 291,
+  "aligned_group_count": 295,
   "aligned_groups": [
     {
       "canonical_key": "add",
@@ -1001,6 +1009,18 @@
       ]
     },
     {
+      "canonical_key": "eisensteincongruencebridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-gu22-eisenstein-bridge",
+          "node_id": "BSD.TrackB.GU22EisensteinBridge.eisensteinCongruenceBridge",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
       "canonical_key": "eq",
       "proof_count": 2,
       "nodes": [
@@ -1169,6 +1189,18 @@
       ]
     },
     {
+      "canonical_key": "gu22automorphicdatum",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-gu22-eisenstein-bridge",
+          "node_id": "BSD.TrackB.GU22EisensteinBridge.GU22AutomorphicDatum",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
       "canonical_key": "gu22congruencedatum",
       "proof_count": 1,
       "nodes": [
@@ -1177,6 +1209,18 @@
           "node_id": "BSD.TrackB.Iwasawa.GU22CongruenceDatum",
           "kind": "inductive",
           "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "gu22eisensteinbridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-gu22-eisenstein-bridge",
+          "node_id": "BSD.TrackB.GU22EisensteinBridge.GU22EisensteinBridge",
+          "kind": "inductive",
+          "prereq_count": 1
         }
       ]
     },
@@ -4075,6 +4119,18 @@
           "node_id": "BSD.Thm_B_GU22_Eisenstein.solution",
           "kind": "theorem",
           "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_b_gu22_eisenstein_bridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-gu22-eisenstein-bridge",
+          "node_id": "BSD.TrackB.GU22EisensteinBridge.Thm_B_GU22_Eisenstein_Bridge.solution",
+          "kind": "theorem",
+          "prereq_count": 1
         }
       ]
     },
