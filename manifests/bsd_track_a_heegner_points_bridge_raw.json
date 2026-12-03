@@ -1,0 +1,43 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "BSD.TrackA.HeegnerBridge.Defs",
+    "BSD.TrackA.HeegnerBridge.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.TrackA.HeegnerBridge.RingClassTowerPoint",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.TrackA.HeegnerBridge.HeegnerSystemDatum",
+      "kind": "inductive",
+      "typeConstants": [
+        "BSD.TrackA.HeegnerBridge.RingClassTowerPoint"
+      ],
+      "valueConstants": [
+        "BSD.TrackA.HeegnerBridge.RingClassTowerPoint"
+      ]
+    },
+    {
+      "name": "BSD.TrackA.HeegnerBridge.heegnerNormCompatibility",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.TrackA.HeegnerBridge.HeegnerSystemDatum"
+      ],
+      "valueConstants": [
+        "BSD.TrackA.HeegnerBridge.HeegnerSystemDatum"
+      ]
+    },
+    {
+      "name": "BSD.TrackA.HeegnerBridge.Thm_A_Heegner_Points_Bridge.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.TrackA.HeegnerBridge.heegnerNormCompatibility"
+      ],
+      "valueConstants": []
+    }
+  ]
+}

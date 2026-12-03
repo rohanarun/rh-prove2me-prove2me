@@ -1,0 +1,17 @@
+{
+  "batch_count": 4,
+  "batches": [
+    [
+      "BSD.TrackA.HeegnerBridge.RingClassTowerPoint"
+    ],
+    [
+      "BSD.TrackA.HeegnerBridge.HeegnerSystemDatum"
+    ],
+    [
+      "BSD.TrackA.HeegnerBridge.heegnerNormCompatibility"
+    ],
+    [
+      "BSD.TrackA.HeegnerBridge.Thm_A_Heegner_Points_Bridge.solution"
+    ]
+  ]
+}

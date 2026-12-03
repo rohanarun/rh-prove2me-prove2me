@@ -1,0 +1,43 @@
+{
+  "targets": [
+    "BSD.TrackA.HeegnerBridge.Thm_A_Heegner_Points_Bridge.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "BSD.TrackA.HeegnerBridge.HeegnerSystemDatum",
+      "kind": "inductive",
+      "depends_on_type": [
+        "BSD.TrackA.HeegnerBridge.RingClassTowerPoint"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackA.HeegnerBridge.RingClassTowerPoint"
+      ]
+    },
+    {
+      "id": "BSD.TrackA.HeegnerBridge.RingClassTowerPoint",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackA.HeegnerBridge.Thm_A_Heegner_Points_Bridge.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackA.HeegnerBridge.heegnerNormCompatibility"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackA.HeegnerBridge.heegnerNormCompatibility",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.TrackA.HeegnerBridge.HeegnerSystemDatum"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackA.HeegnerBridge.HeegnerSystemDatum"
+      ]
+    }
+  ]
+}
