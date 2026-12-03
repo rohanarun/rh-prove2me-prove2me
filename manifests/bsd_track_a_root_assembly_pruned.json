@@ -1,0 +1,43 @@
+{
+  "targets": [
+    "BSD.TrackA.RootAssembly.Thm_A_Root_Assembly.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "BSD.TrackA.RootAssembly.GrossZagierHeightDatum",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackA.RootAssembly.KolyvaginShaAssembly",
+      "kind": "inductive",
+      "depends_on_type": [
+        "BSD.TrackA.RootAssembly.GrossZagierHeightDatum"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackA.RootAssembly.GrossZagierHeightDatum"
+      ]
+    },
+    {
+      "id": "BSD.TrackA.RootAssembly.Thm_A_Root_Assembly.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackA.RootAssembly.trackARootAssemblyStatement"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackA.RootAssembly.trackARootAssemblyStatement",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.TrackA.RootAssembly.KolyvaginShaAssembly"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackA.RootAssembly.KolyvaginShaAssembly"
+      ]
+    }
+  ]
+}
