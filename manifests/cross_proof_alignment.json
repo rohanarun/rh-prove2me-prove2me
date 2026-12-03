@@ -185,6 +185,14 @@
       "milestone_count": 5
     },
     {
+      "proof_label": "bsd-track-b-root-bridge",
+      "targets": [
+        "BSD.TrackB.RootBridge.Thm_B_Root_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
       "proof_label": "bsd-track-b-root",
       "targets": [
         "BSD.Thm_B_Root.solution"
@@ -394,7 +402,7 @@
       "milestone_count": 2
     }
   ],
-  "aligned_group_count": 307,
+  "aligned_group_count": 311,
   "aligned_groups": [
     {
       "canonical_key": "add",
@@ -4267,6 +4275,18 @@
       ]
     },
     {
+      "canonical_key": "thm_b_root_bridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-root-bridge",
+          "node_id": "BSD.TrackB.RootBridge.Thm_B_Root_Bridge.solution",
+          "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
       "canonical_key": "thm_b_su_cyclotomic_div",
       "proof_count": 1,
       "nodes": [
@@ -5413,12 +5433,48 @@
       ]
     },
     {
+      "canonical_key": "trackbmainconjecturedatum",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-root-bridge",
+          "node_id": "BSD.TrackB.RootBridge.TrackBMainConjectureDatum",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
       "canonical_key": "trackbmainconjecturestatement",
       "proof_count": 1,
       "nodes": [
         {
           "proof_label": "bsd-track-b-root",
           "node_id": "BSD.TrackB.Root.TrackBMainConjectureStatement",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "trackbrootassembly",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-root-bridge",
+          "node_id": "BSD.TrackB.RootBridge.TrackBRootAssembly",
+          "kind": "inductive",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "trackbrootassemblybridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-root-bridge",
+          "node_id": "BSD.TrackB.RootBridge.trackBRootAssemblyBridge",
           "kind": "definition",
           "prereq_count": 1
         }

@@ -1,0 +1,43 @@
+{
+  "targets": [
+    "BSD.TrackB.RootBridge.Thm_B_Root_Bridge.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "BSD.TrackB.RootBridge.Thm_B_Root_Bridge.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackB.RootBridge.trackBRootAssemblyBridge"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackB.RootBridge.TrackBMainConjectureDatum",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackB.RootBridge.TrackBRootAssembly",
+      "kind": "inductive",
+      "depends_on_type": [
+        "BSD.TrackB.RootBridge.TrackBMainConjectureDatum"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackB.RootBridge.TrackBMainConjectureDatum"
+      ]
+    },
+    {
+      "id": "BSD.TrackB.RootBridge.trackBRootAssemblyBridge",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.TrackB.RootBridge.TrackBRootAssembly"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackB.RootBridge.TrackBRootAssembly"
+      ]
+    }
+  ]
+}

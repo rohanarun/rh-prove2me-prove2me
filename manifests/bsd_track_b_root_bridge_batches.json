@@ -1,0 +1,17 @@
+{
+  "batch_count": 4,
+  "batches": [
+    [
+      "BSD.TrackB.RootBridge.TrackBMainConjectureDatum"
+    ],
+    [
+      "BSD.TrackB.RootBridge.TrackBRootAssembly"
+    ],
+    [
+      "BSD.TrackB.RootBridge.trackBRootAssemblyBridge"
+    ],
+    [
+      "BSD.TrackB.RootBridge.Thm_B_Root_Bridge.solution"
+    ]
+  ]
+}

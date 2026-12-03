@@ -1068,9 +1068,22 @@
         "BSD.TrackB.KatoDivisibilityBridge.Thm_B_Kato_Divisibility_Bridge.solution"
       ],
       "live_status": "STAGED_PENDING_NETWORK_AND_KEY"
+    },
+    {
+      "track": "bsd-track-b-root-bridge",
+      "manifest_prefix": "bsd_track_b_root_bridge",
+      "batch_count": 4,
+      "card_count": 4,
+      "card_ids": [
+        "BSD.TrackB.RootBridge.TrackBMainConjectureDatum",
+        "BSD.TrackB.RootBridge.TrackBRootAssembly",
+        "BSD.TrackB.RootBridge.trackBRootAssemblyBridge",
+        "BSD.TrackB.RootBridge.Thm_B_Root_Bridge.solution"
+      ],
+      "live_status": "STAGED_PENDING_NETWORK_AND_KEY"
     }
   ],
-  "total_staged_cards": 594,
+  "total_staged_cards": 598,
   "api_auth_verified": true,
   "api_version": "0.14.0",
   "active_pending_jobs": [
