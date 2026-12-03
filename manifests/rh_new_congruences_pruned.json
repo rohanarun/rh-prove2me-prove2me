@@ -1,0 +1,41 @@
+{
+  "targets": [
+    "RH.NewCongruences.Thm_RH_New_Congruences.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "RH.NewCongruences.CongruenceLiftingData",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "RH.NewCongruences.SelmerGaloisBoundData",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "RH.NewCongruences.Thm_RH_New_Congruences.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "RH.NewCongruences.congruencesAndSelmerHold"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "RH.NewCongruences.congruencesAndSelmerHold",
+      "kind": "definition",
+      "depends_on_type": [
+        "RH.NewCongruences.CongruenceLiftingData",
+        "RH.NewCongruences.SelmerGaloisBoundData"
+      ],
+      "depends_on_value_pruned": [
+        "RH.NewCongruences.CongruenceLiftingData",
+        "RH.NewCongruences.SelmerGaloisBoundData"
+      ]
+    }
+  ]
+}

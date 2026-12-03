@@ -1,0 +1,39 @@
+{
+  "card_count": 3,
+  "cards": [
+    {
+      "card_id": "BSD.TrackB.KatoDivisibility.KatoEulerData",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 3,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "BSD.TrackB.KatoDivisibility.KatoDivisibilityStatement",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 3,
+      "prerequisites": [
+        "BSD.TrackB.KatoDivisibility.KatoEulerData"
+      ],
+      "prerequisite_batches": {
+        "BSD.TrackB.KatoDivisibility.KatoEulerData": 0
+      }
+    },
+    {
+      "card_id": "BSD.Thm_B_Kato_Divisibility.solution",
+      "kind": "theorem",
+      "batch_index": 2,
+      "batch_count": 3,
+      "prerequisites": [
+        "BSD.TrackB.KatoDivisibility.KatoDivisibilityStatement",
+        "BSD.TrackB.KatoDivisibility.KatoEulerData"
+      ],
+      "prerequisite_batches": {
+        "BSD.TrackB.KatoDivisibility.KatoDivisibilityStatement": 1,
+        "BSD.TrackB.KatoDivisibility.KatoEulerData": 0
+      }
+    }
+  ]
+}

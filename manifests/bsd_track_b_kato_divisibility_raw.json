@@ -1,0 +1,46 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "Mathlib"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.TrackB.KatoDivisibility.KatoEulerData",
+      "kind": "inductive",
+      "typeConstants": [
+        "CommRing",
+        "Ideal",
+        "Prop"
+      ],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.TrackB.KatoDivisibility.KatoDivisibilityStatement",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.TrackB.KatoDivisibility.KatoEulerData",
+        "CommRing",
+        "Prop"
+      ],
+      "valueConstants": [
+        "BSD.TrackB.KatoDivisibility.KatoEulerData.kato_bound_holds",
+        "BSD.TrackB.KatoDivisibility.KatoEulerData.kato_zeta_ideal",
+        "BSD.TrackB.KatoDivisibility.KatoEulerData.selmer_ideal"
+      ]
+    },
+    {
+      "name": "BSD.Thm_B_Kato_Divisibility.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.TrackB.KatoDivisibility.KatoEulerData",
+        "BSD.TrackB.KatoDivisibility.KatoDivisibilityStatement",
+        "CommRing",
+        "Prop"
+      ],
+      "valueConstants": [
+        "BSD.TrackB.KatoDivisibility.KatoEulerData",
+        "BSD.TrackB.KatoDivisibility.KatoDivisibilityStatement"
+      ]
+    }
+  ]
+}

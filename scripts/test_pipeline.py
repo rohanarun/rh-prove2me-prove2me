@@ -151,6 +151,12 @@ def main() -> None:
             )
         )
         assert track_c_batches["batch_count"] == 4
+        kato_batches = json.loads(
+            (ROOT / "manifests" / "bsd_track_b_kato_divisibility_batches.json").read_text(
+                encoding="utf-8"
+            )
+        )
+        assert kato_batches["batch_count"] == 3
         cyc_batches = json.loads(
             (ROOT / "manifests" / "bsd_track_b_su_cyclotomic_div_batches.json").read_text(
                 encoding="utf-8"

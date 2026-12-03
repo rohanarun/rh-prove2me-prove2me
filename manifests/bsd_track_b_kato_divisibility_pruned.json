@@ -1,0 +1,32 @@
+{
+  "targets": [
+    "BSD.Thm_B_Kato_Divisibility.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 3,
+  "milestones": [
+    {
+      "id": "BSD.Thm_B_Kato_Divisibility.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackB.KatoDivisibility.KatoDivisibilityStatement",
+        "BSD.TrackB.KatoDivisibility.KatoEulerData"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackB.KatoDivisibility.KatoDivisibilityStatement",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.TrackB.KatoDivisibility.KatoEulerData"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackB.KatoDivisibility.KatoEulerData",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    }
+  ]
+}

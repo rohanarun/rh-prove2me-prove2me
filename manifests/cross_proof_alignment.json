@@ -113,6 +113,14 @@
       "milestone_count": 3
     },
     {
+      "proof_label": "bsd-track-b-kato-divisibility",
+      "targets": [
+        "BSD.Thm_B_Kato_Divisibility.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
+    },
+    {
       "proof_label": "bsd-track-b",
       "targets": [
         "BSD.TrackB.Root.solution"
@@ -137,7 +145,7 @@
       "milestone_count": 4
     }
   ],
-  "aligned_group_count": 53,
+  "aligned_group_count": 56,
   "aligned_groups": [
     {
       "canonical_key": "analyticrankdata",
@@ -404,6 +412,18 @@
       ]
     },
     {
+      "canonical_key": "katodivisibilitystatement",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-kato-divisibility",
+          "node_id": "BSD.TrackB.KatoDivisibility.KatoDivisibilityStatement",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
       "canonical_key": "katoeulerbound",
       "proof_count": 1,
       "nodes": [
@@ -412,6 +432,18 @@
           "node_id": "BSD.TrackB.KatoDivisibility.katoEulerBound",
           "kind": "theorem",
           "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "katoeulerdata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-kato-divisibility",
+          "node_id": "BSD.TrackB.KatoDivisibility.KatoEulerData",
+          "kind": "inductive",
+          "prereq_count": 0
         }
       ]
     },
@@ -650,6 +682,18 @@
         {
           "proof_label": "bsd-track-b-gu22-eisenstein",
           "node_id": "BSD.Thm_B_GU22_Eisenstein.solution",
+          "kind": "theorem",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_b_kato_divisibility",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-kato-divisibility",
+          "node_id": "BSD.Thm_B_Kato_Divisibility.solution",
           "kind": "theorem",
           "prereq_count": 2
         }

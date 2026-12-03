@@ -1,0 +1,14 @@
+{
+  "batch_count": 3,
+  "batches": [
+    [
+      "BSD.TrackB.KatoDivisibility.KatoEulerData"
+    ],
+    [
+      "BSD.TrackB.KatoDivisibility.KatoDivisibilityStatement"
+    ],
+    [
+      "BSD.Thm_B_Kato_Divisibility.solution"
+    ]
+  ]
+}

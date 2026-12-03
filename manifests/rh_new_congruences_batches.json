@@ -1,0 +1,15 @@
+{
+  "batch_count": 3,
+  "batches": [
+    [
+      "RH.NewCongruences.CongruenceLiftingData",
+      "RH.NewCongruences.SelmerGaloisBoundData"
+    ],
+    [
+      "RH.NewCongruences.congruencesAndSelmerHold"
+    ],
+    [
+      "RH.NewCongruences.Thm_RH_New_Congruences.solution"
+    ]
+  ]
+}

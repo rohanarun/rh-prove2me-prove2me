@@ -3,7 +3,7 @@
   "pipeline_head": "7a426e9",
   "target_api": "https://prove2.me/api/v1",
   "live_api_status": "BLOCKED_BY_SANDBOX_NETWORK",
-  "reason": "Sandbox blocks outbound https://prove2.me/api/v1 and PROVE2ME_API_KEY is unset; RH Lib Analytic/Cyclotomic/GLn/LocalGL/General cards are staged for --push.",
+  "reason": "Sandbox blocks outbound https://prove2.me/api/v1 and PROVE2ME_API_KEY is unset; RH New/Congruences cards are staged for --push.",
   "published_items": [
     {
       "kind": "definition",
@@ -720,7 +720,20 @@
         "RH.LibAnalyticGLGeneral.Thm_RH_Lib_Analytic_GL_General.solution"
       ],
       "live_status": "STAGED_PENDING_NETWORK_AND_KEY"
+    },
+    {
+      "track": "rh-new-congruences",
+      "manifest_prefix": "rh_new_congruences",
+      "batch_count": 3,
+      "card_count": 4,
+      "card_ids": [
+        "RH.NewCongruences.RibetTwistData",
+        "RH.NewCongruences.SelmerLiftingData",
+        "RH.NewCongruences.congruencesAndLiftingHold",
+        "RH.NewCongruences.Thm_RH_New_Congruences.solution"
+      ],
+      "live_status": "STAGED_PENDING_NETWORK_AND_KEY"
     }
   ],
-  "total_staged_cards": 498
+  "total_staged_cards": 502
 }

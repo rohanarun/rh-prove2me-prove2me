@@ -1,0 +1,41 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "RH.NewCongruences.Defs",
+    "RH.NewCongruences.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "RH.NewCongruences.CongruenceLiftingData",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "RH.NewCongruences.SelmerGaloisBoundData",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "RH.NewCongruences.congruencesAndSelmerHold",
+      "kind": "definition",
+      "typeConstants": [
+        "RH.NewCongruences.CongruenceLiftingData",
+        "RH.NewCongruences.SelmerGaloisBoundData"
+      ],
+      "valueConstants": [
+        "RH.NewCongruences.CongruenceLiftingData",
+        "RH.NewCongruences.SelmerGaloisBoundData"
+      ]
+    },
+    {
+      "name": "RH.NewCongruences.Thm_RH_New_Congruences.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "RH.NewCongruences.congruencesAndSelmerHold"
+      ],
+      "valueConstants": []
+    }
+  ]
+}
