@@ -1,0 +1,45 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "Mathlib"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.TrackA.HeegnerPoints.HeegnerTowerData",
+      "kind": "inductive",
+      "typeConstants": [
+        "AddCommGroup",
+        "Nat"
+      ],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.TrackA.HeegnerPoints.HeegnerTraceNormStatement",
+      "kind": "definition",
+      "typeConstants": [
+        "AddCommGroup",
+        "BSD.TrackA.HeegnerPoints.HeegnerTowerData",
+        "Nat",
+        "Prop"
+      ],
+      "valueConstants": [
+        "BSD.TrackA.HeegnerPoints.HeegnerTowerData.conductor_index",
+        "BSD.TrackA.HeegnerPoints.HeegnerTowerData.trace_norm_factor"
+      ]
+    },
+    {
+      "name": "BSD.Thm_A_Heegner_Points.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "AddCommGroup",
+        "BSD.TrackA.HeegnerPoints.HeegnerTowerData",
+        "BSD.TrackA.HeegnerPoints.HeegnerTraceNormStatement",
+        "Nat"
+      ],
+      "valueConstants": [
+        "BSD.TrackA.HeegnerPoints.HeegnerTowerData",
+        "BSD.TrackA.HeegnerPoints.HeegnerTraceNormStatement"
+      ]
+    }
+  ]
+}

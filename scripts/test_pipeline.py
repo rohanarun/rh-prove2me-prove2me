@@ -157,6 +157,12 @@ def main() -> None:
             )
         )
         assert galois_batches["batch_count"] == 3
+        heegner_batches = json.loads(
+            (ROOT / "manifests" / "bsd_track_a_heegner_points_batches.json").read_text(
+                encoding="utf-8"
+            )
+        )
+        assert heegner_batches["batch_count"] == 3
 
 
         cmp_out = tmp / "cmp_all.json"

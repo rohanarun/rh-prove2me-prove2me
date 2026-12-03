@@ -41,6 +41,14 @@
       "milestone_count": 3
     },
     {
+      "proof_label": "bsd-track-a-heegner-points",
+      "targets": [
+        "BSD.Thm_A_Heegner_Points.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
+    },
+    {
       "proof_label": "bsd-track-a",
       "targets": [
         "BSD.TrackA.Root.solution"
@@ -73,7 +81,7 @@
       "milestone_count": 4
     }
   ],
-  "aligned_group_count": 29,
+  "aligned_group_count": 32,
   "aligned_groups": [
     {
       "canonical_key": "conductorsubring",
@@ -220,6 +228,30 @@
       ]
     },
     {
+      "canonical_key": "heegnertowerdata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a-heegner-points",
+          "node_id": "BSD.TrackA.HeegnerPoints.HeegnerTowerData",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "heegnertracenormstatement",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a-heegner-points",
+          "node_id": "BSD.TrackA.HeegnerPoints.HeegnerTraceNormStatement",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
       "canonical_key": "katoeulerbound",
       "proof_count": 1,
       "nodes": [
@@ -360,6 +392,18 @@
           "node_id": "BSD.L0.TargetInterface.solution",
           "kind": "theorem",
           "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_a_heegner_points",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a-heegner-points",
+          "node_id": "BSD.Thm_A_Heegner_Points.solution",
+          "kind": "theorem",
+          "prereq_count": 2
         }
       ]
     },

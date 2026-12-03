@@ -1,0 +1,32 @@
+{
+  "targets": [
+    "BSD.Thm_A_Heegner_Points.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 3,
+  "milestones": [
+    {
+      "id": "BSD.Thm_A_Heegner_Points.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackA.HeegnerPoints.HeegnerTowerData",
+        "BSD.TrackA.HeegnerPoints.HeegnerTraceNormStatement"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackA.HeegnerPoints.HeegnerTowerData",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackA.HeegnerPoints.HeegnerTraceNormStatement",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.TrackA.HeegnerPoints.HeegnerTowerData"
+      ],
+      "depends_on_value_pruned": []
+    }
+  ]
+}

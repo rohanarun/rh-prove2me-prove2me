@@ -1,0 +1,39 @@
+{
+  "card_count": 3,
+  "cards": [
+    {
+      "card_id": "BSD.TrackA.HeegnerPoints.HeegnerTowerData",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 3,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "BSD.TrackA.HeegnerPoints.HeegnerTraceNormStatement",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 3,
+      "prerequisites": [
+        "BSD.TrackA.HeegnerPoints.HeegnerTowerData"
+      ],
+      "prerequisite_batches": {
+        "BSD.TrackA.HeegnerPoints.HeegnerTowerData": 0
+      }
+    },
+    {
+      "card_id": "BSD.Thm_A_Heegner_Points.solution",
+      "kind": "theorem",
+      "batch_index": 2,
+      "batch_count": 3,
+      "prerequisites": [
+        "BSD.TrackA.HeegnerPoints.HeegnerTowerData",
+        "BSD.TrackA.HeegnerPoints.HeegnerTraceNormStatement"
+      ],
+      "prerequisite_batches": {
+        "BSD.TrackA.HeegnerPoints.HeegnerTowerData": 0,
+        "BSD.TrackA.HeegnerPoints.HeegnerTraceNormStatement": 1
+      }
+    }
+  ]
+}
