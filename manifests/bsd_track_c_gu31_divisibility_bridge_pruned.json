@@ -1,0 +1,43 @@
+{
+  "targets": [
+    "BSD.TrackC.GU31DivisibilityBridge.Thm_C_GU31_Divisibility_Bridge.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "BSD.TrackC.GU31DivisibilityBridge.GU31CongruenceDatum",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackC.GU31DivisibilityBridge.GU31SelmerDivisibilityBridge",
+      "kind": "inductive",
+      "depends_on_type": [
+        "BSD.TrackC.GU31DivisibilityBridge.GU31CongruenceDatum"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackC.GU31DivisibilityBridge.GU31CongruenceDatum"
+      ]
+    },
+    {
+      "id": "BSD.TrackC.GU31DivisibilityBridge.Thm_C_GU31_Divisibility_Bridge.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackC.GU31DivisibilityBridge.gu31DivisibilityBridge"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackC.GU31DivisibilityBridge.gu31DivisibilityBridge",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.TrackC.GU31DivisibilityBridge.GU31SelmerDivisibilityBridge"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackC.GU31DivisibilityBridge.GU31SelmerDivisibilityBridge"
+      ]
+    }
+  ]
+}

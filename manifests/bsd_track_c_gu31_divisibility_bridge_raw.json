@@ -1,0 +1,43 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "BSD.TrackC.GU31DivisibilityBridge.Defs",
+    "BSD.TrackC.GU31DivisibilityBridge.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.TrackC.GU31DivisibilityBridge.GU31CongruenceDatum",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.TrackC.GU31DivisibilityBridge.GU31SelmerDivisibilityBridge",
+      "kind": "inductive",
+      "typeConstants": [
+        "BSD.TrackC.GU31DivisibilityBridge.GU31CongruenceDatum"
+      ],
+      "valueConstants": [
+        "BSD.TrackC.GU31DivisibilityBridge.GU31CongruenceDatum"
+      ]
+    },
+    {
+      "name": "BSD.TrackC.GU31DivisibilityBridge.gu31DivisibilityBridge",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.TrackC.GU31DivisibilityBridge.GU31SelmerDivisibilityBridge"
+      ],
+      "valueConstants": [
+        "BSD.TrackC.GU31DivisibilityBridge.GU31SelmerDivisibilityBridge"
+      ]
+    },
+    {
+      "name": "BSD.TrackC.GU31DivisibilityBridge.Thm_C_GU31_Divisibility_Bridge.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.TrackC.GU31DivisibilityBridge.gu31DivisibilityBridge"
+      ],
+      "valueConstants": []
+    }
+  ]
+}
