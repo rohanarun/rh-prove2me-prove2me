@@ -49,6 +49,14 @@
       "milestone_count": 3
     },
     {
+      "proof_label": "bsd-track-a-gz-height-bridge",
+      "targets": [
+        "BSD.TrackA.GZHeightBridge.Thm_A_GZ_Height_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
       "proof_label": "bsd-track-a-gz-height",
       "targets": [
         "BSD.Thm_A_GZ_Height.solution"
@@ -426,7 +434,7 @@
       "milestone_count": 2
     }
   ],
-  "aligned_group_count": 321,
+  "aligned_group_count": 325,
   "aligned_groups": [
     {
       "canonical_key": "add",
@@ -1233,6 +1241,30 @@
       ]
     },
     {
+      "canonical_key": "grosszagierheightdatum",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a-gz-height-bridge",
+          "node_id": "BSD.TrackA.GZHeightBridge.GrossZagierHeightDatum",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "grosszagierheightidentity",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a-gz-height-bridge",
+          "node_id": "BSD.TrackA.GZHeightBridge.grossZagierHeightIdentity",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
       "canonical_key": "grosszagierheightstatement",
       "proof_count": 1,
       "nodes": [
@@ -1475,6 +1507,18 @@
           "node_id": "BSD.TrackA.GZHeight.GZHeightData",
           "kind": "inductive",
           "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "gzheightformulabridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a-gz-height-bridge",
+          "node_id": "BSD.TrackA.GZHeightBridge.GZHeightFormulaBridge",
+          "kind": "inductive",
+          "prereq_count": 1
         }
       ]
     },
@@ -4205,6 +4249,18 @@
           "node_id": "BSD.Thm_A_GZ_Height.solution",
           "kind": "theorem",
           "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_a_gz_height_bridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a-gz-height-bridge",
+          "node_id": "BSD.TrackA.GZHeightBridge.Thm_A_GZ_Height_Bridge.solution",
+          "kind": "theorem",
+          "prereq_count": 1
         }
       ]
     },

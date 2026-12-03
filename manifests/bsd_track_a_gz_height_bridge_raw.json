@@ -1,0 +1,43 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "BSD.TrackA.GZHeightBridge.Defs",
+    "BSD.TrackA.GZHeightBridge.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.TrackA.GZHeightBridge.GrossZagierHeightDatum",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.TrackA.GZHeightBridge.GZHeightFormulaBridge",
+      "kind": "inductive",
+      "typeConstants": [
+        "BSD.TrackA.GZHeightBridge.GrossZagierHeightDatum"
+      ],
+      "valueConstants": [
+        "BSD.TrackA.GZHeightBridge.GrossZagierHeightDatum"
+      ]
+    },
+    {
+      "name": "BSD.TrackA.GZHeightBridge.grossZagierHeightIdentity",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.TrackA.GZHeightBridge.GZHeightFormulaBridge"
+      ],
+      "valueConstants": [
+        "BSD.TrackA.GZHeightBridge.GZHeightFormulaBridge"
+      ]
+    },
+    {
+      "name": "BSD.TrackA.GZHeightBridge.Thm_A_GZ_Height_Bridge.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.TrackA.GZHeightBridge.grossZagierHeightIdentity"
+      ],
+      "valueConstants": []
+    }
+  ]
+}

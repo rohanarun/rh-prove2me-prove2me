@@ -1,0 +1,17 @@
+{
+  "batch_count": 4,
+  "batches": [
+    [
+      "BSD.TrackA.GZHeightBridge.GrossZagierHeightDatum"
+    ],
+    [
+      "BSD.TrackA.GZHeightBridge.GZHeightFormulaBridge"
+    ],
+    [
+      "BSD.TrackA.GZHeightBridge.grossZagierHeightIdentity"
+    ],
+    [
+      "BSD.TrackA.GZHeightBridge.Thm_A_GZ_Height_Bridge.solution"
+    ]
+  ]
+}

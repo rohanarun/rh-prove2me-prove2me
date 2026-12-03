@@ -1,0 +1,43 @@
+{
+  "targets": [
+    "BSD.TrackA.GZHeightBridge.Thm_A_GZ_Height_Bridge.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "BSD.TrackA.GZHeightBridge.GZHeightFormulaBridge",
+      "kind": "inductive",
+      "depends_on_type": [
+        "BSD.TrackA.GZHeightBridge.GrossZagierHeightDatum"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackA.GZHeightBridge.GrossZagierHeightDatum"
+      ]
+    },
+    {
+      "id": "BSD.TrackA.GZHeightBridge.GrossZagierHeightDatum",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackA.GZHeightBridge.Thm_A_GZ_Height_Bridge.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackA.GZHeightBridge.grossZagierHeightIdentity"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackA.GZHeightBridge.grossZagierHeightIdentity",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.TrackA.GZHeightBridge.GZHeightFormulaBridge"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackA.GZHeightBridge.GZHeightFormulaBridge"
+      ]
+    }
+  ]
+}
