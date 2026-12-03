@@ -1,0 +1,43 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "BSD.TrackC.RootCBridge.Defs",
+    "BSD.TrackC.RootCBridge.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.TrackC.RootCBridge.TrackCIwasawaDatum",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.TrackC.RootCBridge.TrackCRootConsequenceBridge",
+      "kind": "inductive",
+      "typeConstants": [
+        "BSD.TrackC.RootCBridge.TrackCIwasawaDatum"
+      ],
+      "valueConstants": [
+        "BSD.TrackC.RootCBridge.TrackCIwasawaDatum"
+      ]
+    },
+    {
+      "name": "BSD.TrackC.RootCBridge.trackCRootMainConjectureBridge",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.TrackC.RootCBridge.TrackCRootConsequenceBridge"
+      ],
+      "valueConstants": [
+        "BSD.TrackC.RootCBridge.TrackCRootConsequenceBridge"
+      ]
+    },
+    {
+      "name": "BSD.TrackC.RootCBridge.Thm_C_Root_C_Bridge.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.TrackC.RootCBridge.trackCRootMainConjectureBridge"
+      ],
+      "valueConstants": []
+    }
+  ]
+}

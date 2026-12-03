@@ -297,14 +297,6 @@
       "milestone_count": 3
     },
     {
-      "proof_label": "bsd-track-c-gu31",
-      "targets": [
-        "BSD.Thm_C_GU31_Divisibility.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
       "proof_label": "bsd-track-c-klingen-const-term-bridge",
       "targets": [
         "BSD.TrackC.KlingenConstTermBridge.Thm_C_Klingen_ConstTerm_Bridge.solution"
@@ -351,6 +343,14 @@
       ],
       "missing_targets": [],
       "milestone_count": 3
+    },
+    {
+      "proof_label": "bsd-track-c-root-c-bridge",
+      "targets": [
+        "BSD.TrackC.RootCBridge.Thm_C_Root_C_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
     },
     {
       "proof_label": "bsd-track-c-root",
@@ -1485,18 +1485,6 @@
       ]
     },
     {
-      "canonical_key": "gu31divisibilitystatement",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "bsd-track-c-gu31",
-          "node_id": "BSD.TrackC.GU31DivisibilityStatement",
-          "kind": "definition",
-          "prereq_count": 1
-        }
-      ]
-    },
-    {
       "canonical_key": "gu31familybridge",
       "proof_count": 1,
       "nodes": [
@@ -1505,18 +1493,6 @@
           "node_id": "BSD.TrackC.GU31FamiliesBridge.GU31FamilyBridge",
           "kind": "inductive",
           "prereq_count": 1
-        }
-      ]
-    },
-    {
-      "canonical_key": "gu31familydata",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "bsd-track-c-gu31",
-          "node_id": "BSD.TrackC.GU31FamilyData",
-          "kind": "inductive",
-          "prereq_count": 0
         }
       ]
     },
@@ -2417,18 +2393,6 @@
           "node_id": "BSD.TrackC.KlingenConstTermBridge.KlingenConstTermDatum",
           "kind": "inductive",
           "prereq_count": 0
-        }
-      ]
-    },
-    {
-      "canonical_key": "klingeneisensteindata",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "bsd-track-c-gu31",
-          "node_id": "BSD.TrackC.KlingenEisensteinData",
-          "kind": "inductive",
-          "prereq_count": 1
         }
       ]
     },
@@ -4695,18 +4659,6 @@
       ]
     },
     {
-      "canonical_key": "thm_c_gu31_divisibility",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "bsd-track-c-gu31",
-          "node_id": "BSD.Thm_C_GU31_Divisibility.solution",
-          "kind": "theorem",
-          "prereq_count": 2
-        }
-      ]
-    },
-    {
       "canonical_key": "thm_c_gu31_divisibility_bound",
       "proof_count": 1,
       "nodes": [
@@ -4835,6 +4787,18 @@
           "node_id": "BSD.Thm_C_Root_Bridge.solution",
           "kind": "theorem",
           "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_c_root_c_bridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-c-root-c-bridge",
+          "node_id": "BSD.TrackC.RootCBridge.Thm_C_Root_C_Bridge.solution",
+          "kind": "theorem",
+          "prereq_count": 1
         }
       ]
     },
@@ -5973,6 +5937,18 @@
       ]
     },
     {
+      "canonical_key": "trackciwasawadatum",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-c-root-c-bridge",
+          "node_id": "BSD.TrackC.RootCBridge.TrackCIwasawaDatum",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
       "canonical_key": "trackcklingenbridge",
       "proof_count": 1,
       "nodes": [
@@ -5985,12 +5961,36 @@
       ]
     },
     {
+      "canonical_key": "trackcrootconsequencebridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-c-root-c-bridge",
+          "node_id": "BSD.TrackC.RootCBridge.TrackCRootConsequenceBridge",
+          "kind": "inductive",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
       "canonical_key": "trackcrootcriterion",
       "proof_count": 1,
       "nodes": [
         {
           "proof_label": "bsd-track-c-gu31-div-root",
           "node_id": "BSD.TrackC.GU31DivRoot.trackCRootCriterion",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "trackcrootmainconjecturebridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-c-root-c-bridge",
+          "node_id": "BSD.TrackC.RootCBridge.trackCRootMainConjectureBridge",
           "kind": "definition",
           "prereq_count": 1
         }

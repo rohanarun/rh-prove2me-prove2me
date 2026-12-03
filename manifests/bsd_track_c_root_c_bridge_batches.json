@@ -1,0 +1,17 @@
+{
+  "batch_count": 4,
+  "batches": [
+    [
+      "BSD.TrackC.RootCBridge.TrackCIwasawaDatum"
+    ],
+    [
+      "BSD.TrackC.RootCBridge.TrackCRootConsequenceBridge"
+    ],
+    [
+      "BSD.TrackC.RootCBridge.trackCRootMainConjectureBridge"
+    ],
+    [
+      "BSD.TrackC.RootCBridge.Thm_C_Root_C_Bridge.solution"
+    ]
+  ]
+}
