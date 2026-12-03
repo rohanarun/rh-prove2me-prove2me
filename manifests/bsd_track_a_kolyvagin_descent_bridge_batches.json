@@ -1,0 +1,17 @@
+{
+  "batch_count": 4,
+  "batches": [
+    [
+      "BSD.TrackA.KolyvaginBridge.KolyvaginClassDatum"
+    ],
+    [
+      "BSD.TrackA.KolyvaginBridge.EulerSystemDescentBridge"
+    ],
+    [
+      "BSD.TrackA.KolyvaginBridge.descentBoundFromClass"
+    ],
+    [
+      "BSD.TrackA.KolyvaginBridge.Thm_A_Kolyvagin_Descent_Bridge.solution"
+    ]
+  ]
+}

@@ -81,6 +81,14 @@
       "milestone_count": 3
     },
     {
+      "proof_label": "bsd-track-a-kolyvagin-descent-bridge",
+      "targets": [
+        "BSD.TrackA.KolyvaginBridge.Thm_A_Kolyvagin_Descent_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
       "proof_label": "bsd-track-a-kolyvagin-descent",
       "targets": [
         "BSD.Thm_A_Kolyvagin_Descent.solution"
@@ -354,7 +362,7 @@
       "milestone_count": 2
     }
   ],
-  "aligned_group_count": 287,
+  "aligned_group_count": 291,
   "aligned_groups": [
     {
       "canonical_key": "add",
@@ -861,6 +869,18 @@
       ]
     },
     {
+      "canonical_key": "descentboundfromclass",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a-kolyvagin-descent-bridge",
+          "node_id": "BSD.TrackA.KolyvaginBridge.descentBoundFromClass",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
       "canonical_key": "detliftderivreductionhold",
       "proof_count": 1,
       "nodes": [
@@ -1007,6 +1027,18 @@
           "node_id": "RH.ClassFieldCohomology.EtalePeriodData",
           "kind": "inductive",
           "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "eulersystemdescentbridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a-kolyvagin-descent-bridge",
+          "node_id": "BSD.TrackA.KolyvaginBridge.EulerSystemDescentBridge",
+          "kind": "inductive",
+          "prereq_count": 1
         }
       ]
     },
@@ -2051,6 +2083,18 @@
           "node_id": "BSD.TrackA.KolyvaginDescent.kolyvaginBound",
           "kind": "theorem",
           "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "kolyvaginclassdatum",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a-kolyvagin-descent-bridge",
+          "node_id": "BSD.TrackA.KolyvaginBridge.KolyvaginClassDatum",
+          "kind": "inductive",
+          "prereq_count": 0
         }
       ]
     },
@@ -3983,6 +4027,18 @@
           "node_id": "BSD.Thm_A_Kolyvagin_Descent.solution",
           "kind": "theorem",
           "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_a_kolyvagin_descent_bridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a-kolyvagin-descent-bridge",
+          "node_id": "BSD.TrackA.KolyvaginBridge.Thm_A_Kolyvagin_Descent_Bridge.solution",
+          "kind": "theorem",
+          "prereq_count": 1
         }
       ]
     },

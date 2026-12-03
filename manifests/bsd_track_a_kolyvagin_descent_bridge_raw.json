@@ -1,0 +1,43 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "BSD.TrackA.KolyvaginBridge.Defs",
+    "BSD.TrackA.KolyvaginBridge.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.TrackA.KolyvaginBridge.KolyvaginClassDatum",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.TrackA.KolyvaginBridge.EulerSystemDescentBridge",
+      "kind": "inductive",
+      "typeConstants": [
+        "BSD.TrackA.KolyvaginBridge.KolyvaginClassDatum"
+      ],
+      "valueConstants": [
+        "BSD.TrackA.KolyvaginBridge.KolyvaginClassDatum"
+      ]
+    },
+    {
+      "name": "BSD.TrackA.KolyvaginBridge.descentBoundFromClass",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.TrackA.KolyvaginBridge.EulerSystemDescentBridge"
+      ],
+      "valueConstants": [
+        "BSD.TrackA.KolyvaginBridge.EulerSystemDescentBridge"
+      ]
+    },
+    {
+      "name": "BSD.TrackA.KolyvaginBridge.Thm_A_Kolyvagin_Descent_Bridge.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.TrackA.KolyvaginBridge.descentBoundFromClass"
+      ],
+      "valueConstants": []
+    }
+  ]
+}

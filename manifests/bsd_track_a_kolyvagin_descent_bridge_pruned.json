@@ -1,0 +1,43 @@
+{
+  "targets": [
+    "BSD.TrackA.KolyvaginBridge.Thm_A_Kolyvagin_Descent_Bridge.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "BSD.TrackA.KolyvaginBridge.EulerSystemDescentBridge",
+      "kind": "inductive",
+      "depends_on_type": [
+        "BSD.TrackA.KolyvaginBridge.KolyvaginClassDatum"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackA.KolyvaginBridge.KolyvaginClassDatum"
+      ]
+    },
+    {
+      "id": "BSD.TrackA.KolyvaginBridge.KolyvaginClassDatum",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackA.KolyvaginBridge.Thm_A_Kolyvagin_Descent_Bridge.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackA.KolyvaginBridge.descentBoundFromClass"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackA.KolyvaginBridge.descentBoundFromClass",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.TrackA.KolyvaginBridge.EulerSystemDescentBridge"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackA.KolyvaginBridge.EulerSystemDescentBridge"
+      ]
+    }
+  ]
+}
