@@ -1,0 +1,32 @@
+{
+  "targets": [
+    "BSD.Thm_C_GU31_Divisibility_Bound.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 3,
+  "milestones": [
+    {
+      "id": "BSD.Thm_C_GU31_Divisibility_Bound.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackC.GU31Divisibility.GU31DivisibilityBoundStatement",
+        "BSD.TrackC.GU31Divisibility.GU31DivisibilitySpec"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackC.GU31Divisibility.GU31DivisibilityBoundStatement",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.TrackC.GU31Divisibility.GU31DivisibilitySpec"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackC.GU31Divisibility.GU31DivisibilitySpec",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    }
+  ]
+}

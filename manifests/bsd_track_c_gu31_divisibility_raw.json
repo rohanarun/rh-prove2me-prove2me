@@ -1,0 +1,46 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "Mathlib"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.TrackC.GU31Divisibility.GU31DivisibilitySpec",
+      "kind": "inductive",
+      "typeConstants": [
+        "CommRing",
+        "Ideal",
+        "Prop"
+      ],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.TrackC.GU31Divisibility.GU31DivisibilityBoundStatement",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.TrackC.GU31Divisibility.GU31DivisibilitySpec",
+        "CommRing",
+        "Prop"
+      ],
+      "valueConstants": [
+        "BSD.TrackC.GU31Divisibility.GU31DivisibilitySpec.non_ordinary_div_holds",
+        "BSD.TrackC.GU31Divisibility.GU31DivisibilitySpec.p_adic_l_ideal",
+        "BSD.TrackC.GU31Divisibility.GU31DivisibilitySpec.selmer_char_ideal"
+      ]
+    },
+    {
+      "name": "BSD.Thm_C_GU31_Divisibility_Bound.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.TrackC.GU31Divisibility.GU31DivisibilityBoundStatement",
+        "BSD.TrackC.GU31Divisibility.GU31DivisibilitySpec",
+        "CommRing",
+        "Prop"
+      ],
+      "valueConstants": [
+        "BSD.TrackC.GU31Divisibility.GU31DivisibilityBoundStatement",
+        "BSD.TrackC.GU31Divisibility.GU31DivisibilitySpec"
+      ]
+    }
+  ]
+}

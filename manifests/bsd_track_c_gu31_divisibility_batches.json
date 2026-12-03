@@ -1,0 +1,14 @@
+{
+  "batch_count": 3,
+  "batches": [
+    [
+      "BSD.TrackC.GU31Divisibility.GU31DivisibilitySpec"
+    ],
+    [
+      "BSD.TrackC.GU31Divisibility.GU31DivisibilityBoundStatement"
+    ],
+    [
+      "BSD.Thm_C_GU31_Divisibility_Bound.solution"
+    ]
+  ]
+}
