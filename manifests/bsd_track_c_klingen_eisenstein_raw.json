@@ -1,0 +1,46 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "Mathlib"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.TrackC.KlingenEisenstein.KlingenEisensteinSpec",
+      "kind": "inductive",
+      "typeConstants": [
+        "CommRing",
+        "Nat",
+        "Prop"
+      ],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.TrackC.KlingenEisenstein.KlingenEisensteinStatement",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.TrackC.KlingenEisenstein.KlingenEisensteinSpec",
+        "CommRing",
+        "Prop"
+      ],
+      "valueConstants": [
+        "BSD.TrackC.KlingenEisenstein.KlingenEisensteinSpec.congruence_modulus",
+        "BSD.TrackC.KlingenEisenstein.KlingenEisensteinSpec.constant_term_vanishes",
+        "BSD.TrackC.KlingenEisenstein.KlingenEisensteinSpec.klingen_lift_exists"
+      ]
+    },
+    {
+      "name": "BSD.Thm_C_Klingen_Eisenstein.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.TrackC.KlingenEisenstein.KlingenEisensteinSpec",
+        "BSD.TrackC.KlingenEisenstein.KlingenEisensteinStatement",
+        "CommRing",
+        "Prop"
+      ],
+      "valueConstants": [
+        "BSD.TrackC.KlingenEisenstein.KlingenEisensteinSpec",
+        "BSD.TrackC.KlingenEisenstein.KlingenEisensteinStatement"
+      ]
+    }
+  ]
+}

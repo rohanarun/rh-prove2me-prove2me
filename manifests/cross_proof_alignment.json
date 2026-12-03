@@ -145,6 +145,14 @@
       "milestone_count": 3
     },
     {
+      "proof_label": "bsd-track-c-klingen-eisenstein",
+      "targets": [
+        "BSD.Thm_C_Klingen_Eisenstein.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
+    },
+    {
       "proof_label": "bsd-track-c",
       "targets": [
         "BSD.TrackC.Root.solution"
@@ -161,7 +169,7 @@
       "milestone_count": 4
     }
   ],
-  "aligned_group_count": 62,
+  "aligned_group_count": 65,
   "aligned_groups": [
     {
       "canonical_key": "analyticrankdata",
@@ -512,6 +520,30 @@
       ]
     },
     {
+      "canonical_key": "klingeneisensteinspec",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-c-klingen-eisenstein",
+          "node_id": "BSD.TrackC.KlingenEisenstein.KlingenEisensteinSpec",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "klingeneisensteinstatement",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-c-klingen-eisenstein",
+          "node_id": "BSD.TrackC.KlingenEisenstein.KlingenEisensteinStatement",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
       "canonical_key": "kolyvaginbound",
       "proof_count": 1,
       "nodes": [
@@ -806,6 +838,18 @@
         {
           "proof_label": "bsd-track-c-gu31-families",
           "node_id": "BSD.Thm_C_GU31_Families.solution",
+          "kind": "theorem",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_c_klingen_eisenstein",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-c-klingen-eisenstein",
+          "node_id": "BSD.Thm_C_Klingen_Eisenstein.solution",
           "kind": "theorem",
           "prereq_count": 2
         }

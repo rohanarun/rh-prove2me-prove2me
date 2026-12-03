@@ -1,0 +1,39 @@
+{
+  "card_count": 3,
+  "cards": [
+    {
+      "card_id": "BSD.TrackC.KlingenEisenstein.KlingenEisensteinSpec",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 3,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "BSD.TrackC.KlingenEisenstein.KlingenEisensteinStatement",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 3,
+      "prerequisites": [
+        "BSD.TrackC.KlingenEisenstein.KlingenEisensteinSpec"
+      ],
+      "prerequisite_batches": {
+        "BSD.TrackC.KlingenEisenstein.KlingenEisensteinSpec": 0
+      }
+    },
+    {
+      "card_id": "BSD.Thm_C_Klingen_Eisenstein.solution",
+      "kind": "theorem",
+      "batch_index": 2,
+      "batch_count": 3,
+      "prerequisites": [
+        "BSD.TrackC.KlingenEisenstein.KlingenEisensteinSpec",
+        "BSD.TrackC.KlingenEisenstein.KlingenEisensteinStatement"
+      ],
+      "prerequisite_batches": {
+        "BSD.TrackC.KlingenEisenstein.KlingenEisensteinSpec": 0,
+        "BSD.TrackC.KlingenEisenstein.KlingenEisensteinStatement": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "targets": [
+    "BSD.Thm_C_Klingen_Eisenstein.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 3,
+  "milestones": [
+    {
+      "id": "BSD.Thm_C_Klingen_Eisenstein.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackC.KlingenEisenstein.KlingenEisensteinSpec",
+        "BSD.TrackC.KlingenEisenstein.KlingenEisensteinStatement"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackC.KlingenEisenstein.KlingenEisensteinSpec",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackC.KlingenEisenstein.KlingenEisensteinStatement",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.TrackC.KlingenEisenstein.KlingenEisensteinSpec"
+      ],
+      "depends_on_value_pruned": []
+    }
+  ]
+}
