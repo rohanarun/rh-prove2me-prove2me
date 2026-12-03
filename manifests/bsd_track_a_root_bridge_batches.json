@@ -1,0 +1,17 @@
+{
+  "batch_count": 4,
+  "batches": [
+    [
+      "BSD.TrackA.RootBridge.TrackARankOneDatum"
+    ],
+    [
+      "BSD.TrackA.RootBridge.TrackARootDatum"
+    ],
+    [
+      "BSD.TrackA.RootBridge.trackARootEquivalenceBridge"
+    ],
+    [
+      "BSD.TrackA.RootBridge.Thm_A_Root_Bridge.solution"
+    ]
+  ]
+}

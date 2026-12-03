@@ -1,0 +1,43 @@
+{
+  "targets": [
+    "BSD.TrackA.RootBridge.Thm_A_Root_Bridge.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "BSD.TrackA.RootBridge.Thm_A_Root_Bridge.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackA.RootBridge.trackARootEquivalenceBridge"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackA.RootBridge.TrackARankOneDatum",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackA.RootBridge.TrackARootDatum",
+      "kind": "inductive",
+      "depends_on_type": [
+        "BSD.TrackA.RootBridge.TrackARankOneDatum"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackA.RootBridge.TrackARankOneDatum"
+      ]
+    },
+    {
+      "id": "BSD.TrackA.RootBridge.trackARootEquivalenceBridge",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.TrackA.RootBridge.TrackARootDatum"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackA.RootBridge.TrackARootDatum"
+      ]
+    }
+  ]
+}
