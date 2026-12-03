@@ -1397,18 +1397,6 @@
       ]
     },
     {
-      "canonical_key": "gu31characteristicdivisibility",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "bsd-track-c-gu31-divisibility-bridge",
-          "node_id": "BSD.TrackC.GU31DivisibilityBridge.gu31CharacteristicDivisibility",
-          "kind": "definition",
-          "prereq_count": 1
-        }
-      ]
-    },
-    {
       "canonical_key": "gu31congruencedatum",
       "proof_count": 1,
       "nodes": [
@@ -1438,8 +1426,8 @@
       "nodes": [
         {
           "proof_label": "bsd-track-c-gu31-divisibility-bridge",
-          "node_id": "BSD.TrackC.GU31DivisibilityBridge.GU31DivisibilityBridge",
-          "kind": "inductive",
+          "node_id": "BSD.TrackC.GU31DivisibilityBridge.gu31DivisibilityBridge",
+          "kind": "definition",
           "prereq_count": 1
         }
       ]
@@ -1583,6 +1571,18 @@
         {
           "proof_label": "bsd-track-c-gu31-div-root",
           "node_id": "BSD.TrackC.GU31DivRoot.GU31RootDatum",
+          "kind": "inductive",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "gu31selmerdivisibilitybridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-c-gu31-divisibility-bridge",
+          "node_id": "BSD.TrackC.GU31DivisibilityBridge.GU31SelmerDivisibilityBridge",
           "kind": "inductive",
           "prereq_count": 1
         }
