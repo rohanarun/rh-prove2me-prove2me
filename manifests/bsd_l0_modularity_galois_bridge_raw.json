@@ -1,0 +1,43 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "BSD.L0.ModularityGaloisBridge.Defs",
+    "BSD.L0.ModularityGaloisBridge.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.L0.ModularityGaloisBridge.ModularityGaloisDatum",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.L0.ModularityGaloisBridge.ModularityGaloisBridge",
+      "kind": "inductive",
+      "typeConstants": [
+        "BSD.L0.ModularityGaloisBridge.ModularityGaloisDatum"
+      ],
+      "valueConstants": [
+        "BSD.L0.ModularityGaloisBridge.ModularityGaloisDatum"
+      ]
+    },
+    {
+      "name": "BSD.L0.ModularityGaloisBridge.modularityGaloisBridge",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.L0.ModularityGaloisBridge.ModularityGaloisBridge"
+      ],
+      "valueConstants": [
+        "BSD.L0.ModularityGaloisBridge.ModularityGaloisBridge"
+      ]
+    },
+    {
+      "name": "BSD.L0.ModularityGaloisBridge.Thm_L0_Modularity_Galois_Bridge.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.L0.ModularityGaloisBridge.modularityGaloisBridge"
+      ],
+      "valueConstants": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "targets": [
+    "BSD.L0.EllipticSelmerBridge.Thm_L0_Elliptic_Selmer_Bridge.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "BSD.L0.EllipticSelmerBridge.EllipticSelmerBridge",
+      "kind": "inductive",
+      "depends_on_type": [
+        "BSD.L0.EllipticSelmerBridge.EllipticSelmerDatum"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.L0.EllipticSelmerBridge.EllipticSelmerDatum"
+      ]
+    },
+    {
+      "id": "BSD.L0.EllipticSelmerBridge.EllipticSelmerDatum",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.L0.EllipticSelmerBridge.Thm_L0_Elliptic_Selmer_Bridge.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.L0.EllipticSelmerBridge.ellipticSelmerBridge"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.L0.EllipticSelmerBridge.ellipticSelmerBridge",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.L0.EllipticSelmerBridge.EllipticSelmerBridge"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.L0.EllipticSelmerBridge.EllipticSelmerBridge"
+      ]
+    }
+  ]
+}

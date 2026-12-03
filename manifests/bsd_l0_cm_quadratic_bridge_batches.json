@@ -1,0 +1,17 @@
+{
+  "batch_count": 4,
+  "batches": [
+    [
+      "BSD.L0.CMQuadraticBridge.QuadraticOrderDatum"
+    ],
+    [
+      "BSD.L0.CMQuadraticBridge.CMQuadraticBridge"
+    ],
+    [
+      "BSD.L0.CMQuadraticBridge.cmQuadraticBridge"
+    ],
+    [
+      "BSD.L0.CMQuadraticBridge.Thm_L0_CM_Quadratic_Bridge.solution"
+    ]
+  ]
+}

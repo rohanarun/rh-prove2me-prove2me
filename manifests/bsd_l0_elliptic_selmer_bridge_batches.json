@@ -1,0 +1,17 @@
+{
+  "batch_count": 4,
+  "batches": [
+    [
+      "BSD.L0.EllipticSelmerBridge.EllipticSelmerDatum"
+    ],
+    [
+      "BSD.L0.EllipticSelmerBridge.EllipticSelmerBridge"
+    ],
+    [
+      "BSD.L0.EllipticSelmerBridge.ellipticSelmerBridge"
+    ],
+    [
+      "BSD.L0.EllipticSelmerBridge.Thm_L0_Elliptic_Selmer_Bridge.solution"
+    ]
+  ]
+}

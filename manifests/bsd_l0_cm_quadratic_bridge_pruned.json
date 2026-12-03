@@ -1,0 +1,43 @@
+{
+  "targets": [
+    "BSD.L0.CMQuadraticBridge.Thm_L0_CM_Quadratic_Bridge.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "BSD.L0.CMQuadraticBridge.CMQuadraticBridge",
+      "kind": "inductive",
+      "depends_on_type": [
+        "BSD.L0.CMQuadraticBridge.QuadraticOrderDatum"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.L0.CMQuadraticBridge.QuadraticOrderDatum"
+      ]
+    },
+    {
+      "id": "BSD.L0.CMQuadraticBridge.QuadraticOrderDatum",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.L0.CMQuadraticBridge.Thm_L0_CM_Quadratic_Bridge.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.L0.CMQuadraticBridge.cmQuadraticBridge"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.L0.CMQuadraticBridge.cmQuadraticBridge",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.L0.CMQuadraticBridge.CMQuadraticBridge"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.L0.CMQuadraticBridge.CMQuadraticBridge"
+      ]
+    }
+  ]
+}

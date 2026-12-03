@@ -1,0 +1,43 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "BSD.L0.EllipticSelmerBridge.Defs",
+    "BSD.L0.EllipticSelmerBridge.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.L0.EllipticSelmerBridge.EllipticSelmerDatum",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.L0.EllipticSelmerBridge.EllipticSelmerBridge",
+      "kind": "inductive",
+      "typeConstants": [
+        "BSD.L0.EllipticSelmerBridge.EllipticSelmerDatum"
+      ],
+      "valueConstants": [
+        "BSD.L0.EllipticSelmerBridge.EllipticSelmerDatum"
+      ]
+    },
+    {
+      "name": "BSD.L0.EllipticSelmerBridge.ellipticSelmerBridge",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.L0.EllipticSelmerBridge.EllipticSelmerBridge"
+      ],
+      "valueConstants": [
+        "BSD.L0.EllipticSelmerBridge.EllipticSelmerBridge"
+      ]
+    },
+    {
+      "name": "BSD.L0.EllipticSelmerBridge.Thm_L0_Elliptic_Selmer_Bridge.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.L0.EllipticSelmerBridge.ellipticSelmerBridge"
+      ],
+      "valueConstants": []
+    }
+  ]
+}

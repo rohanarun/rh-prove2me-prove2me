@@ -1,0 +1,43 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "BSD.L0.CMQuadraticBridge.Defs",
+    "BSD.L0.CMQuadraticBridge.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.L0.CMQuadraticBridge.QuadraticOrderDatum",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.L0.CMQuadraticBridge.CMQuadraticBridge",
+      "kind": "inductive",
+      "typeConstants": [
+        "BSD.L0.CMQuadraticBridge.QuadraticOrderDatum"
+      ],
+      "valueConstants": [
+        "BSD.L0.CMQuadraticBridge.QuadraticOrderDatum"
+      ]
+    },
+    {
+      "name": "BSD.L0.CMQuadraticBridge.cmQuadraticBridge",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.L0.CMQuadraticBridge.CMQuadraticBridge"
+      ],
+      "valueConstants": [
+        "BSD.L0.CMQuadraticBridge.CMQuadraticBridge"
+      ]
+    },
+    {
+      "name": "BSD.L0.CMQuadraticBridge.Thm_L0_CM_Quadratic_Bridge.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.L0.CMQuadraticBridge.cmQuadraticBridge"
+      ],
+      "valueConstants": []
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "batch_count": 4,
+  "batches": [
+    [
+      "BSD.L0.ModularityGaloisBridge.ModularityGaloisDatum"
+    ],
+    [
+      "BSD.L0.ModularityGaloisBridge.ModularityGaloisBridge"
+    ],
+    [
+      "BSD.L0.ModularityGaloisBridge.modularityGaloisBridge"
+    ],
+    [
+      "BSD.L0.ModularityGaloisBridge.Thm_L0_Modularity_Galois_Bridge.solution"
+    ]
+  ]
+}
