@@ -1,0 +1,17 @@
+{
+  "batch_count": 4,
+  "batches": [
+    [
+      "BSD.TrackA.RootAssembly.GrossZagierHeightDatum"
+    ],
+    [
+      "BSD.TrackA.RootAssembly.KolyvaginShaAssembly"
+    ],
+    [
+      "BSD.TrackA.RootAssembly.trackARootAssemblyStatement"
+    ],
+    [
+      "BSD.TrackA.RootAssembly.Thm_A_Root_Assembly.solution"
+    ]
+  ]
+}
