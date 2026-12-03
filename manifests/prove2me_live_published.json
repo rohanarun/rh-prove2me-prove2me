@@ -191,6 +191,286 @@
       "status": "PENDING",
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
       "source": "prove2me_port/Theorems/Thm_L0_Elliptic_Selmer.lean (L0-Elliptic-Selmer)"
+    },
+    {
+      "kind": "definition",
+      "name": "BsdL0ModularityGaloisProp",
+      "theorem_title": "Modularity and Galois Local Condition Compatibility",
+      "job_id": "364fe1e3-59ff-490c-8216-814245221e98",
+      "theorem_id": null,
+      "status": "PENDING",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Definitions/BSDModularityGalois.lean (L0-Modularity-Galois)"
+    },
+    {
+      "kind": "problem",
+      "name": "BsdL0ModularityGaloisThm",
+      "theorem_title": "Modularity and Galois Local Condition Theorem",
+      "job_id": "addc0452-54a8-4768-9315-d519827b739b",
+      "theorem_id": null,
+      "status": "PENDING",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Theorems/Thm_L0_Modularity_Galois.lean (L0-Modularity-Galois)"
+    },
+    {
+      "kind": "definition",
+      "name": "BsdTrackAHeegnerTraceNormProp",
+      "theorem_title": "Heegner Point Conductor and Trace Norm Positivity",
+      "job_id": "fb9f273b-b879-41cd-bb2b-e8dddf83fe90",
+      "theorem_id": null,
+      "status": "PENDING",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Definitions/BSDHeegnerPoints.lean (A-Heegner-Points)"
+    },
+    {
+      "kind": "problem",
+      "name": "BsdTrackAHeegnerTraceNormThm",
+      "theorem_title": "Heegner Point Trace Norm Positivity Theorem",
+      "job_id": "0abe9324-107f-4162-876e-e38e9a6c60e6",
+      "theorem_id": null,
+      "status": "PENDING",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Theorems/Thm_A_Heegner_Points.lean (A-Heegner-Points)"
+    },
+    {
+      "kind": "definition",
+      "name": "BsdTrackADerivedLValueNonvanishingProp",
+      "theorem_title": "Analytic Rank Bound and Period Positivity Condition",
+      "job_id": "20f482d2-4b34-41d4-b3d7-e55026d68ad4",
+      "theorem_id": null,
+      "status": "PENDING",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Definitions/BSDDerivedLValue.lean (A-Derived-L-Value)"
+    },
+    {
+      "kind": "problem",
+      "name": "BsdTrackADerivedLValueNonvanishingThm",
+      "theorem_title": "Analytic Rank Bound and Period Positivity Theorem",
+      "job_id": "6500cf95-8b7c-4d2a-bcd0-27161d4802db",
+      "theorem_id": null,
+      "status": "PENDING",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Theorems/Thm_A_Derived_L_Value.lean (A-Derived-L-Value)"
+    },
+    {
+      "kind": "definition",
+      "name": "BsdTrackAGZHeightRelationProp",
+      "theorem_title": "Gross-Zagier Height and Positive Neron-Tate Height",
+      "job_id": "83b868de-dc3c-40ba-aa10-74adc3a8f6eb",
+      "theorem_id": null,
+      "status": "PENDING",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Definitions/BSDGZHeight.lean (A-GZ-Height)"
+    },
+    {
+      "kind": "problem",
+      "name": "BsdTrackAGZHeightRelationThm",
+      "theorem_title": "Gross-Zagier Height Relation Theorem",
+      "job_id": "c5d30a68-579b-4d5e-ac83-355abc506aba",
+      "theorem_id": null,
+      "status": "PENDING",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Theorems/Thm_A_GZ_Height.lean (A-GZ-Height)"
+    },
+    {
+      "kind": "definition",
+      "name": "BsdTrackAKolyvaginDescentProp",
+      "theorem_title": "Kolyvagin Euler System and Selmer Annihilator Bound",
+      "job_id": "a2e2330f-e6e7-4d17-ae52-550bee01035b",
+      "theorem_id": null,
+      "status": "PENDING",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Definitions/BSDKolyvaginDescent.lean (A-Kolyvagin-Descent)"
+    },
+    {
+      "kind": "problem",
+      "name": "BsdTrackAKolyvaginDescentThm",
+      "theorem_title": "Kolyvagin Euler System Descent Bound Theorem",
+      "job_id": "5fdb99d9-e7e5-4c43-945c-c94e997e1cba",
+      "theorem_id": null,
+      "status": "PENDING",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Theorems/Thm_A_Kolyvagin_Descent.lean (A-Kolyvagin-Descent)"
+    },
+    {
+      "kind": "definition",
+      "name": "BsdTrackARankOneAssemblyProp",
+      "theorem_title": "Track A Analytic Rank One and Shafarevich-Tate Finiteness Assembly",
+      "job_id": "4a1b43e2-ba00-4b4c-a2dd-21bc3e5b7335",
+      "theorem_id": null,
+      "status": "PENDING",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Definitions/BSDTrackARoot.lean (A-Root)"
+    },
+    {
+      "kind": "problem",
+      "name": "BsdTrackARankOneAssemblyThm",
+      "theorem_title": "Track A Analytic Rank One and Sha Assembly Theorem",
+      "job_id": "17ef959c-af6e-4d93-ba56-2aee9b5a0025",
+      "theorem_id": null,
+      "status": "PENDING",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Theorems/Thm_A_Root.lean (A-Root)"
+    },
+    {
+      "kind": "problem",
+      "name": "BsdTrackBGU22EisensteinThm",
+      "theorem_title": "Ordinary GU(2,2) Eisenstein Congruence Theorem",
+      "job_id": "bb821292-613e-4042-afdd-1d09f2782cc9",
+      "theorem_id": null,
+      "status": "PENDING",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Theorems/Thm_B_GU22_Eisenstein.lean (B-GU22-Eisenstein)"
+    },
+    {
+      "kind": "definition",
+      "name": "BsdTrackBSUTwoVarDivProp",
+      "theorem_title": "Skinner-Urban Two-Variable Characteristic Ideal Divisibility",
+      "job_id": "3f2c6d4b-8de7-4092-bf4a-9c4190247d75",
+      "theorem_id": null,
+      "status": "PENDING",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Definitions/BSDSUTwoVarDiv.lean (B-SU-TwoVar-Div)"
+    },
+    {
+      "kind": "problem",
+      "name": "BsdTrackBSUTwoVarDivThm",
+      "theorem_title": "Skinner-Urban Two-Variable Divisibility Theorem",
+      "job_id": "83d6c233-d2a5-4f5a-849b-3156c8439889",
+      "theorem_id": null,
+      "status": "PENDING",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Theorems/Thm_B_SU_TwoVar_Div.lean (B-SU-TwoVar-Div)"
+    },
+    {
+      "kind": "definition",
+      "name": "BsdTrackBSUCyclotomicDivProp",
+      "theorem_title": "Cyclotomic Iwasawa Divisibility Condition",
+      "job_id": "3048f3ce-d133-4a4d-9a56-bed1f61d6bc6",
+      "theorem_id": null,
+      "status": "PENDING",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Definitions/BSDSUCyclotomicDiv.lean (B-SU-Cyclotomic-Div)"
+    },
+    {
+      "kind": "problem",
+      "name": "BsdTrackBSUCyclotomicDivThm",
+      "theorem_title": "Cyclotomic Iwasawa Divisibility Theorem",
+      "job_id": "392587d0-cd44-4247-8d17-fcf7ed8dfaf4",
+      "theorem_id": null,
+      "status": "PENDING",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Theorems/Thm_B_SU_Cyclotomic_Div.lean (B-SU-Cyclotomic-Div)"
+    },
+    {
+      "kind": "definition",
+      "name": "BsdTrackBKatoDivisibilityProp",
+      "theorem_title": "Kato Euler System Divisibility Bound Condition",
+      "job_id": "f61f7656-c5b3-4288-94fe-029640505f9d",
+      "theorem_id": null,
+      "status": "PENDING",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Definitions/BSDKatoDivisibility.lean (B-Kato-Divisibility)"
+    },
+    {
+      "kind": "definition",
+      "name": "BsdTrackBMainConjectureProp",
+      "theorem_title": "Skinner-Urban Main Conjecture Assembly Condition",
+      "job_id": "e2a9764d-24ba-4db9-97a2-eced4425c632",
+      "theorem_id": null,
+      "status": "PENDING",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Definitions/BSDTrackBRoot.lean (B-Root)"
+    },
+    {
+      "kind": "problem",
+      "name": "BsdTrackBMainConjectureThm",
+      "theorem_title": "Skinner-Urban Main Conjecture Assembly Theorem",
+      "job_id": "25e4f918-80aa-4000-8d16-a4cf4a638480",
+      "theorem_id": null,
+      "status": "PENDING",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Theorems/Thm_B_Root.lean (B-Root)"
+    },
+    {
+      "kind": "definition",
+      "name": "BsdTrackCGU31FamilyProp",
+      "theorem_title": "Unitary GU(3,1) Non-Ordinary Family Condition",
+      "job_id": "38716f28-268e-4bbc-99b7-d5d1e7cd0d8e",
+      "theorem_id": null,
+      "status": "PENDING",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Definitions/BSDCGU31Families.lean (C-GU31-Families)"
+    },
+    {
+      "kind": "problem",
+      "name": "BsdTrackCGU31FamilyThm",
+      "theorem_title": "Unitary GU(3,1) Non-Ordinary Family Theorem",
+      "job_id": "3a82645a-d236-4637-af3d-8f24b510aa3b",
+      "theorem_id": null,
+      "status": "PENDING",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Theorems/Thm_C_GU31_Families.lean (C-GU31-Families)"
+    },
+    {
+      "kind": "definition",
+      "name": "BsdTrackCKlingenEisensteinProp",
+      "theorem_title": "Klingen Parabolic Eisenstein Lift and Modulus Condition",
+      "job_id": "86176259-f014-4277-9296-834ecc91f596",
+      "theorem_id": null,
+      "status": "PENDING",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Definitions/BSDCKlingenEisenstein.lean (C-Klingen-Eisenstein)"
+    },
+    {
+      "kind": "problem",
+      "name": "BsdTrackCKlingenEisensteinThm",
+      "theorem_title": "Klingen Parabolic Eisenstein Lift Theorem",
+      "job_id": "134b252a-7b76-4e66-9ade-650d7aebca1b",
+      "theorem_id": null,
+      "status": "PENDING",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Theorems/Thm_C_Klingen_Eisenstein.lean (C-Klingen-Eisenstein)"
+    },
+    {
+      "kind": "definition",
+      "name": "BsdTrackCGU31DivisibilityBoundProp",
+      "theorem_title": "Xin Wan GU(3,1) Non-Ordinary Divisibility Bound Condition",
+      "job_id": "288a0207-49e9-4105-a433-5a658ed8cf3d",
+      "theorem_id": null,
+      "status": "PENDING",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Definitions/BSDCGU31Divisibility.lean (C-GU31-Divisibility)"
+    },
+    {
+      "kind": "problem",
+      "name": "BsdTrackCGU31DivisibilityBoundThm",
+      "theorem_title": "Xin Wan GU(3,1) Non-Ordinary Divisibility Bound Theorem",
+      "job_id": "dc50d8ae-78cd-4d23-89d1-390e31b1c86c",
+      "theorem_id": null,
+      "status": "PENDING",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Theorems/Thm_C_GU31_Divisibility_Bound.lean (C-GU31-Divisibility)"
+    },
+    {
+      "kind": "definition",
+      "name": "BsdTrackCConverseBSDProp",
+      "theorem_title": "Track C Plus-Minus Iwasawa and Converse BSD Condition",
+      "job_id": "ca85891a-2b43-4813-a70c-e89b0f202bde",
+      "theorem_id": null,
+      "status": "PENDING",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Definitions/BSDTrackCRoot.lean (C-Root)"
+    },
+    {
+      "kind": "problem",
+      "name": "BsdTrackCConverseBSDThm",
+      "theorem_title": "Track C Plus-Minus Iwasawa and Converse BSD Theorem",
+      "job_id": "6b5ef2e1-0d28-48d8-9ddf-83edacb2a7ff",
+      "theorem_id": null,
+      "status": "PENDING",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Theorems/Thm_C_Root.lean (C-Root)"
     }
   ]
 }
