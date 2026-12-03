@@ -187,6 +187,12 @@ def main() -> None:
             )
         )
         assert a_root_batches["batch_count"] == 3
+        gu22_batches = json.loads(
+            (ROOT / "manifests" / "bsd_track_b_gu22_eisenstein_batches.json").read_text(
+                encoding="utf-8"
+            )
+        )
+        assert gu22_batches["batch_count"] == 3
 
 
         cmp_out = tmp / "cmp_all.json"

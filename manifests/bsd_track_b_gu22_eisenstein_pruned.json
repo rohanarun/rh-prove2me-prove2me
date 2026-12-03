@@ -1,0 +1,32 @@
+{
+  "targets": [
+    "BSD.Thm_B_GU22_Eisenstein.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 3,
+  "milestones": [
+    {
+      "id": "BSD.Thm_B_GU22_Eisenstein.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackB.GU22Eisenstein.GU22EisensteinData",
+        "BSD.TrackB.GU22Eisenstein.GU22EisensteinStatement"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackB.GU22Eisenstein.GU22EisensteinData",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackB.GU22Eisenstein.GU22EisensteinStatement",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.TrackB.GU22Eisenstein.GU22EisensteinData"
+      ],
+      "depends_on_value_pruned": []
+    }
+  ]
+}

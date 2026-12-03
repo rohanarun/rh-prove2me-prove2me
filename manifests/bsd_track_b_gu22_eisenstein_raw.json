@@ -1,0 +1,46 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "Mathlib"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.TrackB.GU22Eisenstein.GU22EisensteinData",
+      "kind": "inductive",
+      "typeConstants": [
+        "CommRing",
+        "Ideal",
+        "Int",
+        "Prop"
+      ],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.TrackB.GU22Eisenstein.GU22EisensteinStatement",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.TrackB.GU22Eisenstein.GU22EisensteinData",
+        "CommRing",
+        "Prop"
+      ],
+      "valueConstants": [
+        "BSD.TrackB.GU22Eisenstein.GU22EisensteinData.congruence_ideal",
+        "BSD.TrackB.GU22Eisenstein.GU22EisensteinData.eisenstein_divisible"
+      ]
+    },
+    {
+      "name": "BSD.Thm_B_GU22_Eisenstein.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.TrackB.GU22Eisenstein.GU22EisensteinData",
+        "BSD.TrackB.GU22Eisenstein.GU22EisensteinStatement",
+        "CommRing",
+        "Prop"
+      ],
+      "valueConstants": [
+        "BSD.TrackB.GU22Eisenstein.GU22EisensteinData",
+        "BSD.TrackB.GU22Eisenstein.GU22EisensteinStatement"
+      ]
+    }
+  ]
+}

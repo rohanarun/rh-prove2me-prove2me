@@ -1,0 +1,39 @@
+{
+  "card_count": 3,
+  "cards": [
+    {
+      "card_id": "BSD.TrackB.GU22Eisenstein.GU22EisensteinData",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 3,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "BSD.TrackB.GU22Eisenstein.GU22EisensteinStatement",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 3,
+      "prerequisites": [
+        "BSD.TrackB.GU22Eisenstein.GU22EisensteinData"
+      ],
+      "prerequisite_batches": {
+        "BSD.TrackB.GU22Eisenstein.GU22EisensteinData": 0
+      }
+    },
+    {
+      "card_id": "BSD.Thm_B_GU22_Eisenstein.solution",
+      "kind": "theorem",
+      "batch_index": 2,
+      "batch_count": 3,
+      "prerequisites": [
+        "BSD.TrackB.GU22Eisenstein.GU22EisensteinData",
+        "BSD.TrackB.GU22Eisenstein.GU22EisensteinStatement"
+      ],
+      "prerequisite_batches": {
+        "BSD.TrackB.GU22Eisenstein.GU22EisensteinData": 0,
+        "BSD.TrackB.GU22Eisenstein.GU22EisensteinStatement": 1
+      }
+    }
+  ]
+}

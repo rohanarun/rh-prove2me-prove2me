@@ -1,0 +1,14 @@
+{
+  "batch_count": 3,
+  "batches": [
+    [
+      "BSD.TrackB.GU22Eisenstein.GU22EisensteinData"
+    ],
+    [
+      "BSD.TrackB.GU22Eisenstein.GU22EisensteinStatement"
+    ],
+    [
+      "BSD.Thm_B_GU22_Eisenstein.solution"
+    ]
+  ]
+}
