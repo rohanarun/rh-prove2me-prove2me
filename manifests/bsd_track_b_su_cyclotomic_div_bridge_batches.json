@@ -1,0 +1,17 @@
+{
+  "batch_count": 4,
+  "batches": [
+    [
+      "BSD.TrackB.SUCyclotomicDivBridge.TwoVariableDivisibilityDatum"
+    ],
+    [
+      "BSD.TrackB.SUCyclotomicDivBridge.CyclotomicProjectionBridge"
+    ],
+    [
+      "BSD.TrackB.SUCyclotomicDivBridge.twoVarToCyclotomicDivisibility"
+    ],
+    [
+      "BSD.TrackB.SUCyclotomicDivBridge.Thm_B_SU_Cyclotomic_Div_Bridge.solution"
+    ]
+  ]
+}

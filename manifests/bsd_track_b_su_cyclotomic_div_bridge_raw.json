@@ -1,0 +1,43 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "BSD.TrackB.SUCyclotomicDivBridge.Defs",
+    "BSD.TrackB.SUCyclotomicDivBridge.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.TrackB.SUCyclotomicDivBridge.TwoVariableDivisibilityDatum",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.TrackB.SUCyclotomicDivBridge.CyclotomicProjectionBridge",
+      "kind": "inductive",
+      "typeConstants": [
+        "BSD.TrackB.SUCyclotomicDivBridge.TwoVariableDivisibilityDatum"
+      ],
+      "valueConstants": [
+        "BSD.TrackB.SUCyclotomicDivBridge.TwoVariableDivisibilityDatum"
+      ]
+    },
+    {
+      "name": "BSD.TrackB.SUCyclotomicDivBridge.twoVarToCyclotomicDivisibility",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.TrackB.SUCyclotomicDivBridge.CyclotomicProjectionBridge"
+      ],
+      "valueConstants": [
+        "BSD.TrackB.SUCyclotomicDivBridge.CyclotomicProjectionBridge"
+      ]
+    },
+    {
+      "name": "BSD.TrackB.SUCyclotomicDivBridge.Thm_B_SU_Cyclotomic_Div_Bridge.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.TrackB.SUCyclotomicDivBridge.twoVarToCyclotomicDivisibility"
+      ],
+      "valueConstants": []
+    }
+  ]
+}

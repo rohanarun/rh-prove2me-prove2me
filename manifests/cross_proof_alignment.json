@@ -185,6 +185,14 @@
       "milestone_count": 3
     },
     {
+      "proof_label": "bsd-track-b-su-cyclotomic-div-bridge",
+      "targets": [
+        "BSD.TrackB.SUCyclotomicDivBridge.Thm_B_SU_Cyclotomic_Div_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
       "proof_label": "bsd-track-b-su-cyclotomic-div",
       "targets": [
         "BSD.Thm_B_SU_Cyclotomic_Div.solution"
@@ -370,7 +378,7 @@
       "milestone_count": 2
     }
   ],
-  "aligned_group_count": 295,
+  "aligned_group_count": 299,
   "aligned_groups": [
     {
       "canonical_key": "add",
@@ -812,6 +820,18 @@
           "proof_label": "bsd-track-b-su-cyclotomic-div",
           "node_id": "BSD.TrackB.SUCyclotomicDiv.CyclotomicDivStatement",
           "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "cyclotomicprojectionbridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-su-cyclotomic-div-bridge",
+          "node_id": "BSD.TrackB.SUCyclotomicDivBridge.CyclotomicProjectionBridge",
+          "kind": "inductive",
           "prereq_count": 1
         }
       ]
@@ -4195,6 +4215,18 @@
       ]
     },
     {
+      "canonical_key": "thm_b_su_cyclotomic_div_bridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-su-cyclotomic-div-bridge",
+          "node_id": "BSD.TrackB.SUCyclotomicDivBridge.Thm_B_SU_Cyclotomic_Div_Bridge.solution",
+          "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
       "canonical_key": "thm_b_su_twovar_div",
       "proof_count": 1,
       "nodes": [
@@ -5383,6 +5415,30 @@
         {
           "proof_label": "bsd-track-b-su-twovar-div",
           "node_id": "BSD.TrackB.SUTwoVarDiv.TwoVarDivStatement",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "twovariabledivisibilitydatum",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-su-cyclotomic-div-bridge",
+          "node_id": "BSD.TrackB.SUCyclotomicDivBridge.TwoVariableDivisibilityDatum",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "twovartocyclotomicdivisibility",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-su-cyclotomic-div-bridge",
+          "node_id": "BSD.TrackB.SUCyclotomicDivBridge.twoVarToCyclotomicDivisibility",
           "kind": "definition",
           "prereq_count": 1
         }

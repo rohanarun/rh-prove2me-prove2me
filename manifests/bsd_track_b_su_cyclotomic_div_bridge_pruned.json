@@ -1,0 +1,43 @@
+{
+  "targets": [
+    "BSD.TrackB.SUCyclotomicDivBridge.Thm_B_SU_Cyclotomic_Div_Bridge.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "BSD.TrackB.SUCyclotomicDivBridge.CyclotomicProjectionBridge",
+      "kind": "inductive",
+      "depends_on_type": [
+        "BSD.TrackB.SUCyclotomicDivBridge.TwoVariableDivisibilityDatum"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackB.SUCyclotomicDivBridge.TwoVariableDivisibilityDatum"
+      ]
+    },
+    {
+      "id": "BSD.TrackB.SUCyclotomicDivBridge.Thm_B_SU_Cyclotomic_Div_Bridge.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackB.SUCyclotomicDivBridge.twoVarToCyclotomicDivisibility"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackB.SUCyclotomicDivBridge.TwoVariableDivisibilityDatum",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackB.SUCyclotomicDivBridge.twoVarToCyclotomicDivisibility",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.TrackB.SUCyclotomicDivBridge.CyclotomicProjectionBridge"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackB.SUCyclotomicDivBridge.CyclotomicProjectionBridge"
+      ]
+    }
+  ]
+}
