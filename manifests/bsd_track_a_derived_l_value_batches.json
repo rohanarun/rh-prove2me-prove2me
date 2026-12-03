@@ -1,0 +1,14 @@
+{
+  "batch_count": 3,
+  "batches": [
+    [
+      "BSD.TrackA.DerivedLValue.AnalyticRankData"
+    ],
+    [
+      "BSD.TrackA.DerivedLValue.DerivedLValueNonvanishingStatement"
+    ],
+    [
+      "BSD.Thm_A_Derived_L_Value.solution"
+    ]
+  ]
+}

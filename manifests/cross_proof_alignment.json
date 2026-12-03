@@ -49,6 +49,14 @@
       "milestone_count": 3
     },
     {
+      "proof_label": "bsd-track-a-derived-l-value",
+      "targets": [
+        "BSD.Thm_A_Derived_L_Value.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
+    },
+    {
       "proof_label": "bsd-track-a",
       "targets": [
         "BSD.TrackA.Root.solution"
@@ -81,8 +89,20 @@
       "milestone_count": 4
     }
   ],
-  "aligned_group_count": 32,
+  "aligned_group_count": 35,
   "aligned_groups": [
+    {
+      "canonical_key": "analyticrankdata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a-derived-l-value",
+          "node_id": "BSD.TrackA.DerivedLValue.AnalyticRankData",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
     {
       "canonical_key": "conductorsubring",
       "proof_count": 1,
@@ -114,6 +134,18 @@
         {
           "proof_label": "bsd-track-a",
           "node_id": "BSD.TrackA.DerivedLValue.derivativeLValue",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "derivedlvaluenonvanishingstatement",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a-derived-l-value",
+          "node_id": "BSD.TrackA.DerivedLValue.DerivedLValueNonvanishingStatement",
           "kind": "definition",
           "prereq_count": 1
         }
@@ -392,6 +424,18 @@
           "node_id": "BSD.L0.TargetInterface.solution",
           "kind": "theorem",
           "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_a_derived_l_value",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a-derived-l-value",
+          "node_id": "BSD.Thm_A_Derived_L_Value.solution",
+          "kind": "theorem",
+          "prereq_count": 2
         }
       ]
     },

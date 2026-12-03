@@ -163,6 +163,12 @@ def main() -> None:
             )
         )
         assert heegner_batches["batch_count"] == 3
+        derived_batches = json.loads(
+            (ROOT / "manifests" / "bsd_track_a_derived_l_value_batches.json").read_text(
+                encoding="utf-8"
+            )
+        )
+        assert derived_batches["batch_count"] == 3
 
 
         cmp_out = tmp / "cmp_all.json"

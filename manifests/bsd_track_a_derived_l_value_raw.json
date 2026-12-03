@@ -1,0 +1,44 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "Mathlib"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.TrackA.DerivedLValue.AnalyticRankData",
+      "kind": "inductive",
+      "typeConstants": [
+        "LinearOrderedField",
+        "Nat"
+      ],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.TrackA.DerivedLValue.DerivedLValueNonvanishingStatement",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.TrackA.DerivedLValue.AnalyticRankData",
+        "LinearOrderedField",
+        "Prop"
+      ],
+      "valueConstants": [
+        "BSD.TrackA.DerivedLValue.AnalyticRankData.analytic_rank",
+        "BSD.TrackA.DerivedLValue.AnalyticRankData.period_factor"
+      ]
+    },
+    {
+      "name": "BSD.Thm_A_Derived_L_Value.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.TrackA.DerivedLValue.AnalyticRankData",
+        "BSD.TrackA.DerivedLValue.DerivedLValueNonvanishingStatement",
+        "LinearOrderedField",
+        "Nat"
+      ],
+      "valueConstants": [
+        "BSD.TrackA.DerivedLValue.AnalyticRankData",
+        "BSD.TrackA.DerivedLValue.DerivedLValueNonvanishingStatement"
+      ]
+    }
+  ]
+}

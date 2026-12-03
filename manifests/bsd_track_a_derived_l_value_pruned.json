@@ -1,0 +1,32 @@
+{
+  "targets": [
+    "BSD.Thm_A_Derived_L_Value.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 3,
+  "milestones": [
+    {
+      "id": "BSD.Thm_A_Derived_L_Value.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackA.DerivedLValue.AnalyticRankData",
+        "BSD.TrackA.DerivedLValue.DerivedLValueNonvanishingStatement"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackA.DerivedLValue.AnalyticRankData",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackA.DerivedLValue.DerivedLValueNonvanishingStatement",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.TrackA.DerivedLValue.AnalyticRankData"
+      ],
+      "depends_on_value_pruned": []
+    }
+  ]
+}
