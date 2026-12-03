@@ -1,0 +1,39 @@
+{
+  "card_count": 3,
+  "cards": [
+    {
+      "card_id": "BSD.TrackA.Root.RankOneAssemblyData",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 3,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "BSD.TrackA.Root.TrackARankOneStatement",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 3,
+      "prerequisites": [
+        "BSD.TrackA.Root.RankOneAssemblyData"
+      ],
+      "prerequisite_batches": {
+        "BSD.TrackA.Root.RankOneAssemblyData": 0
+      }
+    },
+    {
+      "card_id": "BSD.Thm_A_Root.solution",
+      "kind": "theorem",
+      "batch_index": 2,
+      "batch_count": 3,
+      "prerequisites": [
+        "BSD.TrackA.Root.RankOneAssemblyData",
+        "BSD.TrackA.Root.TrackARankOneStatement"
+      ],
+      "prerequisite_batches": {
+        "BSD.TrackA.Root.RankOneAssemblyData": 0,
+        "BSD.TrackA.Root.TrackARankOneStatement": 1
+      }
+    }
+  ]
+}

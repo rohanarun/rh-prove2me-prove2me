@@ -1,0 +1,32 @@
+{
+  "targets": [
+    "BSD.Thm_A_Root.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 3,
+  "milestones": [
+    {
+      "id": "BSD.Thm_A_Root.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackA.Root.RankOneAssemblyData",
+        "BSD.TrackA.Root.TrackARankOneStatement"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackA.Root.RankOneAssemblyData",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackA.Root.TrackARankOneStatement",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.TrackA.Root.RankOneAssemblyData"
+      ],
+      "depends_on_value_pruned": []
+    }
+  ]
+}

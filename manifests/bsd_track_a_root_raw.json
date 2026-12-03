@@ -1,0 +1,47 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "Mathlib"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.TrackA.Root.RankOneAssemblyData",
+      "kind": "inductive",
+      "typeConstants": [
+        "AddCommGroup",
+        "Nat",
+        "Prop"
+      ],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.TrackA.Root.TrackARankOneStatement",
+      "kind": "definition",
+      "typeConstants": [
+        "AddCommGroup",
+        "BSD.TrackA.Root.RankOneAssemblyData",
+        "Nat",
+        "Prop"
+      ],
+      "valueConstants": [
+        "BSD.TrackA.Root.RankOneAssemblyData.analytic_rank",
+        "BSD.TrackA.Root.RankOneAssemblyData.assembly_holds",
+        "BSD.TrackA.Root.RankOneAssemblyData.sha_finite_bound"
+      ]
+    },
+    {
+      "name": "BSD.Thm_A_Root.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "AddCommGroup",
+        "BSD.TrackA.Root.RankOneAssemblyData",
+        "BSD.TrackA.Root.TrackARankOneStatement",
+        "Nat"
+      ],
+      "valueConstants": [
+        "BSD.TrackA.Root.RankOneAssemblyData",
+        "BSD.TrackA.Root.TrackARankOneStatement"
+      ]
+    }
+  ]
+}

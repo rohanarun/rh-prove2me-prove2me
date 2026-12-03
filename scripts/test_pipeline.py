@@ -181,6 +181,12 @@ def main() -> None:
             )
         )
         assert koly_batches["batch_count"] == 3
+        a_root_batches = json.loads(
+            (ROOT / "manifests" / "bsd_track_a_root_batches.json").read_text(
+                encoding="utf-8"
+            )
+        )
+        assert a_root_batches["batch_count"] == 3
 
 
         cmp_out = tmp / "cmp_all.json"

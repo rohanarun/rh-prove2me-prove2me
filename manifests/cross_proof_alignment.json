@@ -73,6 +73,14 @@
       "milestone_count": 3
     },
     {
+      "proof_label": "bsd-track-a-root",
+      "targets": [
+        "BSD.Thm_A_Root.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
+    },
+    {
       "proof_label": "bsd-track-a",
       "targets": [
         "BSD.TrackA.Root.solution"
@@ -105,7 +113,7 @@
       "milestone_count": 4
     }
   ],
-  "aligned_group_count": 41,
+  "aligned_group_count": 44,
   "aligned_groups": [
     {
       "canonical_key": "analyticrankdata",
@@ -408,6 +416,18 @@
       ]
     },
     {
+      "canonical_key": "rankoneassemblydata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a-root",
+          "node_id": "BSD.TrackA.Root.RankOneAssemblyData",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
       "canonical_key": "riemannzetazerosonline",
       "proof_count": 1,
       "nodes": [
@@ -540,6 +560,18 @@
       ]
     },
     {
+      "canonical_key": "thm_a_root",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a-root",
+          "node_id": "BSD.Thm_A_Root.solution",
+          "kind": "theorem",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
       "canonical_key": "thm_c_gu31_divisibility",
       "proof_count": 1,
       "nodes": [
@@ -595,6 +627,18 @@
           "proof_label": "rh-statements",
           "node_id": "RH.Thm_RiemannZetaZerosOnLine.solution",
           "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "trackarankonestatement",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a-root",
+          "node_id": "BSD.TrackA.Root.TrackARankOneStatement",
+          "kind": "definition",
           "prereq_count": 1
         }
       ]
