@@ -1,0 +1,41 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "RH.ShimuraSiegelWeil.Defs",
+    "RH.ShimuraSiegelWeil.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "RH.ShimuraSiegelWeil.ThetaLiftDatum",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "RH.ShimuraSiegelWeil.ShimuraPeriodDatum",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "RH.ShimuraSiegelWeil.thetaAndShimuraHold",
+      "kind": "definition",
+      "typeConstants": [
+        "RH.ShimuraSiegelWeil.ThetaLiftDatum",
+        "RH.ShimuraSiegelWeil.ShimuraPeriodDatum"
+      ],
+      "valueConstants": [
+        "RH.ShimuraSiegelWeil.ThetaLiftDatum",
+        "RH.ShimuraSiegelWeil.ShimuraPeriodDatum"
+      ]
+    },
+    {
+      "name": "RH.ShimuraSiegelWeil.Thm_RH_Shimura_SiegelWeil.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "RH.ShimuraSiegelWeil.thetaAndShimuraHold"
+      ],
+      "valueConstants": []
+    }
+  ]
+}

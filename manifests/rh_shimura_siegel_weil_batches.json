@@ -1,0 +1,15 @@
+{
+  "batch_count": 3,
+  "batches": [
+    [
+      "RH.ShimuraSiegelWeil.ShimuraPeriodDatum",
+      "RH.ShimuraSiegelWeil.ThetaLiftDatum"
+    ],
+    [
+      "RH.ShimuraSiegelWeil.thetaAndShimuraHold"
+    ],
+    [
+      "RH.ShimuraSiegelWeil.Thm_RH_Shimura_SiegelWeil.solution"
+    ]
+  ]
+}

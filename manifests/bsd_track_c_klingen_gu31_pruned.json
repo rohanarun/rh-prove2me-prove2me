@@ -1,0 +1,43 @@
+{
+  "targets": [
+    "BSD.TrackC.KlingenGU31.Thm_C_Klingen_GU31_Bridge.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "BSD.TrackC.KlingenGU31.HidaFamilyDatum",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackC.KlingenGU31.KlingenEisensteinDatum",
+      "kind": "inductive",
+      "depends_on_type": [
+        "BSD.TrackC.KlingenGU31.HidaFamilyDatum"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackC.KlingenGU31.HidaFamilyDatum"
+      ]
+    },
+    {
+      "id": "BSD.TrackC.KlingenGU31.Thm_C_Klingen_GU31_Bridge.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackC.KlingenGU31.trackCKlingenBridge"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackC.KlingenGU31.trackCKlingenBridge",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.TrackC.KlingenGU31.KlingenEisensteinDatum"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackC.KlingenGU31.KlingenEisensteinDatum"
+      ]
+    }
+  ]
+}

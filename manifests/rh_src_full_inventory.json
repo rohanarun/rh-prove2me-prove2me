@@ -1081,6 +1081,7 @@
     "bsd_l0_modularity_galois",
     "bsd_track_a",
     "bsd_track_a_derived_l_value",
+    "bsd_track_a_gz_height",
     "bsd_track_a_gz_kolyvagin",
     "bsd_track_a_heegner_points",
     "bsd_track_a_port",
@@ -1089,9 +1090,11 @@
     "bsd_track_b_port",
     "bsd_track_c",
     "bsd_track_c_gu31",
+    "bsd_track_c_klingen_gu31",
     "rh_classfield_cohomology",
     "rh_dirichlet_l",
     "rh_lib_new_milestones",
+    "rh_shimura_siegel_weil",
     "rh_statements"
   ]
 }

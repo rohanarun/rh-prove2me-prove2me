@@ -1,0 +1,43 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "BSD.TrackC.KlingenGU31.Defs",
+    "BSD.TrackC.KlingenGU31.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.TrackC.KlingenGU31.HidaFamilyDatum",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.TrackC.KlingenGU31.KlingenEisensteinDatum",
+      "kind": "inductive",
+      "typeConstants": [
+        "BSD.TrackC.KlingenGU31.HidaFamilyDatum"
+      ],
+      "valueConstants": [
+        "BSD.TrackC.KlingenGU31.HidaFamilyDatum"
+      ]
+    },
+    {
+      "name": "BSD.TrackC.KlingenGU31.trackCKlingenBridge",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.TrackC.KlingenGU31.KlingenEisensteinDatum"
+      ],
+      "valueConstants": [
+        "BSD.TrackC.KlingenGU31.KlingenEisensteinDatum"
+      ]
+    },
+    {
+      "name": "BSD.TrackC.KlingenGU31.Thm_C_Klingen_GU31_Bridge.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.TrackC.KlingenGU31.trackCKlingenBridge"
+      ],
+      "valueConstants": []
+    }
+  ]
+}

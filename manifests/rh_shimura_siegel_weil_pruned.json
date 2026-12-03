@@ -1,0 +1,41 @@
+{
+  "targets": [
+    "RH.ShimuraSiegelWeil.Thm_RH_Shimura_SiegelWeil.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "RH.ShimuraSiegelWeil.ShimuraPeriodDatum",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "RH.ShimuraSiegelWeil.ThetaLiftDatum",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "RH.ShimuraSiegelWeil.Thm_RH_Shimura_SiegelWeil.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "RH.ShimuraSiegelWeil.thetaAndShimuraHold"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "RH.ShimuraSiegelWeil.thetaAndShimuraHold",
+      "kind": "definition",
+      "depends_on_type": [
+        "RH.ShimuraSiegelWeil.ShimuraPeriodDatum",
+        "RH.ShimuraSiegelWeil.ThetaLiftDatum"
+      ],
+      "depends_on_value_pruned": [
+        "RH.ShimuraSiegelWeil.ShimuraPeriodDatum",
+        "RH.ShimuraSiegelWeil.ThetaLiftDatum"
+      ]
+    }
+  ]
+}

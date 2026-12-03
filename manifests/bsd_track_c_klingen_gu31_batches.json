@@ -1,0 +1,17 @@
+{
+  "batch_count": 4,
+  "batches": [
+    [
+      "BSD.TrackC.KlingenGU31.HidaFamilyDatum"
+    ],
+    [
+      "BSD.TrackC.KlingenGU31.KlingenEisensteinDatum"
+    ],
+    [
+      "BSD.TrackC.KlingenGU31.trackCKlingenBridge"
+    ],
+    [
+      "BSD.TrackC.KlingenGU31.Thm_C_Klingen_GU31_Bridge.solution"
+    ]
+  ]
+}
