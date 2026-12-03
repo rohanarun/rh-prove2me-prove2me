@@ -17,6 +17,14 @@
       "milestone_count": 11
     },
     {
+      "proof_label": "rh-classfield-cohomology",
+      "targets": [
+        "RH.ClassFieldCohomology.Thm_RH_ClassField_Cohomology.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
       "proof_label": "bsd-l0-cm",
       "targets": [
         "BSD.Thm_L0_CM_ConductorInclusion.solution"
@@ -57,6 +65,14 @@
       "milestone_count": 5
     },
     {
+      "proof_label": "bsd-track-b-iwasawa-gu22",
+      "targets": [
+        "BSD.TrackB.Iwasawa.Thm_B_Iwasawa_GU22_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
       "proof_label": "bsd-track-c",
       "targets": [
         "BSD.TrackC.Root.solution"
@@ -65,7 +81,7 @@
       "milestone_count": 4
     }
   ],
-  "aligned_group_count": 34,
+  "aligned_group_count": 42,
   "aligned_groups": [
     {
       "canonical_key": "adelictracedata",
@@ -176,6 +192,18 @@
       ]
     },
     {
+      "canonical_key": "etaleperioddata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-classfield-cohomology",
+          "node_id": "RH.ClassFieldCohomology.EtalePeriodData",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
       "canonical_key": "galoisautomorphicdata",
       "proof_count": 1,
       "nodes": [
@@ -236,6 +264,18 @@
       ]
     },
     {
+      "canonical_key": "gu22congruencedatum",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-iwasawa-gu22",
+          "node_id": "BSD.TrackB.Iwasawa.GU22CongruenceDatum",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
       "canonical_key": "gu22eisensteinideal",
       "proof_count": 1,
       "nodes": [
@@ -292,6 +332,18 @@
           "node_id": "BSD.TrackA.GZ.HeegnerPointDatum",
           "kind": "inductive",
           "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "iwasawadivisibilitydatum",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-iwasawa-gu22",
+          "node_id": "BSD.TrackB.Iwasawa.IwasawaDivisibilityDatum",
+          "kind": "inductive",
+          "prereq_count": 1
         }
       ]
     },
@@ -404,6 +456,30 @@
       ]
     },
     {
+      "canonical_key": "selmerandperiodhold",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-classfield-cohomology",
+          "node_id": "RH.ClassFieldCohomology.selmerAndPeriodHold",
+          "kind": "definition",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "selmercocycledata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-classfield-cohomology",
+          "node_id": "RH.ClassFieldCohomology.SelmerCocycleData",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
       "canonical_key": "selmergroup",
       "proof_count": 1,
       "nodes": [
@@ -440,12 +516,36 @@
       ]
     },
     {
+      "canonical_key": "thm_b_iwasawa_gu22_bridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-iwasawa-gu22",
+          "node_id": "BSD.TrackB.Iwasawa.Thm_B_Iwasawa_GU22_Bridge.solution",
+          "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
       "canonical_key": "thm_l0_cm_conductorinclusion",
       "proof_count": 1,
       "nodes": [
         {
           "proof_label": "bsd-l0-cm",
           "node_id": "BSD.Thm_L0_CM_ConductorInclusion.solution",
+          "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_rh_classfield_cohomology",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-classfield-cohomology",
+          "node_id": "RH.ClassFieldCohomology.Thm_RH_ClassField_Cohomology.solution",
           "kind": "theorem",
           "prereq_count": 1
         }
@@ -471,6 +571,18 @@
           "proof_label": "rh-statements",
           "node_id": "RH.Thm_RiemannZetaZerosOnLine.solution",
           "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "trackbmainconjecturebridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-iwasawa-gu22",
+          "node_id": "BSD.TrackB.Iwasawa.trackBMainConjectureBridge",
+          "kind": "definition",
           "prereq_count": 1
         }
       ]

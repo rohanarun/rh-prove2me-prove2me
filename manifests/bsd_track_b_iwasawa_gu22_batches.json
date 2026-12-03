@@ -1,0 +1,17 @@
+{
+  "batch_count": 4,
+  "batches": [
+    [
+      "BSD.TrackB.Iwasawa.GU22CongruenceDatum"
+    ],
+    [
+      "BSD.TrackB.Iwasawa.IwasawaDivisibilityDatum"
+    ],
+    [
+      "BSD.TrackB.Iwasawa.trackBMainConjectureBridge"
+    ],
+    [
+      "BSD.TrackB.Iwasawa.Thm_B_Iwasawa_GU22_Bridge.solution"
+    ]
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "batch_count": 3,
+  "batches": [
+    [
+      "RH.ClassFieldCohomology.EtalePeriodData",
+      "RH.ClassFieldCohomology.SelmerCocycleData"
+    ],
+    [
+      "RH.ClassFieldCohomology.selmerAndPeriodHold"
+    ],
+    [
+      "RH.ClassFieldCohomology.Thm_RH_ClassField_Cohomology.solution"
+    ]
+  ]
+}

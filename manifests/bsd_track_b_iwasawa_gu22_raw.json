@@ -1,0 +1,43 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "BSD.TrackB.Iwasawa.Defs",
+    "BSD.TrackB.Iwasawa.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.TrackB.Iwasawa.GU22CongruenceDatum",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.TrackB.Iwasawa.IwasawaDivisibilityDatum",
+      "kind": "inductive",
+      "typeConstants": [
+        "BSD.TrackB.Iwasawa.GU22CongruenceDatum"
+      ],
+      "valueConstants": [
+        "BSD.TrackB.Iwasawa.GU22CongruenceDatum"
+      ]
+    },
+    {
+      "name": "BSD.TrackB.Iwasawa.trackBMainConjectureBridge",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.TrackB.Iwasawa.IwasawaDivisibilityDatum"
+      ],
+      "valueConstants": [
+        "BSD.TrackB.Iwasawa.IwasawaDivisibilityDatum"
+      ]
+    },
+    {
+      "name": "BSD.TrackB.Iwasawa.Thm_B_Iwasawa_GU22_Bridge.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.TrackB.Iwasawa.trackBMainConjectureBridge"
+      ],
+      "valueConstants": []
+    }
+  ]
+}

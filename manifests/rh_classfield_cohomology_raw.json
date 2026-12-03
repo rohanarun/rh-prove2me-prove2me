@@ -1,0 +1,41 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "RH.ClassFieldCohomology.Defs",
+    "RH.ClassFieldCohomology.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "RH.ClassFieldCohomology.SelmerCocycleData",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "RH.ClassFieldCohomology.EtalePeriodData",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "RH.ClassFieldCohomology.selmerAndPeriodHold",
+      "kind": "definition",
+      "typeConstants": [
+        "RH.ClassFieldCohomology.SelmerCocycleData",
+        "RH.ClassFieldCohomology.EtalePeriodData"
+      ],
+      "valueConstants": [
+        "RH.ClassFieldCohomology.SelmerCocycleData",
+        "RH.ClassFieldCohomology.EtalePeriodData"
+      ]
+    },
+    {
+      "name": "RH.ClassFieldCohomology.Thm_RH_ClassField_Cohomology.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "RH.ClassFieldCohomology.selmerAndPeriodHold"
+      ],
+      "valueConstants": []
+    }
+  ]
+}
