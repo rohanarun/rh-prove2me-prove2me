@@ -1,0 +1,43 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "BSD.TrackC.KlingenEisensteinBridge.Defs",
+    "BSD.TrackC.KlingenEisensteinBridge.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.TrackC.KlingenEisensteinBridge.KlingenEisensteinDatum",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.TrackC.KlingenEisensteinBridge.KlingenCongruenceBridge",
+      "kind": "inductive",
+      "typeConstants": [
+        "BSD.TrackC.KlingenEisensteinBridge.KlingenEisensteinDatum"
+      ],
+      "valueConstants": [
+        "BSD.TrackC.KlingenEisensteinBridge.KlingenEisensteinDatum"
+      ]
+    },
+    {
+      "name": "BSD.TrackC.KlingenEisensteinBridge.klingenConstantTermCongruence",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.TrackC.KlingenEisensteinBridge.KlingenCongruenceBridge"
+      ],
+      "valueConstants": [
+        "BSD.TrackC.KlingenEisensteinBridge.KlingenCongruenceBridge"
+      ]
+    },
+    {
+      "name": "BSD.TrackC.KlingenEisensteinBridge.Thm_C_Klingen_Eisenstein_Bridge.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.TrackC.KlingenEisensteinBridge.klingenConstantTermCongruence"
+      ],
+      "valueConstants": []
+    }
+  ]
+}

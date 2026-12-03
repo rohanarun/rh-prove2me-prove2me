@@ -1,0 +1,39 @@
+{
+  "card_count": 3,
+  "cards": [
+    {
+      "card_id": "BSD.TrackC.RootBridge.PlusMinusMainConjectureDatum",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 3,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "BSD.TrackC.RootBridge.PlusMinusBSDDeduction",
+      "kind": "inductive",
+      "batch_index": 1,
+      "batch_count": 3,
+      "prerequisites": [
+        "BSD.TrackC.RootBridge.PlusMinusMainConjectureDatum"
+      ],
+      "prerequisite_batches": {
+        "BSD.TrackC.RootBridge.PlusMinusMainConjectureDatum": 0
+      }
+    },
+    {
+      "card_id": "BSD.Thm_C_Root_Bridge.solution",
+      "kind": "theorem",
+      "batch_index": 2,
+      "batch_count": 3,
+      "prerequisites": [
+        "BSD.TrackC.RootBridge.PlusMinusBSDDeduction",
+        "BSD.TrackC.RootBridge.PlusMinusMainConjectureDatum"
+      ],
+      "prerequisite_batches": {
+        "BSD.TrackC.RootBridge.PlusMinusBSDDeduction": 1,
+        "BSD.TrackC.RootBridge.PlusMinusMainConjectureDatum": 0
+      }
+    }
+  ]
+}

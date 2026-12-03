@@ -265,6 +265,14 @@
       "milestone_count": 3
     },
     {
+      "proof_label": "bsd-track-c-klingen-eisenstein-bridge",
+      "targets": [
+        "BSD.TrackC.KlingenEisensteinBridge.Thm_C_Klingen_Eisenstein_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
       "proof_label": "bsd-track-c-klingen-eisenstein",
       "targets": [
         "BSD.Thm_C_Klingen_Eisenstein.solution"
@@ -287,6 +295,14 @@
       ],
       "missing_targets": [],
       "milestone_count": 4
+    },
+    {
+      "proof_label": "bsd-track-c-root-bridge",
+      "targets": [
+        "BSD.Thm_C_Root_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
     },
     {
       "proof_label": "bsd-track-c-root",
@@ -410,7 +426,7 @@
       "milestone_count": 2
     }
   ],
-  "aligned_group_count": 315,
+  "aligned_group_count": 321,
   "aligned_groups": [
     {
       "canonical_key": "add",
@@ -2195,9 +2211,39 @@
       ]
     },
     {
-      "canonical_key": "klingeneisensteindatum",
+      "canonical_key": "klingencongruencebridge",
       "proof_count": 1,
       "nodes": [
+        {
+          "proof_label": "bsd-track-c-klingen-eisenstein-bridge",
+          "node_id": "BSD.TrackC.KlingenEisensteinBridge.KlingenCongruenceBridge",
+          "kind": "inductive",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "klingenconstanttermcongruence",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-c-klingen-eisenstein-bridge",
+          "node_id": "BSD.TrackC.KlingenEisensteinBridge.klingenConstantTermCongruence",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "klingeneisensteindatum",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-c-klingen-eisenstein-bridge",
+          "node_id": "BSD.TrackC.KlingenEisensteinBridge.KlingenEisensteinDatum",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
         {
           "proof_label": "bsd-track-c-klingen-gu31",
           "node_id": "BSD.TrackC.KlingenGU31.KlingenEisensteinDatum",
@@ -3491,12 +3537,36 @@
       ]
     },
     {
+      "canonical_key": "plusminusbsddeduction",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-c-root-bridge",
+          "node_id": "BSD.TrackC.RootBridge.PlusMinusBSDDeduction",
+          "kind": "inductive",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
       "canonical_key": "plusminusiwasawadata",
       "proof_count": 1,
       "nodes": [
         {
           "proof_label": "bsd-track-c-root",
           "node_id": "BSD.TrackC.Root.PlusMinusIwasawaData",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "plusminusmainconjecturedatum",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-c-root-bridge",
+          "node_id": "BSD.TrackC.RootBridge.PlusMinusMainConjectureDatum",
           "kind": "inductive",
           "prereq_count": 0
         }
@@ -4439,6 +4509,18 @@
       ]
     },
     {
+      "canonical_key": "thm_c_klingen_eisenstein_bridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-c-klingen-eisenstein-bridge",
+          "node_id": "BSD.TrackC.KlingenEisensteinBridge.Thm_C_Klingen_Eisenstein_Bridge.solution",
+          "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
       "canonical_key": "thm_c_klingen_gu31_bridge",
       "proof_count": 1,
       "nodes": [
@@ -4457,6 +4539,18 @@
         {
           "proof_label": "bsd-track-c-root",
           "node_id": "BSD.Thm_C_Root.solution",
+          "kind": "theorem",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_c_root_bridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-c-root-bridge",
+          "node_id": "BSD.Thm_C_Root_Bridge.solution",
           "kind": "theorem",
           "prereq_count": 2
         }

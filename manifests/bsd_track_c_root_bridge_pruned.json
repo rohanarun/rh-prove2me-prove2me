@@ -1,0 +1,32 @@
+{
+  "targets": [
+    "BSD.Thm_C_Root_Bridge.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 3,
+  "milestones": [
+    {
+      "id": "BSD.Thm_C_Root_Bridge.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackC.RootBridge.PlusMinusBSDDeduction",
+        "BSD.TrackC.RootBridge.PlusMinusMainConjectureDatum"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackC.RootBridge.PlusMinusBSDDeduction",
+      "kind": "inductive",
+      "depends_on_type": [
+        "BSD.TrackC.RootBridge.PlusMinusMainConjectureDatum"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackC.RootBridge.PlusMinusMainConjectureDatum",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    }
+  ]
+}

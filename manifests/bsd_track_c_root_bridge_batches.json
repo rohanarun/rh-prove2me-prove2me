@@ -1,0 +1,14 @@
+{
+  "batch_count": 3,
+  "batches": [
+    [
+      "BSD.TrackC.RootBridge.PlusMinusMainConjectureDatum"
+    ],
+    [
+      "BSD.TrackC.RootBridge.PlusMinusBSDDeduction"
+    ],
+    [
+      "BSD.Thm_C_Root_Bridge.solution"
+    ]
+  ]
+}

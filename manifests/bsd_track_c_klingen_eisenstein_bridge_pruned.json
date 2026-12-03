@@ -1,0 +1,43 @@
+{
+  "targets": [
+    "BSD.TrackC.KlingenEisensteinBridge.Thm_C_Klingen_Eisenstein_Bridge.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "BSD.TrackC.KlingenEisensteinBridge.KlingenCongruenceBridge",
+      "kind": "inductive",
+      "depends_on_type": [
+        "BSD.TrackC.KlingenEisensteinBridge.KlingenEisensteinDatum"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackC.KlingenEisensteinBridge.KlingenEisensteinDatum"
+      ]
+    },
+    {
+      "id": "BSD.TrackC.KlingenEisensteinBridge.KlingenEisensteinDatum",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackC.KlingenEisensteinBridge.Thm_C_Klingen_Eisenstein_Bridge.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackC.KlingenEisensteinBridge.klingenConstantTermCongruence"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackC.KlingenEisensteinBridge.klingenConstantTermCongruence",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.TrackC.KlingenEisensteinBridge.KlingenCongruenceBridge"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackC.KlingenEisensteinBridge.KlingenCongruenceBridge"
+      ]
+    }
+  ]
+}

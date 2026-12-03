@@ -1094,9 +1094,34 @@
         "BSD.TrackC.GU31FamiliesBridge.Thm_C_GU31_Families_Bridge.solution"
       ],
       "live_status": "STAGED_PENDING_NETWORK_AND_KEY"
+    },
+    {
+      "track": "bsd-track-c-root-bridge",
+      "manifest_prefix": "bsd_track_c_root_bridge",
+      "batch_count": 3,
+      "card_count": 3,
+      "card_ids": [
+        "BSD.TrackC.RootBridge.PlusMinusMainConjectureDatum",
+        "BSD.TrackC.RootBridge.PlusMinusBSDDeduction",
+        "BSD.Thm_C_Root_Bridge.solution"
+      ],
+      "live_status": "STAGED_PENDING_NETWORK_AND_KEY"
+    },
+    {
+      "track": "bsd-track-c-klingen-eisenstein-bridge",
+      "manifest_prefix": "bsd_track_c_klingen_eisenstein_bridge",
+      "batch_count": 4,
+      "card_count": 4,
+      "card_ids": [
+        "BSD.TrackC.KlingenEisensteinBridge.KlingenEisensteinDatum",
+        "BSD.TrackC.KlingenEisensteinBridge.KlingenCongruenceBridge",
+        "BSD.TrackC.KlingenEisensteinBridge.klingenConstantTermCongruence",
+        "BSD.TrackC.KlingenEisensteinBridge.Thm_C_Klingen_Eisenstein_Bridge.solution"
+      ],
+      "live_status": "STAGED_PENDING_NETWORK_AND_KEY"
     }
   ],
-  "total_staged_cards": 602,
+  "total_staged_cards": 609,
   "api_auth_verified": true,
   "api_version": "0.14.0",
   "active_pending_jobs": [

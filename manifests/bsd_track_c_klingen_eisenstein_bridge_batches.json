@@ -1,0 +1,17 @@
+{
+  "batch_count": 4,
+  "batches": [
+    [
+      "BSD.TrackC.KlingenEisensteinBridge.KlingenEisensteinDatum"
+    ],
+    [
+      "BSD.TrackC.KlingenEisensteinBridge.KlingenCongruenceBridge"
+    ],
+    [
+      "BSD.TrackC.KlingenEisensteinBridge.klingenConstantTermCongruence"
+    ],
+    [
+      "BSD.TrackC.KlingenEisensteinBridge.Thm_C_Klingen_Eisenstein_Bridge.solution"
+    ]
+  ]
+}

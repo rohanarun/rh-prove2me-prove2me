@@ -1,0 +1,60 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "Mathlib"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.TrackC.RootBridge.PlusMinusMainConjectureDatum",
+      "kind": "inductive",
+      "typeConstants": [
+        "CommRing",
+        "Ideal",
+        "Prop"
+      ],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.TrackC.RootBridge.PlusMinusBSDDeduction",
+      "kind": "inductive",
+      "typeConstants": [
+        "BSD.TrackC.RootBridge.PlusMinusMainConjectureDatum",
+        "CommRing",
+        "Prop"
+      ],
+      "valueConstants": [
+        "BSD.TrackC.RootBridge.PlusMinusMainConjectureDatum.plus_l_ideal",
+        "BSD.TrackC.RootBridge.PlusMinusMainConjectureDatum.minus_l_ideal",
+        "BSD.TrackC.RootBridge.PlusMinusMainConjectureDatum.selmer_ideal",
+        "BSD.TrackC.RootBridge.PlusMinusMainConjectureDatum.rank_zero_or_one_bsd_holds"
+      ]
+    },
+    {
+      "name": "BSD.TrackC.RootBridge.plusMinusBSDBridge",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.TrackC.RootBridge.PlusMinusBSDDeduction",
+        "BSD.TrackC.RootBridge.PlusMinusMainConjectureDatum",
+        "CommRing",
+        "Prop"
+      ],
+      "valueConstants": [
+        "BSD.TrackC.RootBridge.PlusMinusBSDDeduction.mk"
+      ]
+    },
+    {
+      "name": "BSD.Thm_C_Root_Bridge.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.TrackC.RootBridge.PlusMinusBSDDeduction",
+        "BSD.TrackC.RootBridge.PlusMinusMainConjectureDatum",
+        "CommRing",
+        "Prop"
+      ],
+      "valueConstants": [
+        "BSD.TrackC.RootBridge.PlusMinusBSDDeduction",
+        "BSD.TrackC.RootBridge.PlusMinusMainConjectureDatum"
+      ]
+    }
+  ]
+}
