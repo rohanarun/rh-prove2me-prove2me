@@ -1,0 +1,14 @@
+{
+  "batch_count": 3,
+  "batches": [
+    [
+      "BSD.TrackC.Root.PlusMinusIwasawaData"
+    ],
+    [
+      "BSD.TrackC.Root.TrackCConverseBSDStatement"
+    ],
+    [
+      "BSD.Thm_C_Root.solution"
+    ]
+  ]
+}

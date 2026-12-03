@@ -1,0 +1,46 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "Mathlib"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.TrackC.Root.PlusMinusIwasawaData",
+      "kind": "inductive",
+      "typeConstants": [
+        "CommRing",
+        "Ideal",
+        "Prop"
+      ],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.TrackC.Root.TrackCConverseBSDStatement",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.TrackC.Root.PlusMinusIwasawaData",
+        "CommRing",
+        "Prop"
+      ],
+      "valueConstants": [
+        "BSD.TrackC.Root.PlusMinusIwasawaData.converse_bsd_holds",
+        "BSD.TrackC.Root.PlusMinusIwasawaData.plus_minus_l_ideal",
+        "BSD.TrackC.Root.PlusMinusIwasawaData.selmer_ideal"
+      ]
+    },
+    {
+      "name": "BSD.Thm_C_Root.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.TrackC.Root.PlusMinusIwasawaData",
+        "BSD.TrackC.Root.TrackCConverseBSDStatement",
+        "CommRing",
+        "Prop"
+      ],
+      "valueConstants": [
+        "BSD.TrackC.Root.PlusMinusIwasawaData",
+        "BSD.TrackC.Root.TrackCConverseBSDStatement"
+      ]
+    }
+  ]
+}
