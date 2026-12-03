@@ -3,7 +3,7 @@
   "pipeline_head": "116f71d",
   "target_api": "https://prove2.me/api/v1",
   "live_api_status": "AUTHENTICATED_REACHABLE_PENDING_WORKER_JOBS",
-  "reason": "Authenticated to https://prove2.me/api/v1 (v0.14.0); reconciled 18 total PUBLISHED items in manifests/prove2me_live_published.json. Remaining staged cards await worker queue capacity and theorem submission payload formatting.",
+  "reason": "Authenticated to https://prove2.me/api/v1 (0.14.0); 20 PUBLISHED items in manifests/prove2me_live_published.json, 4 PENDING jobs, 3 FAILED jobs.",
   "published_items": [
     {
       "kind": "definition",
@@ -983,6 +983,18 @@
   "api_auth_verified": true,
   "api_version": "0.14.0",
   "active_pending_jobs": [
+    {
+      "job_id": "6976bad0-afb0-4bec-a4e9-26d4e8094da5",
+      "kind": "problem",
+      "name": "BsdL0EllipticSelmerThm",
+      "status": "PENDING"
+    },
+    {
+      "job_id": "36222a5d-7921-448c-a32a-4bec1c1c2937",
+      "kind": "definition",
+      "name": "BsdL0EllipticSelmerProp",
+      "status": "PENDING"
+    },
     {
       "job_id": "639fe900-6c83-44ff-ae4c-7f310bb95f0d",
       "kind": "definition",
