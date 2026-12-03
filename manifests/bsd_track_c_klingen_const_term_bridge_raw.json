@@ -1,0 +1,43 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "BSD.TrackC.KlingenConstTermBridge.Defs",
+    "BSD.TrackC.KlingenConstTermBridge.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.TrackC.KlingenConstTermBridge.KlingenConstTermDatum",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.TrackC.KlingenConstTermBridge.KlingenCongruencePrimeDatum",
+      "kind": "inductive",
+      "typeConstants": [
+        "BSD.TrackC.KlingenConstTermBridge.KlingenConstTermDatum"
+      ],
+      "valueConstants": [
+        "BSD.TrackC.KlingenConstTermBridge.KlingenConstTermDatum"
+      ]
+    },
+    {
+      "name": "BSD.TrackC.KlingenConstTermBridge.klingenConstTermCongruenceBridge",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.TrackC.KlingenConstTermBridge.KlingenCongruencePrimeDatum"
+      ],
+      "valueConstants": [
+        "BSD.TrackC.KlingenConstTermBridge.KlingenCongruencePrimeDatum"
+      ]
+    },
+    {
+      "name": "BSD.TrackC.KlingenConstTermBridge.Thm_C_Klingen_ConstTerm_Bridge.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.TrackC.KlingenConstTermBridge.klingenConstTermCongruenceBridge"
+      ],
+      "valueConstants": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "targets": [
+    "BSD.TrackC.KlingenConstTermBridge.Thm_C_Klingen_ConstTerm_Bridge.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "BSD.TrackC.KlingenConstTermBridge.KlingenCongruencePrimeDatum",
+      "kind": "inductive",
+      "depends_on_type": [
+        "BSD.TrackC.KlingenConstTermBridge.KlingenConstTermDatum"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackC.KlingenConstTermBridge.KlingenConstTermDatum"
+      ]
+    },
+    {
+      "id": "BSD.TrackC.KlingenConstTermBridge.KlingenConstTermDatum",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackC.KlingenConstTermBridge.Thm_C_Klingen_ConstTerm_Bridge.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackC.KlingenConstTermBridge.klingenConstTermCongruenceBridge"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackC.KlingenConstTermBridge.klingenConstTermCongruenceBridge",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.TrackC.KlingenConstTermBridge.KlingenCongruencePrimeDatum"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackC.KlingenConstTermBridge.KlingenCongruencePrimeDatum"
+      ]
+    }
+  ]
+}

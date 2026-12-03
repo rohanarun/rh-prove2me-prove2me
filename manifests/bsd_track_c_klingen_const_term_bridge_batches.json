@@ -1,0 +1,17 @@
+{
+  "batch_count": 4,
+  "batches": [
+    [
+      "BSD.TrackC.KlingenConstTermBridge.KlingenConstTermDatum"
+    ],
+    [
+      "BSD.TrackC.KlingenConstTermBridge.KlingenCongruencePrimeDatum"
+    ],
+    [
+      "BSD.TrackC.KlingenConstTermBridge.klingenConstTermCongruenceBridge"
+    ],
+    [
+      "BSD.TrackC.KlingenConstTermBridge.Thm_C_Klingen_ConstTerm_Bridge.solution"
+    ]
+  ]
+}

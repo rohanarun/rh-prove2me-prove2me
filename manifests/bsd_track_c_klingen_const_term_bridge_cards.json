@@ -1,0 +1,49 @@
+{
+  "card_count": 4,
+  "cards": [
+    {
+      "card_id": "BSD.TrackC.KlingenConstTermBridge.KlingenConstTermDatum",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 4,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "BSD.TrackC.KlingenConstTermBridge.KlingenCongruencePrimeDatum",
+      "kind": "inductive",
+      "batch_index": 1,
+      "batch_count": 4,
+      "prerequisites": [
+        "BSD.TrackC.KlingenConstTermBridge.KlingenConstTermDatum"
+      ],
+      "prerequisite_batches": {
+        "BSD.TrackC.KlingenConstTermBridge.KlingenConstTermDatum": 0
+      }
+    },
+    {
+      "card_id": "BSD.TrackC.KlingenConstTermBridge.klingenConstTermCongruenceBridge",
+      "kind": "definition",
+      "batch_index": 2,
+      "batch_count": 4,
+      "prerequisites": [
+        "BSD.TrackC.KlingenConstTermBridge.KlingenCongruencePrimeDatum"
+      ],
+      "prerequisite_batches": {
+        "BSD.TrackC.KlingenConstTermBridge.KlingenCongruencePrimeDatum": 1
+      }
+    },
+    {
+      "card_id": "BSD.TrackC.KlingenConstTermBridge.Thm_C_Klingen_ConstTerm_Bridge.solution",
+      "kind": "theorem",
+      "batch_index": 3,
+      "batch_count": 4,
+      "prerequisites": [
+        "BSD.TrackC.KlingenConstTermBridge.klingenConstTermCongruenceBridge"
+      ],
+      "prerequisite_batches": {
+        "BSD.TrackC.KlingenConstTermBridge.klingenConstTermCongruenceBridge": 2
+      }
+    }
+  ]
+}
