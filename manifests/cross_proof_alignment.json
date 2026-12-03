@@ -1,14 +1,6 @@
 {
   "proofs": [
     {
-      "proof_label": "rh-statements",
-      "targets": [
-        "RH.Thm_RiemannZetaZerosOnLine.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 2
-    },
-    {
       "proof_label": "bsd-l0-cm",
       "targets": [
         "BSD.Thm_L0_CM_ConductorInclusion.solution"
@@ -25,14 +17,6 @@
       "milestone_count": 3
     },
     {
-      "proof_label": "bsd-l0-modularity-galois",
-      "targets": [
-        "BSD.Thm_L0_Modularity_Galois.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 3
-    },
-    {
       "proof_label": "bsd-l0-foundation",
       "targets": [
         "BSD.L0.TargetInterface.solution"
@@ -41,9 +25,9 @@
       "milestone_count": 3
     },
     {
-      "proof_label": "bsd-track-a-heegner-points",
+      "proof_label": "bsd-l0-modularity-galois",
       "targets": [
-        "BSD.Thm_A_Heegner_Points.solution"
+        "BSD.Thm_L0_Modularity_Galois.solution"
       ],
       "missing_targets": [],
       "milestone_count": 3
@@ -65,6 +49,22 @@
       "milestone_count": 3
     },
     {
+      "proof_label": "bsd-track-a-gz-kolyvagin",
+      "targets": [
+        "BSD.TrackA.GZ.Thm_A_GZ_Kolyvagin_Bound.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "bsd-track-a-heegner-points",
+      "targets": [
+        "BSD.Thm_A_Heegner_Points.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
+    },
+    {
       "proof_label": "bsd-track-a-kolyvagin-descent",
       "targets": [
         "BSD.Thm_A_Kolyvagin_Descent.solution"
@@ -73,12 +73,12 @@
       "milestone_count": 3
     },
     {
-      "proof_label": "bsd-track-a-root",
+      "proof_label": "bsd-track-a-port",
       "targets": [
-        "BSD.Thm_A_Root.solution"
+        "BSD.TrackA.Thm_A_GZ_Kolyvagin.solution"
       ],
       "missing_targets": [],
-      "milestone_count": 3
+      "milestone_count": 4
     },
     {
       "proof_label": "bsd-track-a",
@@ -89,6 +89,14 @@
       "milestone_count": 5
     },
     {
+      "proof_label": "bsd-track-a-root",
+      "targets": [
+        "BSD.Thm_A_Root.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
+    },
+    {
       "proof_label": "bsd-track-b-gu22-eisenstein",
       "targets": [
         "BSD.Thm_B_GU22_Eisenstein.solution"
@@ -97,9 +105,41 @@
       "milestone_count": 3
     },
     {
-      "proof_label": "bsd-track-b-su-twovar-div",
+      "proof_label": "bsd-track-b-iwasawa-gu22",
       "targets": [
-        "BSD.Thm_B_SU_TwoVar_Div.solution"
+        "BSD.TrackB.Iwasawa.Thm_B_Iwasawa_GU22_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "bsd-track-b-kato-divisibility",
+      "targets": [
+        "BSD.Thm_B_Kato_Divisibility.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
+    },
+    {
+      "proof_label": "bsd-track-b-port",
+      "targets": [
+        "BSD.TrackB.Thm_B_GU22_Kato.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "bsd-track-b",
+      "targets": [
+        "BSD.TrackB.Root.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 5
+    },
+    {
+      "proof_label": "bsd-track-b-root",
+      "targets": [
+        "BSD.Thm_B_Root.solution"
       ],
       "missing_targets": [],
       "milestone_count": 3
@@ -113,28 +153,20 @@
       "milestone_count": 3
     },
     {
-      "proof_label": "bsd-track-b-kato-divisibility",
+      "proof_label": "bsd-track-b-su-twovar-div",
       "targets": [
-        "BSD.Thm_B_Kato_Divisibility.solution"
+        "BSD.Thm_B_SU_TwoVar_Div.solution"
       ],
       "missing_targets": [],
       "milestone_count": 3
     },
     {
-      "proof_label": "bsd-track-b-root",
+      "proof_label": "bsd-track-c-gu31-div-root",
       "targets": [
-        "BSD.Thm_B_Root.solution"
+        "BSD.TrackC.GU31DivRoot.Thm_C_GU31_Divisibility_Root.solution"
       ],
       "missing_targets": [],
-      "milestone_count": 3
-    },
-    {
-      "proof_label": "bsd-track-b",
-      "targets": [
-        "BSD.TrackB.Root.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 5
+      "milestone_count": 4
     },
     {
       "proof_label": "bsd-track-c-gu31-families",
@@ -153,6 +185,14 @@
       "milestone_count": 3
     },
     {
+      "proof_label": "bsd-track-c-klingen-gu31",
+      "targets": [
+        "BSD.TrackC.KlingenGU31.Thm_C_Klingen_GU31_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
       "proof_label": "bsd-track-c",
       "targets": [
         "BSD.TrackC.Root.solution"
@@ -161,16 +201,325 @@
       "milestone_count": 4
     },
     {
-      "proof_label": "bsd-track-c-gu31",
+      "proof_label": "rh-adelic-weil-siegel",
       "targets": [
-        "BSD.Thm_C_GU31_Divisibility.solution"
+        "RH.AdelicWeilSiegel.Thm_RH_Adelic_Weil_Siegel.solution"
       ],
       "missing_targets": [],
       "milestone_count": 4
+    },
+    {
+      "proof_label": "rh-classfield-cohomology",
+      "targets": [
+        "RH.ClassFieldCohomology.Thm_RH_ClassField_Cohomology.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "rh-classfield-galois-padic",
+      "targets": [
+        "RH.ClassFieldGaloisPadic.Thm_RH_ClassField_Galois_Padic.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "rh-dirichlet-l",
+      "targets": [
+        "RH.Thm_DirichletLZerosOnLine.dirichletL_nonvanishing_right_of_half",
+        "RH.Thm_DirichletLZerosOnLine.dirichletL_zeros_on_line"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "rh-isotropic-splitting",
+      "targets": [
+        "monovaryOn_iff_forall_mul_nonneg"
+      ],
+      "missing_targets": [],
+      "milestone_count": 207
+    },
+    {
+      "proof_label": "rh-label-characters",
+      "targets": [
+        "monovaryOn_iff_forall_mul_nonneg"
+      ],
+      "missing_targets": [],
+      "milestone_count": 207
+    },
+    {
+      "proof_label": "rh-lib-analytic-gl-general",
+      "targets": [
+        "RH.LibAnalyticGLGeneral.Thm_RH_Lib_Analytic_GL_General.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "rh-lib-new-milestones",
+      "targets": [
+        "RH.LibNew.Thm_RH_LibNew_Milestones.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 11
+    },
+    {
+      "proof_label": "rh-new-congruences",
+      "targets": [
+        "RH.NewCongruences.Thm_RH_New_Congruences.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "rh-new-det-lift-deriv-red",
+      "targets": [
+        "RH.NewDetLiftDerivRed.Thm_RH_New_Det_Lift_Deriv_Red.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "rh-new-spanning-upperbound",
+      "targets": [
+        "RH.NewSpanningUpperBound.Thm_RH_New_Spanning_UpperBound.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "rh-shimura-cm-discrete",
+      "targets": [
+        "RH.ShimuraCMDiscrete.Thm_RH_Shimura_CM_Discrete.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "rh-shimura-siegel-weil",
+      "targets": [
+        "RH.ShimuraSiegelWeil.Thm_RH_Shimura_SiegelWeil.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "rh-statements",
+      "targets": [
+        "RH.Thm_RiemannZetaZerosOnLine.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 2
     }
   ],
-  "aligned_group_count": 65,
+  "aligned_group_count": 269,
   "aligned_groups": [
+    {
+      "canonical_key": "add",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Add",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Add.add",
+          "kind": "definition",
+          "prereq_count": 1
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Nat.add",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Add",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Add.add",
+          "kind": "definition",
+          "prereq_count": 1
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Nat.add",
+          "kind": "definition",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "addcommmonoid",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "AddCommMonoid",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "AddCommMonoid",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "addgroup",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "AddGroup",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "AddGroup",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "addgroupwithone",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "AddGroupWithOne",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "AddGroupWithOne",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "addmonoid",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "AddMonoid",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "AddMonoid",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "addmonoidwithone",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "AddMonoidWithOne",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "AddMonoidWithOne",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "adelicandweilhold",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-adelic-weil-siegel",
+          "node_id": "RH.AdelicWeilSiegel.adelicAndWeilHold",
+          "kind": "definition",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "adelicquotadata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-adelic-weil-siegel",
+          "node_id": "RH.AdelicWeilSiegel.AdelicQuotaData",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "adelictracedata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-lib-new-milestones",
+          "node_id": "RH.LibNew.AdelicTraceData",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "adelictracehold",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-lib-new-milestones",
+          "node_id": "RH.LibNew.adelicTraceHold",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "analyticandglgeneralhold",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-lib-analytic-gl-general",
+          "node_id": "RH.LibAnalyticGLGeneral.analyticAndGLGeneralHold",
+          "kind": "definition",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "analyticcyclotomicdata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-lib-analytic-gl-general",
+          "node_id": "RH.LibAnalyticGLGeneral.AnalyticCyclotomicData",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
     {
       "canonical_key": "analyticrankdata",
       "proof_count": 1,
@@ -184,6 +533,162 @@
       ]
     },
     {
+      "canonical_key": "analyticzerodata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-lib-new-milestones",
+          "node_id": "RH.LibNew.AnalyticZeroData",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "analyticzerohold",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-lib-new-milestones",
+          "node_id": "RH.LibNew.analyticZeroHold",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "autoparam",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "autoParam",
+          "kind": "definition",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "autoParam",
+          "kind": "definition",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "below",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Nat.below",
+          "kind": "definition",
+          "prereq_count": 4
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Nat.below",
+          "kind": "definition",
+          "prereq_count": 4
+        }
+      ]
+    },
+    {
+      "canonical_key": "brecon",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Nat.brecOn",
+          "kind": "definition",
+          "prereq_count": 4
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Nat.brecOn",
+          "kind": "definition",
+          "prereq_count": 4
+        }
+      ]
+    },
+    {
+      "canonical_key": "cast",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Nat.cast",
+          "kind": "definition",
+          "prereq_count": 3
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Nat.cast",
+          "kind": "definition",
+          "prereq_count": 3
+        }
+      ]
+    },
+    {
+      "canonical_key": "classfieldandpadichold",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-classfield-galois-padic",
+          "node_id": "RH.ClassFieldGaloisPadic.classFieldAndPadicHold",
+          "kind": "definition",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "classfieldgaloisdata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-classfield-galois-padic",
+          "node_id": "RH.ClassFieldGaloisPadic.ClassFieldGaloisData",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "cmanddiscretedata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-shimura-cm-discrete",
+          "node_id": "RH.ShimuraCMDiscrete.CMAndDiscreteData",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "cohomologycomparisondata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-lib-new-milestones",
+          "node_id": "RH.LibNew.CohomologyComparisonData",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "cohomologycomparisonhold",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-lib-new-milestones",
+          "node_id": "RH.LibNew.cohomologyComparisonHold",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
       "canonical_key": "conductorsubring",
       "proof_count": 1,
       "nodes": [
@@ -192,6 +697,30 @@
           "node_id": "BSD.Foundation.ConductorSubring",
           "kind": "inductive",
           "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "congruenceliftingdata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-new-congruences",
+          "node_id": "RH.NewCongruences.CongruenceLiftingData",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "congruencesandselmerhold",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-new-congruences",
+          "node_id": "RH.NewCongruences.congruencesAndSelmerHold",
+          "kind": "definition",
+          "prereq_count": 2
         }
       ]
     },
@@ -244,12 +773,210 @@
       ]
     },
     {
+      "canonical_key": "derivedlvaluedata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a-port",
+          "node_id": "BSD.TrackA.DerivedLValueData",
+          "kind": "inductive",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
       "canonical_key": "derivedlvaluenonvanishingstatement",
       "proof_count": 1,
       "nodes": [
         {
           "proof_label": "bsd-track-a-derived-l-value",
           "node_id": "BSD.TrackA.DerivedLValue.DerivedLValueNonvanishingStatement",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "derivreductionappendixdata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-new-det-lift-deriv-red",
+          "node_id": "RH.NewDetLiftDerivRed.DerivReductionAppendixData",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "detliftderivreductionhold",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-new-det-lift-deriv-red",
+          "node_id": "RH.NewDetLiftDerivRed.detLiftDerivReductionHold",
+          "kind": "definition",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "detoneliftdata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-new-det-lift-deriv-red",
+          "node_id": "RH.NewDetLiftDerivRed.DetOneLiftData",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "dirichletl_nonvanishing_right_of_half",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-dirichlet-l",
+          "node_id": "RH.Thm_DirichletLZerosOnLine.dirichletL_nonvanishing_right_of_half",
+          "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "dirichletl_zeros_on_line",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-dirichlet-l",
+          "node_id": "RH.Thm_DirichletLZerosOnLine.dirichletL_zeros_on_line",
+          "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "dirichletlnonvanishingrightofhalf",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-dirichlet-l",
+          "node_id": "DirichletLNonvanishingRightOfHalf",
+          "kind": "definition",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "dirichletlzerosonline",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-dirichlet-l",
+          "node_id": "DirichletLZerosOnLine",
+          "kind": "definition",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "distrib",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Distrib",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Distrib",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "distriblattice",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "DistribLattice",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "DistribLattice",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "divisorupperbounddata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-new-spanning-upperbound",
+          "node_id": "RH.NewSpanningUpperBound.DivisorUpperBoundData",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "eq",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Eq",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Eq",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "etaleperioddata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-classfield-cohomology",
+          "node_id": "RH.ClassFieldCohomology.EtalePeriodData",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "galoisautomorphicdata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-lib-new-milestones",
+          "node_id": "RH.LibNew.GaloisAutomorphicData",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "galoisautomorphichold",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-lib-new-milestones",
+          "node_id": "RH.LibNew.galoisAutomorphicHold",
           "kind": "definition",
           "prereq_count": 1
         }
@@ -280,6 +1007,48 @@
       ]
     },
     {
+      "canonical_key": "glnlocalgeneraldata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-lib-analytic-gl-general",
+          "node_id": "RH.LibAnalyticGLGeneral.GLnLocalGeneralData",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "go",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Nat.brecOn.go",
+          "kind": "definition",
+          "prereq_count": 9
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Nat.brecOn.go",
+          "kind": "definition",
+          "prereq_count": 9
+        }
+      ]
+    },
+    {
+      "canonical_key": "grosszagierdatum",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a-gz-kolyvagin",
+          "node_id": "BSD.TrackA.GZ.GrossZagierDatum",
+          "kind": "inductive",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
       "canonical_key": "grosszagierheight",
       "proof_count": 1,
       "nodes": [
@@ -304,12 +1073,42 @@
       ]
     },
     {
-      "canonical_key": "gu22eisensteindata",
+      "canonical_key": "grosszagierkolyvaginstatement",
       "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a-port",
+          "node_id": "BSD.TrackA.GrossZagierKolyvaginStatement",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "gu22congruencedatum",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-iwasawa-gu22",
+          "node_id": "BSD.TrackB.Iwasawa.GU22CongruenceDatum",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "gu22eisensteindata",
+      "proof_count": 2,
       "nodes": [
         {
           "proof_label": "bsd-track-b-gu22-eisenstein",
           "node_id": "BSD.TrackB.GU22Eisenstein.GU22EisensteinData",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "bsd-track-b-port",
+          "node_id": "BSD.TrackB.GU22EisensteinData",
           "kind": "inductive",
           "prereq_count": 0
         }
@@ -340,24 +1139,12 @@
       ]
     },
     {
-      "canonical_key": "gu31divisibilitystatement",
+      "canonical_key": "gu31divisibilitydatum",
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd-track-c-gu31",
-          "node_id": "BSD.TrackC.GU31DivisibilityStatement",
-          "kind": "definition",
-          "prereq_count": 1
-        }
-      ]
-    },
-    {
-      "canonical_key": "gu31familydata",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "bsd-track-c-gu31",
-          "node_id": "BSD.TrackC.GU31FamilyData",
+          "proof_label": "bsd-track-c-gu31-div-root",
+          "node_id": "BSD.TrackC.GU31DivRoot.GU31DivisibilityDatum",
           "kind": "inductive",
           "prereq_count": 0
         }
@@ -412,6 +1199,18 @@
       ]
     },
     {
+      "canonical_key": "gu31rootdatum",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-c-gu31-div-root",
+          "node_id": "BSD.TrackC.GU31DivRoot.GU31RootDatum",
+          "kind": "inductive",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
       "canonical_key": "gzheightdata",
       "proof_count": 1,
       "nodes": [
@@ -424,6 +1223,36 @@
       ]
     },
     {
+      "canonical_key": "hadd",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "HAdd",
+          "kind": "inductive",
+          "prereq_count": 1
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "HAdd.hAdd",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "HAdd",
+          "kind": "inductive",
+          "prereq_count": 1
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "HAdd.hAdd",
+          "kind": "definition",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
       "canonical_key": "heegnerfamily",
       "proof_count": 1,
       "nodes": [
@@ -431,6 +1260,30 @@
           "proof_label": "bsd-track-a",
           "node_id": "BSD.TrackA.HeegnerPoints.heegnerFamily",
           "kind": "definition",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "heegnerfamilydata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a-port",
+          "node_id": "BSD.TrackA.HeegnerFamilyData",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "heegnerpointdatum",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a-gz-kolyvagin",
+          "node_id": "BSD.TrackA.GZ.HeegnerPointDatum",
+          "kind": "inductive",
           "prereq_count": 0
         }
       ]
@@ -455,6 +1308,540 @@
           "proof_label": "bsd-track-a-heegner-points",
           "node_id": "BSD.TrackA.HeegnerPoints.HeegnerTraceNormStatement",
           "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "hidafamilydatum",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-c-klingen-gu31",
+          "node_id": "BSD.TrackC.KlingenGU31.HidaFamilyDatum",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "hmul",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "HMul",
+          "kind": "inductive",
+          "prereq_count": 1
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "HMul.hMul",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "HMul",
+          "kind": "inductive",
+          "prereq_count": 1
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "HMul.hMul",
+          "kind": "definition",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "hsmul",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "HSMul",
+          "kind": "inductive",
+          "prereq_count": 1
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "HSMul.hSMul",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "HSMul",
+          "kind": "inductive",
+          "prereq_count": 1
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "HSMul.hSMul",
+          "kind": "definition",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "hsub",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "HSub",
+          "kind": "inductive",
+          "prereq_count": 1
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "HSub.hSub",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "HSub",
+          "kind": "inductive",
+          "prereq_count": 1
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "HSub.hSub",
+          "kind": "definition",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "iff",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Iff",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Iff",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "inf",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Lattice.inf",
+          "kind": "definition",
+          "prereq_count": 1
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "SemilatticeInf.inf",
+          "kind": "definition",
+          "prereq_count": 1
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Lattice.inf",
+          "kind": "definition",
+          "prereq_count": 1
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "SemilatticeInf.inf",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "inf_le_left",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Lattice.inf_le_left",
+          "kind": "theorem",
+          "prereq_count": 7
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Lattice.inf_le_left",
+          "kind": "theorem",
+          "prereq_count": 7
+        }
+      ]
+    },
+    {
+      "canonical_key": "inf_le_right",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Lattice.inf_le_right",
+          "kind": "theorem",
+          "prereq_count": 7
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Lattice.inf_le_right",
+          "kind": "theorem",
+          "prereq_count": 7
+        }
+      ]
+    },
+    {
+      "canonical_key": "inferinstance",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "inferInstance",
+          "kind": "definition",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "inferInstance",
+          "kind": "definition",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "instaddnat",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "instAddNat",
+          "kind": "definition",
+          "prereq_count": 4
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "instAddNat",
+          "kind": "definition",
+          "prereq_count": 4
+        }
+      ]
+    },
+    {
+      "canonical_key": "instdistriblatticeoflinearorder",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "instDistribLatticeOfLinearOrder",
+          "kind": "definition",
+          "prereq_count": 4
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "instDistribLatticeOfLinearOrder",
+          "kind": "definition",
+          "prereq_count": 4
+        }
+      ]
+    },
+    {
+      "canonical_key": "instdistribofsemiring",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "instDistribOfSemiring",
+          "kind": "definition",
+          "prereq_count": 6
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "instDistribOfSemiring",
+          "kind": "definition",
+          "prereq_count": 6
+        }
+      ]
+    },
+    {
+      "canonical_key": "insthadd",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "instHAdd",
+          "kind": "definition",
+          "prereq_count": 4
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "instHAdd",
+          "kind": "definition",
+          "prereq_count": 4
+        }
+      ]
+    },
+    {
+      "canonical_key": "insthmul",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "instHMul",
+          "kind": "definition",
+          "prereq_count": 4
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "instHMul",
+          "kind": "definition",
+          "prereq_count": 4
+        }
+      ]
+    },
+    {
+      "canonical_key": "insthsmul",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "instHSMul",
+          "kind": "definition",
+          "prereq_count": 4
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "instHSMul",
+          "kind": "definition",
+          "prereq_count": 4
+        }
+      ]
+    },
+    {
+      "canonical_key": "insthsub",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "instHSub",
+          "kind": "definition",
+          "prereq_count": 4
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "instHSub",
+          "kind": "definition",
+          "prereq_count": 4
+        }
+      ]
+    },
+    {
+      "canonical_key": "instmembership",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Set.instMembership",
+          "kind": "definition",
+          "prereq_count": 4
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Set.instMembership",
+          "kind": "definition",
+          "prereq_count": 4
+        }
+      ]
+    },
+    {
+      "canonical_key": "instmulzeroclassofsemiring",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "instMulZeroClassOfSemiring",
+          "kind": "definition",
+          "prereq_count": 6
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "instMulZeroClassOfSemiring",
+          "kind": "definition",
+          "prereq_count": 6
+        }
+      ]
+    },
+    {
+      "canonical_key": "instnatcastint",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "instNatCastInt",
+          "kind": "definition",
+          "prereq_count": 5
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "instNatCastInt",
+          "kind": "definition",
+          "prereq_count": 5
+        }
+      ]
+    },
+    {
+      "canonical_key": "instofnat",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "instOfNat",
+          "kind": "definition",
+          "prereq_count": 5
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "instOfNat",
+          "kind": "definition",
+          "prereq_count": 5
+        }
+      ]
+    },
+    {
+      "canonical_key": "instofnatnat",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "instOfNatNat",
+          "kind": "definition",
+          "prereq_count": 3
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "instOfNatNat",
+          "kind": "definition",
+          "prereq_count": 3
+        }
+      ]
+    },
+    {
+      "canonical_key": "int",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Int",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Int",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "intcast",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "IntCast",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "IntCast.intCast",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "IntCast",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "IntCast.intCast",
+          "kind": "definition",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "intcast_negsucc",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Ring.intCast_negSucc",
+          "kind": "theorem",
+          "prereq_count": 16
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Ring.intCast_negSucc",
+          "kind": "theorem",
+          "prereq_count": 16
+        }
+      ]
+    },
+    {
+      "canonical_key": "intcast_ofnat",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Ring.intCast_ofNat",
+          "kind": "theorem",
+          "prereq_count": 10
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Ring.intCast_ofNat",
+          "kind": "theorem",
+          "prereq_count": 10
+        }
+      ]
+    },
+    {
+      "canonical_key": "isstrictorderedring",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "IsStrictOrderedRing",
+          "kind": "inductive",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "IsStrictOrderedRing",
+          "kind": "inductive",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "iwasawadivisibilitydatum",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-iwasawa-gu22",
+          "node_id": "BSD.TrackB.Iwasawa.IwasawaDivisibilityDatum",
+          "kind": "inductive",
           "prereq_count": 1
         }
       ]
@@ -496,12 +1883,24 @@
       ]
     },
     {
-      "canonical_key": "klingeneisensteindata",
+      "canonical_key": "katoeulersystemdata",
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd-track-c-gu31",
-          "node_id": "BSD.TrackC.KlingenEisensteinData",
+          "proof_label": "bsd-track-b-port",
+          "node_id": "BSD.TrackB.KatoEulerSystemData",
+          "kind": "inductive",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "klingeneisensteindatum",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-c-klingen-gu31",
+          "node_id": "BSD.TrackC.KlingenGU31.KlingenEisensteinDatum",
           "kind": "inductive",
           "prereq_count": 1
         }
@@ -556,6 +1955,18 @@
       ]
     },
     {
+      "canonical_key": "kolyvagindescentbound",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a-gz-kolyvagin",
+          "node_id": "BSD.TrackA.GZ.kolyvaginDescentBound",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
       "canonical_key": "kolyvagindescentboundstatement",
       "proof_count": 1,
       "nodes": [
@@ -580,6 +1991,204 @@
       ]
     },
     {
+      "canonical_key": "lattice",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Lattice",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Lattice",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "le",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "LE",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "LE.le",
+          "kind": "definition",
+          "prereq_count": 1
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "LE",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "LE.le",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "le_inf",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Lattice.le_inf",
+          "kind": "theorem",
+          "prereq_count": 7
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Lattice.le_inf",
+          "kind": "theorem",
+          "prereq_count": 7
+        }
+      ]
+    },
+    {
+      "canonical_key": "le_max_left",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "le_max_left",
+          "kind": "theorem",
+          "prereq_count": 7
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "le_max_left",
+          "kind": "theorem",
+          "prereq_count": 7
+        }
+      ]
+    },
+    {
+      "canonical_key": "le_max_right",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "le_max_right",
+          "kind": "theorem",
+          "prereq_count": 7
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "le_max_right",
+          "kind": "theorem",
+          "prereq_count": 7
+        }
+      ]
+    },
+    {
+      "canonical_key": "le_min",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "le_min",
+          "kind": "theorem",
+          "prereq_count": 7
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "le_min",
+          "kind": "theorem",
+          "prereq_count": 7
+        }
+      ]
+    },
+    {
+      "canonical_key": "left_distrib",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "NonUnitalNonAssocSemiring.left_distrib",
+          "kind": "theorem",
+          "prereq_count": 10
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Semiring.left_distrib",
+          "kind": "theorem",
+          "prereq_count": 11
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "NonUnitalNonAssocSemiring.left_distrib",
+          "kind": "theorem",
+          "prereq_count": 10
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Semiring.left_distrib",
+          "kind": "theorem",
+          "prereq_count": 11
+        }
+      ]
+    },
+    {
+      "canonical_key": "linearorder",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "LinearOrder",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "LinearOrder",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "lt",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "LT",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "LT.lt",
+          "kind": "definition",
+          "prereq_count": 1
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "LT",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "LT.lt",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
       "canonical_key": "mainconjecturedata",
       "proof_count": 1,
       "nodes": [
@@ -588,6 +2197,462 @@
           "node_id": "BSD.TrackB.Root.MainConjectureData",
           "kind": "inductive",
           "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "max",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Max",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Max.max",
+          "kind": "definition",
+          "prereq_count": 1
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Max",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Max.max",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "max_le",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "max_le",
+          "kind": "theorem",
+          "prereq_count": 7
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "max_le",
+          "kind": "theorem",
+          "prereq_count": 7
+        }
+      ]
+    },
+    {
+      "canonical_key": "mem",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Membership.mem",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Set.Mem",
+          "kind": "definition",
+          "prereq_count": 1
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Membership.mem",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Set.Mem",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "membership",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Membership",
+          "kind": "inductive",
+          "prereq_count": 1
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Membership",
+          "kind": "inductive",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "min",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Min",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Min.min",
+          "kind": "definition",
+          "prereq_count": 1
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Min",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Min.min",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "min_le_left",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "min_le_left",
+          "kind": "theorem",
+          "prereq_count": 7
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "min_le_left",
+          "kind": "theorem",
+          "prereq_count": 7
+        }
+      ]
+    },
+    {
+      "canonical_key": "min_le_right",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "min_le_right",
+          "kind": "theorem",
+          "prereq_count": 7
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "min_le_right",
+          "kind": "theorem",
+          "prereq_count": 7
+        }
+      ]
+    },
+    {
+      "canonical_key": "mk",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Add.mk",
+          "kind": "constructor",
+          "prereq_count": 1
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "AddGroup.mk",
+          "kind": "constructor",
+          "prereq_count": 12
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "AddGroupWithOne.mk",
+          "kind": "constructor",
+          "prereq_count": 32
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "AddMonoidWithOne.mk",
+          "kind": "constructor",
+          "prereq_count": 17
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Distrib.mk",
+          "kind": "constructor",
+          "prereq_count": 8
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "DistribLattice.mk",
+          "kind": "constructor",
+          "prereq_count": 16
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "HAdd.mk",
+          "kind": "constructor",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "HMul.mk",
+          "kind": "constructor",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "HSMul.mk",
+          "kind": "constructor",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "HSub.mk",
+          "kind": "constructor",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Lattice.mk",
+          "kind": "constructor",
+          "prereq_count": 6
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Max.mk",
+          "kind": "constructor",
+          "prereq_count": 1
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Membership.mk",
+          "kind": "constructor",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Min.mk",
+          "kind": "constructor",
+          "prereq_count": 1
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "MulZeroClass.mk",
+          "kind": "constructor",
+          "prereq_count": 8
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "NatCast.mk",
+          "kind": "constructor",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "NonAssocSemiring.mk",
+          "kind": "constructor",
+          "prereq_count": 22
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "NonUnitalNonAssocSemiring.mk",
+          "kind": "constructor",
+          "prereq_count": 13
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "OfNat.mk",
+          "kind": "constructor",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "PProd.mk",
+          "kind": "constructor",
+          "prereq_count": 1
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "SMul.mk",
+          "kind": "constructor",
+          "prereq_count": 1
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "SemilatticeInf.mk",
+          "kind": "constructor",
+          "prereq_count": 5
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "SemilatticeSup.mk",
+          "kind": "constructor",
+          "prereq_count": 5
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "SubNegMonoid.mk",
+          "kind": "constructor",
+          "prereq_count": 26
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Add.mk",
+          "kind": "constructor",
+          "prereq_count": 1
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "AddGroup.mk",
+          "kind": "constructor",
+          "prereq_count": 12
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "AddGroupWithOne.mk",
+          "kind": "constructor",
+          "prereq_count": 32
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "AddMonoidWithOne.mk",
+          "kind": "constructor",
+          "prereq_count": 17
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Distrib.mk",
+          "kind": "constructor",
+          "prereq_count": 8
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "DistribLattice.mk",
+          "kind": "constructor",
+          "prereq_count": 16
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "HAdd.mk",
+          "kind": "constructor",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "HMul.mk",
+          "kind": "constructor",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "HSMul.mk",
+          "kind": "constructor",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "HSub.mk",
+          "kind": "constructor",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Lattice.mk",
+          "kind": "constructor",
+          "prereq_count": 6
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Max.mk",
+          "kind": "constructor",
+          "prereq_count": 1
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Membership.mk",
+          "kind": "constructor",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Min.mk",
+          "kind": "constructor",
+          "prereq_count": 1
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "MulZeroClass.mk",
+          "kind": "constructor",
+          "prereq_count": 8
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "NatCast.mk",
+          "kind": "constructor",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "NonAssocSemiring.mk",
+          "kind": "constructor",
+          "prereq_count": 22
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "NonUnitalNonAssocSemiring.mk",
+          "kind": "constructor",
+          "prereq_count": 13
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "OfNat.mk",
+          "kind": "constructor",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "PProd.mk",
+          "kind": "constructor",
+          "prereq_count": 1
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "SMul.mk",
+          "kind": "constructor",
+          "prereq_count": 1
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "SemilatticeInf.mk",
+          "kind": "constructor",
+          "prereq_count": 5
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "SemilatticeSup.mk",
+          "kind": "constructor",
+          "prereq_count": 5
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "SubNegMonoid.mk",
+          "kind": "constructor",
+          "prereq_count": 26
         }
       ]
     },
@@ -604,6 +2669,570 @@
       ]
     },
     {
+      "canonical_key": "monoid",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Monoid",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Monoid",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "monovaryon",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "MonovaryOn",
+          "kind": "definition",
+          "prereq_count": 8
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "MonovaryOn",
+          "kind": "definition",
+          "prereq_count": 8
+        }
+      ]
+    },
+    {
+      "canonical_key": "monovaryon_iff_forall_mul_nonneg",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "monovaryOn_iff_forall_mul_nonneg",
+          "kind": "theorem",
+          "prereq_count": 30
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "monovaryOn_iff_forall_mul_nonneg",
+          "kind": "theorem",
+          "prereq_count": 30
+        }
+      ]
+    },
+    {
+      "canonical_key": "mul",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Mul",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Mul.mul",
+          "kind": "definition",
+          "prereq_count": 1
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Mul",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Mul.mul",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "mul_one",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Monoid.mul_one",
+          "kind": "theorem",
+          "prereq_count": 8
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Monoid.mul_one",
+          "kind": "theorem",
+          "prereq_count": 8
+        }
+      ]
+    },
+    {
+      "canonical_key": "mul_zero",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "NonUnitalNonAssocSemiring.mul_zero",
+          "kind": "theorem",
+          "prereq_count": 10
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Semiring.mul_zero",
+          "kind": "theorem",
+          "prereq_count": 11
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "NonUnitalNonAssocSemiring.mul_zero",
+          "kind": "theorem",
+          "prereq_count": 10
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Semiring.mul_zero",
+          "kind": "theorem",
+          "prereq_count": 11
+        }
+      ]
+    },
+    {
+      "canonical_key": "mulzeroclass",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "MulZeroClass",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "MulZeroClass",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "nat",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Nat",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Nat",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "natcast",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "NatCast",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "NatCast.natCast",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "NatCast",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "NatCast.natCast",
+          "kind": "definition",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "natcast_succ",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Semiring.natCast_succ",
+          "kind": "theorem",
+          "prereq_count": 16
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Semiring.natCast_succ",
+          "kind": "theorem",
+          "prereq_count": 16
+        }
+      ]
+    },
+    {
+      "canonical_key": "natcast_zero",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Semiring.natCast_zero",
+          "kind": "theorem",
+          "prereq_count": 11
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Semiring.natCast_zero",
+          "kind": "theorem",
+          "prereq_count": 11
+        }
+      ]
+    },
+    {
+      "canonical_key": "neg",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Neg",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Neg.neg",
+          "kind": "definition",
+          "prereq_count": 1
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Neg",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Neg.neg",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "neg_add_cancel",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "AddGroupWithOne.neg_add_cancel",
+          "kind": "theorem",
+          "prereq_count": 12
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Ring.neg_add_cancel",
+          "kind": "theorem",
+          "prereq_count": 13
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "AddGroupWithOne.neg_add_cancel",
+          "kind": "theorem",
+          "prereq_count": 12
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Ring.neg_add_cancel",
+          "kind": "theorem",
+          "prereq_count": 13
+        }
+      ]
+    },
+    {
+      "canonical_key": "negsucc",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Int.negSucc",
+          "kind": "constructor",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Int.negSucc",
+          "kind": "constructor",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "newreductionspanningdata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-lib-new-milestones",
+          "node_id": "RH.LibNew.NewReductionSpanningData",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "newreductionspanninghold",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-lib-new-milestones",
+          "node_id": "RH.LibNew.newReductionSpanningHold",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "nonassocsemiring",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "NonAssocSemiring",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "NonAssocSemiring",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "nonunitalnonassocsemiring",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "NonUnitalNonAssocSemiring",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "NonUnitalNonAssocSemiring",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "ofnat",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Int.ofNat",
+          "kind": "constructor",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "OfNat",
+          "kind": "inductive",
+          "prereq_count": 1
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "OfNat.ofNat",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Int.ofNat",
+          "kind": "constructor",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "OfNat",
+          "kind": "inductive",
+          "prereq_count": 1
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "OfNat.ofNat",
+          "kind": "definition",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "one",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "One",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "One.one",
+          "kind": "definition",
+          "prereq_count": 1
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "One",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "One.one",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "one_mul",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Monoid.one_mul",
+          "kind": "theorem",
+          "prereq_count": 8
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Monoid.one_mul",
+          "kind": "theorem",
+          "prereq_count": 8
+        }
+      ]
+    },
+    {
+      "canonical_key": "outparam",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "outParam",
+          "kind": "definition",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "outParam",
+          "kind": "definition",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "padichodgecomparisondata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-classfield-galois-padic",
+          "node_id": "RH.ClassFieldGaloisPadic.PadicHodgeComparisonData",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "partialorder",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "PartialOrder",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "PartialOrder",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "pprod",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "PProd",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "PProd",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "preorder",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Preorder",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Preorder",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "punit",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "PUnit",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "PUnit",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
       "canonical_key": "rankoneassemblydata",
       "proof_count": 1,
       "nodes": [
@@ -616,6 +3245,24 @@
       ]
     },
     {
+      "canonical_key": "rec",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Nat.rec",
+          "kind": "recursor",
+          "prereq_count": 3
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Nat.rec",
+          "kind": "recursor",
+          "prereq_count": 3
+        }
+      ]
+    },
+    {
       "canonical_key": "riemannzetazerosonline",
       "proof_count": 1,
       "nodes": [
@@ -623,6 +3270,54 @@
           "proof_label": "rh-statements",
           "node_id": "RiemannZetaZerosOnLine",
           "kind": "definition",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "right_distrib",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "NonUnitalNonAssocSemiring.right_distrib",
+          "kind": "theorem",
+          "prereq_count": 10
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Semiring.right_distrib",
+          "kind": "theorem",
+          "prereq_count": 11
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "NonUnitalNonAssocSemiring.right_distrib",
+          "kind": "theorem",
+          "prereq_count": 10
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Semiring.right_distrib",
+          "kind": "theorem",
+          "prereq_count": 11
+        }
+      ]
+    },
+    {
+      "canonical_key": "ring",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Ring",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Ring",
+          "kind": "inductive",
           "prereq_count": 0
         }
       ]
@@ -652,6 +3347,30 @@
       ]
     },
     {
+      "canonical_key": "selmerandperiodhold",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-classfield-cohomology",
+          "node_id": "RH.ClassFieldCohomology.selmerAndPeriodHold",
+          "kind": "definition",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "selmercocycledata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-classfield-cohomology",
+          "node_id": "RH.ClassFieldCohomology.SelmerCocycleData",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
       "canonical_key": "selmerdata",
       "proof_count": 1,
       "nodes": [
@@ -676,6 +3395,18 @@
       ]
     },
     {
+      "canonical_key": "selmergaloisbounddata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-new-congruences",
+          "node_id": "RH.NewCongruences.SelmerGaloisBoundData",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
       "canonical_key": "selmergroup",
       "proof_count": 1,
       "nodes": [
@@ -688,6 +3419,294 @@
       ]
     },
     {
+      "canonical_key": "semilatticeinf",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "SemilatticeInf",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "SemilatticeInf",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "semilatticesup",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "SemilatticeSup",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "SemilatticeSup",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "semiring",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Semiring",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Semiring",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "set",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Set",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Set",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "shimuracmdiscretehold",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-shimura-cm-discrete",
+          "node_id": "RH.ShimuraCMDiscrete.shimuraCMDiscreteHold",
+          "kind": "definition",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "shimuraintegraldata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-shimura-cm-discrete",
+          "node_id": "RH.ShimuraCMDiscrete.ShimuraIntegralData",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "shimuraperioddatum",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-shimura-siegel-weil",
+          "node_id": "RH.ShimuraSiegelWeil.ShimuraPeriodDatum",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "skinnerurbankatostatement",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-port",
+          "node_id": "BSD.TrackB.SkinnerUrbanKatoStatement",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "smul",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "SMul",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "SMul.smul",
+          "kind": "definition",
+          "prereq_count": 1
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "SMul",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "SMul.smul",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "spanningandupperboundhold",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-new-spanning-upperbound",
+          "node_id": "RH.NewSpanningUpperBound.spanningAndUpperBoundHold",
+          "kind": "definition",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "spanningframedata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-new-spanning-upperbound",
+          "node_id": "RH.NewSpanningUpperBound.SpanningFrameData",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "sub",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Sub",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Sub.sub",
+          "kind": "definition",
+          "prereq_count": 1
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Sub",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Sub.sub",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "sub_eq_add_neg",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "AddGroupWithOne.sub_eq_add_neg",
+          "kind": "theorem",
+          "prereq_count": 12
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Ring.sub_eq_add_neg",
+          "kind": "theorem",
+          "prereq_count": 13
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "AddGroupWithOne.sub_eq_add_neg",
+          "kind": "theorem",
+          "prereq_count": 12
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Ring.sub_eq_add_neg",
+          "kind": "theorem",
+          "prereq_count": 13
+        }
+      ]
+    },
+    {
+      "canonical_key": "subnegmonoid",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "SubNegMonoid",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "SubNegMonoid",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "succ",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Nat.succ",
+          "kind": "constructor",
+          "prereq_count": 1
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Nat.succ",
+          "kind": "constructor",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "sup",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "SemilatticeSup.sup",
+          "kind": "definition",
+          "prereq_count": 1
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "SemilatticeSup.sup",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
       "canonical_key": "targetinterface",
       "proof_count": 1,
       "nodes": [
@@ -696,6 +3715,30 @@
           "node_id": "BSD.L0.TargetInterface.solution",
           "kind": "theorem",
           "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "thetaandshimurahold",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-shimura-siegel-weil",
+          "node_id": "RH.ShimuraSiegelWeil.thetaAndShimuraHold",
+          "kind": "definition",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "thetaliftdatum",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-shimura-siegel-weil",
+          "node_id": "RH.ShimuraSiegelWeil.ThetaLiftDatum",
+          "kind": "inductive",
+          "prereq_count": 0
         }
       ]
     },
@@ -720,6 +3763,30 @@
           "node_id": "BSD.Thm_A_GZ_Height.solution",
           "kind": "theorem",
           "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_a_gz_kolyvagin",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a-port",
+          "node_id": "BSD.TrackA.Thm_A_GZ_Kolyvagin.solution",
+          "kind": "theorem",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_a_gz_kolyvagin_bound",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a-gz-kolyvagin",
+          "node_id": "BSD.TrackA.GZ.Thm_A_GZ_Kolyvagin_Bound.solution",
+          "kind": "theorem",
+          "prereq_count": 1
         }
       ]
     },
@@ -772,6 +3839,30 @@
       ]
     },
     {
+      "canonical_key": "thm_b_gu22_kato",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-port",
+          "node_id": "BSD.TrackB.Thm_B_GU22_Kato.solution",
+          "kind": "theorem",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_b_iwasawa_gu22_bridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-iwasawa-gu22",
+          "node_id": "BSD.TrackB.Iwasawa.Thm_B_Iwasawa_GU22_Bridge.solution",
+          "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
       "canonical_key": "thm_b_kato_divisibility",
       "proof_count": 1,
       "nodes": [
@@ -820,14 +3911,14 @@
       ]
     },
     {
-      "canonical_key": "thm_c_gu31_divisibility",
+      "canonical_key": "thm_c_gu31_divisibility_root",
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd-track-c-gu31",
-          "node_id": "BSD.Thm_C_GU31_Divisibility.solution",
+          "proof_label": "bsd-track-c-gu31-div-root",
+          "node_id": "BSD.TrackC.GU31DivRoot.Thm_C_GU31_Divisibility_Root.solution",
           "kind": "theorem",
-          "prereq_count": 2
+          "prereq_count": 1
         }
       ]
     },
@@ -852,6 +3943,18 @@
           "node_id": "BSD.Thm_C_Klingen_Eisenstein.solution",
           "kind": "theorem",
           "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_c_klingen_gu31_bridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-c-klingen-gu31",
+          "node_id": "BSD.TrackC.KlingenGU31.Thm_C_Klingen_GU31_Bridge.solution",
+          "kind": "theorem",
+          "prereq_count": 1
         }
       ]
     },
@@ -892,6 +3995,126 @@
       ]
     },
     {
+      "canonical_key": "thm_rh_adelic_weil_siegel",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-adelic-weil-siegel",
+          "node_id": "RH.AdelicWeilSiegel.Thm_RH_Adelic_Weil_Siegel.solution",
+          "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_rh_classfield_cohomology",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-classfield-cohomology",
+          "node_id": "RH.ClassFieldCohomology.Thm_RH_ClassField_Cohomology.solution",
+          "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_rh_classfield_galois_padic",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-classfield-galois-padic",
+          "node_id": "RH.ClassFieldGaloisPadic.Thm_RH_ClassField_Galois_Padic.solution",
+          "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_rh_lib_analytic_gl_general",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-lib-analytic-gl-general",
+          "node_id": "RH.LibAnalyticGLGeneral.Thm_RH_Lib_Analytic_GL_General.solution",
+          "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_rh_libnew_milestones",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-lib-new-milestones",
+          "node_id": "RH.LibNew.Thm_RH_LibNew_Milestones.solution",
+          "kind": "theorem",
+          "prereq_count": 5
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_rh_new_congruences",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-new-congruences",
+          "node_id": "RH.NewCongruences.Thm_RH_New_Congruences.solution",
+          "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_rh_new_det_lift_deriv_red",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-new-det-lift-deriv-red",
+          "node_id": "RH.NewDetLiftDerivRed.Thm_RH_New_Det_Lift_Deriv_Red.solution",
+          "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_rh_new_spanning_upperbound",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-new-spanning-upperbound",
+          "node_id": "RH.NewSpanningUpperBound.Thm_RH_New_Spanning_UpperBound.solution",
+          "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_rh_shimura_cm_discrete",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-shimura-cm-discrete",
+          "node_id": "RH.ShimuraCMDiscrete.Thm_RH_Shimura_CM_Discrete.solution",
+          "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_rh_shimura_siegelweil",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-shimura-siegel-weil",
+          "node_id": "RH.ShimuraSiegelWeil.Thm_RH_Shimura_SiegelWeil.solution",
+          "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
       "canonical_key": "thm_riemannzetazerosonline",
       "proof_count": 1,
       "nodes": [
@@ -900,6 +4123,804 @@
           "node_id": "RH.Thm_RiemannZetaZerosOnLine.solution",
           "kind": "theorem",
           "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "toadd",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "AddMonoid.toAdd",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "AddMonoid.toAdd",
+          "kind": "definition",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "toaddcommmonoid",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "NonUnitalNonAssocSemiring.toAddCommMonoid",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Semiring.toAddCommMonoid",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "NonUnitalNonAssocSemiring.toAddCommMonoid",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Semiring.toAddCommMonoid",
+          "kind": "definition",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "toaddgroup",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "AddGroupWithOne.toAddGroup",
+          "kind": "definition",
+          "prereq_count": 14
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "AddGroupWithOne.toAddGroup",
+          "kind": "definition",
+          "prereq_count": 14
+        }
+      ]
+    },
+    {
+      "canonical_key": "toaddgroupwithone",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Ring.toAddGroupWithOne",
+          "kind": "definition",
+          "prereq_count": 23
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Ring.toAddGroupWithOne",
+          "kind": "definition",
+          "prereq_count": 23
+        }
+      ]
+    },
+    {
+      "canonical_key": "toaddmonoid",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "AddCommMonoid.toAddMonoid",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "AddMonoidWithOne.toAddMonoid",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "SubNegMonoid.toAddMonoid",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "AddCommMonoid.toAddMonoid",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "AddMonoidWithOne.toAddMonoid",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "SubNegMonoid.toAddMonoid",
+          "kind": "definition",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "toaddmonoidwithone",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "AddGroupWithOne.toAddMonoidWithOne",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "AddGroupWithOne.toAddMonoidWithOne",
+          "kind": "definition",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "todistrib",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "NonUnitalNonAssocSemiring.toDistrib",
+          "kind": "definition",
+          "prereq_count": 9
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "NonUnitalNonAssocSemiring.toDistrib",
+          "kind": "definition",
+          "prereq_count": 9
+        }
+      ]
+    },
+    {
+      "canonical_key": "tointcast",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Ring.toIntCast",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Ring.toIntCast",
+          "kind": "definition",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "tolattice",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "DistribLattice.toLattice",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "LinearOrder.toLattice",
+          "kind": "definition",
+          "prereq_count": 15
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "DistribLattice.toLattice",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "LinearOrder.toLattice",
+          "kind": "definition",
+          "prereq_count": 15
+        }
+      ]
+    },
+    {
+      "canonical_key": "tole",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Preorder.toLE",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Preorder.toLE",
+          "kind": "definition",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "tolt",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Preorder.toLT",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Preorder.toLT",
+          "kind": "definition",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "tomax",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "LinearOrder.toMax",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "SemilatticeSup.toMax",
+          "kind": "definition",
+          "prereq_count": 4
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "LinearOrder.toMax",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "SemilatticeSup.toMax",
+          "kind": "definition",
+          "prereq_count": 4
+        }
+      ]
+    },
+    {
+      "canonical_key": "tomin",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "LinearOrder.toMin",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "SemilatticeInf.toMin",
+          "kind": "definition",
+          "prereq_count": 4
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "LinearOrder.toMin",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "SemilatticeInf.toMin",
+          "kind": "definition",
+          "prereq_count": 4
+        }
+      ]
+    },
+    {
+      "canonical_key": "tomonoid",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Semiring.toMonoid",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Semiring.toMonoid",
+          "kind": "definition",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "tomul",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Distrib.toMul",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Monoid.toMul",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "NonUnitalNonAssocSemiring.toMul",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Distrib.toMul",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Monoid.toMul",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "NonUnitalNonAssocSemiring.toMul",
+          "kind": "definition",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "tomulzeroclass",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "NonUnitalNonAssocSemiring.toMulZeroClass",
+          "kind": "definition",
+          "prereq_count": 9
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "NonUnitalNonAssocSemiring.toMulZeroClass",
+          "kind": "definition",
+          "prereq_count": 9
+        }
+      ]
+    },
+    {
+      "canonical_key": "tonatcast",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "AddMonoidWithOne.toNatCast",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Semiring.toNatCast",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "AddMonoidWithOne.toNatCast",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Semiring.toNatCast",
+          "kind": "definition",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "toneg",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "AddGroupWithOne.toNeg",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Ring.toNeg",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "SubNegMonoid.toNeg",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "AddGroupWithOne.toNeg",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Ring.toNeg",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "SubNegMonoid.toNeg",
+          "kind": "definition",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "tononassocsemiring",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Semiring.toNonAssocSemiring",
+          "kind": "definition",
+          "prereq_count": 17
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Semiring.toNonAssocSemiring",
+          "kind": "definition",
+          "prereq_count": 17
+        }
+      ]
+    },
+    {
+      "canonical_key": "tononunitalnonassocsemiring",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "NonAssocSemiring.toNonUnitalNonAssocSemiring",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "NonAssocSemiring.toNonUnitalNonAssocSemiring",
+          "kind": "definition",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "toofnat0",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Zero.toOfNat0",
+          "kind": "definition",
+          "prereq_count": 4
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Zero.toOfNat0",
+          "kind": "definition",
+          "prereq_count": 4
+        }
+      ]
+    },
+    {
+      "canonical_key": "toofnat1",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "One.toOfNat1",
+          "kind": "definition",
+          "prereq_count": 4
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "One.toOfNat1",
+          "kind": "definition",
+          "prereq_count": 4
+        }
+      ]
+    },
+    {
+      "canonical_key": "toone",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Monoid.toOne",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Monoid.toOne",
+          "kind": "definition",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "topartialorder",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "LinearOrder.toPartialOrder",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "SemilatticeInf.toPartialOrder",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "SemilatticeSup.toPartialOrder",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "LinearOrder.toPartialOrder",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "SemilatticeInf.toPartialOrder",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "SemilatticeSup.toPartialOrder",
+          "kind": "definition",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "topreorder",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "PartialOrder.toPreorder",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "PartialOrder.toPreorder",
+          "kind": "definition",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "tosemilatticeinf",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Lattice.toSemilatticeInf",
+          "kind": "definition",
+          "prereq_count": 9
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Lattice.toSemilatticeInf",
+          "kind": "definition",
+          "prereq_count": 9
+        }
+      ]
+    },
+    {
+      "canonical_key": "tosemilatticesup",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Lattice.toSemilatticeSup",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Lattice.toSemilatticeSup",
+          "kind": "definition",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "tosemiring",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Ring.toSemiring",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Ring.toSemiring",
+          "kind": "definition",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "tosmul",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "ZSMul.toSMul",
+          "kind": "definition",
+          "prereq_count": 5
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "ZSMul.toSMul",
+          "kind": "definition",
+          "prereq_count": 5
+        }
+      ]
+    },
+    {
+      "canonical_key": "tosub",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "AddGroupWithOne.toSub",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Ring.toSub",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "SubNegMonoid.toSub",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "AddGroupWithOne.toSub",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Ring.toSub",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "SubNegMonoid.toSub",
+          "kind": "definition",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "tosubnegmonoid",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "AddGroup.toSubNegMonoid",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "AddGroup.toSubNegMonoid",
+          "kind": "definition",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "tozero",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "AddMonoid.toZero",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "MulZeroClass.toZero",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "AddMonoid.toZero",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "MulZeroClass.toZero",
+          "kind": "definition",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "tozsmul",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "AddGroupWithOne.toZSMul",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Ring.toZSMul",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "AddGroupWithOne.toZSMul",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Ring.toZSMul",
+          "kind": "definition",
+          "prereq_count": 2
         }
       ]
     },
@@ -916,12 +4937,48 @@
       ]
     },
     {
+      "canonical_key": "trackbmainconjecturebridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-iwasawa-gu22",
+          "node_id": "BSD.TrackB.Iwasawa.trackBMainConjectureBridge",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
       "canonical_key": "trackbmainconjecturestatement",
       "proof_count": 1,
       "nodes": [
         {
           "proof_label": "bsd-track-b-root",
           "node_id": "BSD.TrackB.Root.TrackBMainConjectureStatement",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "trackcklingenbridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-c-klingen-gu31",
+          "node_id": "BSD.TrackC.KlingenGU31.trackCKlingenBridge",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "trackcrootcriterion",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-c-gu31-div-root",
+          "node_id": "BSD.TrackC.GU31DivRoot.trackCRootCriterion",
           "kind": "definition",
           "prereq_count": 1
         }
@@ -960,6 +5017,228 @@
           "node_id": "BSD.TrackB.SUTwoVarDiv.TwoVarDivStatement",
           "kind": "definition",
           "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "unit",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "PUnit.unit",
+          "kind": "constructor",
+          "prereq_count": 1
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "PUnit.unit",
+          "kind": "constructor",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "weiloscillatordata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-adelic-weil-siegel",
+          "node_id": "RH.AdelicWeilSiegel.WeilOscillatorData",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "zero",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Nat.zero",
+          "kind": "constructor",
+          "prereq_count": 1
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Zero",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Zero.zero",
+          "kind": "definition",
+          "prereq_count": 1
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Nat.zero",
+          "kind": "constructor",
+          "prereq_count": 1
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Zero",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Zero.zero",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "zero_mul",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "NonUnitalNonAssocSemiring.zero_mul",
+          "kind": "theorem",
+          "prereq_count": 10
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Semiring.zero_mul",
+          "kind": "theorem",
+          "prereq_count": 11
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "NonUnitalNonAssocSemiring.zero_mul",
+          "kind": "theorem",
+          "prereq_count": 10
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Semiring.zero_mul",
+          "kind": "theorem",
+          "prereq_count": 11
+        }
+      ]
+    },
+    {
+      "canonical_key": "zsmul",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "ZSMul",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "ZSMul.zsmul",
+          "kind": "definition",
+          "prereq_count": 2
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "ZSMul",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "ZSMul.zsmul",
+          "kind": "definition",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "zsmul_neg'",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "AddGroupWithOne.zsmul_neg'",
+          "kind": "theorem",
+          "prereq_count": 14
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Ring.zsmul_neg'",
+          "kind": "theorem",
+          "prereq_count": 14
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "AddGroupWithOne.zsmul_neg'",
+          "kind": "theorem",
+          "prereq_count": 14
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Ring.zsmul_neg'",
+          "kind": "theorem",
+          "prereq_count": 14
+        }
+      ]
+    },
+    {
+      "canonical_key": "zsmul_succ'",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "AddGroupWithOne.zsmul_succ'",
+          "kind": "theorem",
+          "prereq_count": 16
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Ring.zsmul_succ'",
+          "kind": "theorem",
+          "prereq_count": 17
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "AddGroupWithOne.zsmul_succ'",
+          "kind": "theorem",
+          "prereq_count": 16
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Ring.zsmul_succ'",
+          "kind": "theorem",
+          "prereq_count": 17
+        }
+      ]
+    },
+    {
+      "canonical_key": "zsmul_zero'",
+      "proof_count": 2,
+      "nodes": [
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "AddGroupWithOne.zsmul_zero'",
+          "kind": "theorem",
+          "prereq_count": 13
+        },
+        {
+          "proof_label": "rh-isotropic-splitting",
+          "node_id": "Ring.zsmul_zero'",
+          "kind": "theorem",
+          "prereq_count": 14
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "AddGroupWithOne.zsmul_zero'",
+          "kind": "theorem",
+          "prereq_count": 13
+        },
+        {
+          "proof_label": "rh-label-characters",
+          "node_id": "Ring.zsmul_zero'",
+          "kind": "theorem",
+          "prereq_count": 14
         }
       ]
     }

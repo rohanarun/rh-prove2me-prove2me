@@ -3,7 +3,7 @@
   "pipeline_head": "7a426e9",
   "target_api": "https://prove2.me/api/v1",
   "live_api_status": "BLOCKED_BY_SANDBOX_NETWORK",
-  "reason": "Sandbox blocks outbound https://prove2.me/api/v1 and PROVE2ME_API_KEY is unset; RH New/Determinant/OneLift/Derivatives/Reduction/Appendix cards are staged for --push.",
+  "reason": "Sandbox blocks outbound https://prove2.me/api/v1 and PROVE2ME_API_KEY is unset; BSD Track C GU(3,1) Divisibility & Root cards are staged for --push.",
   "published_items": [
     {
       "kind": "definition",
@@ -759,7 +759,20 @@
         "RH.NewDetLiftDerivRed.Thm_RH_New_Det_Lift_Deriv_Red.solution"
       ],
       "live_status": "STAGED_PENDING_NETWORK_AND_KEY"
+    },
+    {
+      "track": "bsd-track-c-gu31-div-root",
+      "manifest_prefix": "bsd_track_c_gu31_div_root",
+      "batch_count": 4,
+      "card_count": 4,
+      "card_ids": [
+        "BSD.TrackC.GU31DivRoot.GU31DivisibilityDatum",
+        "BSD.TrackC.GU31DivRoot.GU31RootDatum",
+        "BSD.TrackC.GU31DivRoot.trackCRootCriterion",
+        "BSD.TrackC.GU31DivRoot.Thm_C_GU31_Divisibility_Root.solution"
+      ],
+      "live_status": "STAGED_PENDING_NETWORK_AND_KEY"
     }
   ],
-  "total_staged_cards": 510
+  "total_staged_cards": 514
 }

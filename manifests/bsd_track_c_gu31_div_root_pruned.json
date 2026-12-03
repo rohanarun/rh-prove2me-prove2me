@@ -1,0 +1,43 @@
+{
+  "targets": [
+    "BSD.TrackC.GU31DivRoot.Thm_C_GU31_Divisibility_Root.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "BSD.TrackC.GU31DivRoot.GU31DivisibilityDatum",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackC.GU31DivRoot.GU31RootDatum",
+      "kind": "inductive",
+      "depends_on_type": [
+        "BSD.TrackC.GU31DivRoot.GU31DivisibilityDatum"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackC.GU31DivRoot.GU31DivisibilityDatum"
+      ]
+    },
+    {
+      "id": "BSD.TrackC.GU31DivRoot.Thm_C_GU31_Divisibility_Root.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackC.GU31DivRoot.trackCRootCriterion"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackC.GU31DivRoot.trackCRootCriterion",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.TrackC.GU31DivRoot.GU31RootDatum"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackC.GU31DivRoot.GU31RootDatum"
+      ]
+    }
+  ]
+}
