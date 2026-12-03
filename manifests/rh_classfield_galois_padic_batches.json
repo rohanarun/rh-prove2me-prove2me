@@ -1,0 +1,15 @@
+{
+  "batch_count": 3,
+  "batches": [
+    [
+      "RH.ClassFieldGaloisPadic.ClassFieldGaloisData",
+      "RH.ClassFieldGaloisPadic.PadicHodgeComparisonData"
+    ],
+    [
+      "RH.ClassFieldGaloisPadic.classFieldAndPadicHold"
+    ],
+    [
+      "RH.ClassFieldGaloisPadic.Thm_RH_ClassField_Galois_Padic.solution"
+    ]
+  ]
+}

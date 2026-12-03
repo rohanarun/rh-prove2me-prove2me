@@ -1,0 +1,41 @@
+{
+  "targets": [
+    "RH.ClassFieldGaloisPadic.Thm_RH_ClassField_Galois_Padic.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "RH.ClassFieldGaloisPadic.ClassFieldGaloisData",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "RH.ClassFieldGaloisPadic.PadicHodgeComparisonData",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "RH.ClassFieldGaloisPadic.Thm_RH_ClassField_Galois_Padic.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "RH.ClassFieldGaloisPadic.classFieldAndPadicHold"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "RH.ClassFieldGaloisPadic.classFieldAndPadicHold",
+      "kind": "definition",
+      "depends_on_type": [
+        "RH.ClassFieldGaloisPadic.ClassFieldGaloisData",
+        "RH.ClassFieldGaloisPadic.PadicHodgeComparisonData"
+      ],
+      "depends_on_value_pruned": [
+        "RH.ClassFieldGaloisPadic.ClassFieldGaloisData",
+        "RH.ClassFieldGaloisPadic.PadicHodgeComparisonData"
+      ]
+    }
+  ]
+}

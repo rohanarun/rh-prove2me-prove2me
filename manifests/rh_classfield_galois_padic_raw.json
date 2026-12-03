@@ -1,0 +1,41 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "RH.ClassFieldGaloisPadic.Defs",
+    "RH.ClassFieldGaloisPadic.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "RH.ClassFieldGaloisPadic.ClassFieldGaloisData",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "RH.ClassFieldGaloisPadic.PadicHodgeComparisonData",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "RH.ClassFieldGaloisPadic.classFieldAndPadicHold",
+      "kind": "definition",
+      "typeConstants": [
+        "RH.ClassFieldGaloisPadic.ClassFieldGaloisData",
+        "RH.ClassFieldGaloisPadic.PadicHodgeComparisonData"
+      ],
+      "valueConstants": [
+        "RH.ClassFieldGaloisPadic.ClassFieldGaloisData",
+        "RH.ClassFieldGaloisPadic.PadicHodgeComparisonData"
+      ]
+    },
+    {
+      "name": "RH.ClassFieldGaloisPadic.Thm_RH_ClassField_Galois_Padic.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "RH.ClassFieldGaloisPadic.classFieldAndPadicHold"
+      ],
+      "valueConstants": []
+    }
+  ]
+}
