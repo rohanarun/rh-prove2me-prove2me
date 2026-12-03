@@ -1,0 +1,43 @@
+{
+  "targets": [
+    "BSD.TrackB.SUTwoVarDivBridge.Thm_B_SU_TwoVar_Div_Bridge.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "BSD.TrackB.SUTwoVarDivBridge.Thm_B_SU_TwoVar_Div_Bridge.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackB.SUTwoVarDivBridge.twoVarIdealDividesBridge"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackB.SUTwoVarDivBridge.TwoVarCharacteristicBridge",
+      "kind": "inductive",
+      "depends_on_type": [
+        "BSD.TrackB.SUTwoVarDivBridge.TwoVarIwasawaAlgebraDatum"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackB.SUTwoVarDivBridge.TwoVarIwasawaAlgebraDatum"
+      ]
+    },
+    {
+      "id": "BSD.TrackB.SUTwoVarDivBridge.TwoVarIwasawaAlgebraDatum",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackB.SUTwoVarDivBridge.twoVarIdealDividesBridge",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.TrackB.SUTwoVarDivBridge.TwoVarCharacteristicBridge"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackB.SUTwoVarDivBridge.TwoVarCharacteristicBridge"
+      ]
+    }
+  ]
+}

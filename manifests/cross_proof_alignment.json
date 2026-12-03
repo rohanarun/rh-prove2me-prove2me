@@ -201,6 +201,14 @@
       "milestone_count": 3
     },
     {
+      "proof_label": "bsd-track-b-su-twovar-div-bridge",
+      "targets": [
+        "BSD.TrackB.SUTwoVarDivBridge.Thm_B_SU_TwoVar_Div_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
       "proof_label": "bsd-track-b-su-twovar-div",
       "targets": [
         "BSD.Thm_B_SU_TwoVar_Div.solution"
@@ -378,7 +386,7 @@
       "milestone_count": 2
     }
   ],
-  "aligned_group_count": 299,
+  "aligned_group_count": 303,
   "aligned_groups": [
     {
       "canonical_key": "add",
@@ -4239,6 +4247,18 @@
       ]
     },
     {
+      "canonical_key": "thm_b_su_twovar_div_bridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-su-twovar-div-bridge",
+          "node_id": "BSD.TrackB.SUTwoVarDivBridge.Thm_B_SU_TwoVar_Div_Bridge.solution",
+          "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
       "canonical_key": "thm_c_gu31_divisibility_bound",
       "proof_count": 1,
       "nodes": [
@@ -5385,6 +5405,18 @@
       ]
     },
     {
+      "canonical_key": "twovarcharacteristicbridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-su-twovar-div-bridge",
+          "node_id": "BSD.TrackB.SUTwoVarDivBridge.TwoVarCharacteristicBridge",
+          "kind": "inductive",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
       "canonical_key": "twovardivdata",
       "proof_count": 1,
       "nodes": [
@@ -5427,6 +5459,30 @@
         {
           "proof_label": "bsd-track-b-su-cyclotomic-div-bridge",
           "node_id": "BSD.TrackB.SUCyclotomicDivBridge.TwoVariableDivisibilityDatum",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "twovaridealdividesbridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-su-twovar-div-bridge",
+          "node_id": "BSD.TrackB.SUTwoVarDivBridge.twoVarIdealDividesBridge",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "twovariwasawaalgebradatum",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-su-twovar-div-bridge",
+          "node_id": "BSD.TrackB.SUTwoVarDivBridge.TwoVarIwasawaAlgebraDatum",
           "kind": "inductive",
           "prereq_count": 0
         }

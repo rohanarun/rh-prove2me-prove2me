@@ -1,0 +1,17 @@
+{
+  "batch_count": 4,
+  "batches": [
+    [
+      "BSD.TrackB.SUTwoVarDivBridge.TwoVarIwasawaAlgebraDatum"
+    ],
+    [
+      "BSD.TrackB.SUTwoVarDivBridge.TwoVarCharacteristicBridge"
+    ],
+    [
+      "BSD.TrackB.SUTwoVarDivBridge.twoVarIdealDividesBridge"
+    ],
+    [
+      "BSD.TrackB.SUTwoVarDivBridge.Thm_B_SU_TwoVar_Div_Bridge.solution"
+    ]
+  ]
+}
