@@ -3,7 +3,7 @@
   "pipeline_head": "7a426e9",
   "target_api": "https://prove2.me/api/v1",
   "live_api_status": "BLOCKED_BY_SANDBOX_NETWORK",
-  "reason": "Sandbox blocks outbound https://prove2.me/api/v1 and PROVE2ME_API_KEY is unset; all RH Shimura/Siegel-Weil and BSD Track C Klingen/GU(3,1) cards are staged for --push.",
+  "reason": "Sandbox blocks outbound https://prove2.me/api/v1 and PROVE2ME_API_KEY is unset; RH Adelic/Weil/Siegel-Weil cards are staged for --push.",
   "published_items": [
     {
       "kind": "definition",
@@ -668,7 +668,20 @@
         "BSD.TrackC.KlingenGU31.Thm_C_Klingen_GU31_Bridge.solution"
       ],
       "live_status": "STAGED_PENDING_NETWORK_AND_KEY"
+    },
+    {
+      "track": "rh-adelic-weil-siegel",
+      "manifest_prefix": "rh_adelic_weil_siegel",
+      "batch_count": 3,
+      "card_count": 4,
+      "card_ids": [
+        "RH.AdelicWeilSiegel.AdelicQuotaData",
+        "RH.AdelicWeilSiegel.WeilOscillatorData",
+        "RH.AdelicWeilSiegel.adelicAndWeilHold",
+        "RH.AdelicWeilSiegel.Thm_RH_Adelic_Weil_Siegel.solution"
+      ],
+      "live_status": "STAGED_PENDING_NETWORK_AND_KEY"
     }
   ],
-  "total_staged_cards": 482
+  "total_staged_cards": 486
 }

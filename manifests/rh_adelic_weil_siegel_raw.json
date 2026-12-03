@@ -1,0 +1,41 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "RH.AdelicWeilSiegel.Defs",
+    "RH.AdelicWeilSiegel.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "RH.AdelicWeilSiegel.AdelicQuotaData",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "RH.AdelicWeilSiegel.WeilOscillatorData",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "RH.AdelicWeilSiegel.adelicAndWeilHold",
+      "kind": "definition",
+      "typeConstants": [
+        "RH.AdelicWeilSiegel.AdelicQuotaData",
+        "RH.AdelicWeilSiegel.WeilOscillatorData"
+      ],
+      "valueConstants": [
+        "RH.AdelicWeilSiegel.AdelicQuotaData",
+        "RH.AdelicWeilSiegel.WeilOscillatorData"
+      ]
+    },
+    {
+      "name": "RH.AdelicWeilSiegel.Thm_RH_Adelic_Weil_Siegel.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "RH.AdelicWeilSiegel.adelicAndWeilHold"
+      ],
+      "valueConstants": []
+    }
+  ]
+}

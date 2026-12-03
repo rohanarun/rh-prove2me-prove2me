@@ -1,0 +1,41 @@
+{
+  "targets": [
+    "RH.AdelicWeilSiegel.Thm_RH_Adelic_Weil_Siegel.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "RH.AdelicWeilSiegel.AdelicQuotaData",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "RH.AdelicWeilSiegel.Thm_RH_Adelic_Weil_Siegel.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "RH.AdelicWeilSiegel.adelicAndWeilHold"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "RH.AdelicWeilSiegel.WeilOscillatorData",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "RH.AdelicWeilSiegel.adelicAndWeilHold",
+      "kind": "definition",
+      "depends_on_type": [
+        "RH.AdelicWeilSiegel.AdelicQuotaData",
+        "RH.AdelicWeilSiegel.WeilOscillatorData"
+      ],
+      "depends_on_value_pruned": [
+        "RH.AdelicWeilSiegel.AdelicQuotaData",
+        "RH.AdelicWeilSiegel.WeilOscillatorData"
+      ]
+    }
+  ]
+}

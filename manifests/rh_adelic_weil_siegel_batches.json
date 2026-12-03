@@ -1,0 +1,15 @@
+{
+  "batch_count": 3,
+  "batches": [
+    [
+      "RH.AdelicWeilSiegel.AdelicQuotaData",
+      "RH.AdelicWeilSiegel.WeilOscillatorData"
+    ],
+    [
+      "RH.AdelicWeilSiegel.adelicAndWeilHold"
+    ],
+    [
+      "RH.AdelicWeilSiegel.Thm_RH_Adelic_Weil_Siegel.solution"
+    ]
+  ]
+}
