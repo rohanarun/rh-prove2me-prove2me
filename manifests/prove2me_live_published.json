@@ -471,6 +471,16 @@
       "status": "PENDING",
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
       "source": "prove2me_port/Theorems/Thm_C_Root.lean (C-Root)"
+    },
+    {
+      "kind": "definition",
+      "name": "BsdTrackARootProp",
+      "theorem_title": "Track A Gross-Zagier and Kolyvagin BSD Assembly Predicate",
+      "job_id": "639fe900-6c83-44ff-ae4c-7f310bb95f0d",
+      "theorem_id": "3d75caa2-19fb-5b85-94f4-019d2a51f8bc",
+      "status": "PUBLISHED",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2me_port/Definitions/BSDTrackARoot.lean (BSD-P2M-TrackA-GZ-Kolyvagin)"
     }
   ]
 }

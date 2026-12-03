@@ -1,0 +1,43 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "BSD.TrackB.KatoDivisibilityBridge.Defs",
+    "BSD.TrackB.KatoDivisibilityBridge.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.TrackB.KatoDivisibilityBridge.KatoZetaElementDatum",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.TrackB.KatoDivisibilityBridge.KatoSelmerDivisibilityBridge",
+      "kind": "inductive",
+      "typeConstants": [
+        "BSD.TrackB.KatoDivisibilityBridge.KatoZetaElementDatum"
+      ],
+      "valueConstants": [
+        "BSD.TrackB.KatoDivisibilityBridge.KatoZetaElementDatum"
+      ]
+    },
+    {
+      "name": "BSD.TrackB.KatoDivisibilityBridge.katoEulerSystemBound",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.TrackB.KatoDivisibilityBridge.KatoSelmerDivisibilityBridge"
+      ],
+      "valueConstants": [
+        "BSD.TrackB.KatoDivisibilityBridge.KatoSelmerDivisibilityBridge"
+      ]
+    },
+    {
+      "name": "BSD.TrackB.KatoDivisibilityBridge.Thm_B_Kato_Divisibility_Bridge.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.TrackB.KatoDivisibilityBridge.katoEulerSystemBound"
+      ],
+      "valueConstants": []
+    }
+  ]
+}

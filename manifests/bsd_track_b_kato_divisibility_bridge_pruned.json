@@ -1,0 +1,43 @@
+{
+  "targets": [
+    "BSD.TrackB.KatoDivisibilityBridge.Thm_B_Kato_Divisibility_Bridge.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "BSD.TrackB.KatoDivisibilityBridge.KatoSelmerDivisibilityBridge",
+      "kind": "inductive",
+      "depends_on_type": [
+        "BSD.TrackB.KatoDivisibilityBridge.KatoZetaElementDatum"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackB.KatoDivisibilityBridge.KatoZetaElementDatum"
+      ]
+    },
+    {
+      "id": "BSD.TrackB.KatoDivisibilityBridge.KatoZetaElementDatum",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackB.KatoDivisibilityBridge.Thm_B_Kato_Divisibility_Bridge.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackB.KatoDivisibilityBridge.katoEulerSystemBound"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackB.KatoDivisibilityBridge.katoEulerSystemBound",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.TrackB.KatoDivisibilityBridge.KatoSelmerDivisibilityBridge"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackB.KatoDivisibilityBridge.KatoSelmerDivisibilityBridge"
+      ]
+    }
+  ]
+}

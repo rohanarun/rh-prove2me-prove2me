@@ -153,6 +153,14 @@
       "milestone_count": 4
     },
     {
+      "proof_label": "bsd-track-b-kato-divisibility-bridge",
+      "targets": [
+        "BSD.TrackB.KatoDivisibilityBridge.Thm_B_Kato_Divisibility_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
       "proof_label": "bsd-track-b-kato-divisibility",
       "targets": [
         "BSD.Thm_B_Kato_Divisibility.solution"
@@ -386,7 +394,7 @@
       "milestone_count": 2
     }
   ],
-  "aligned_group_count": 303,
+  "aligned_group_count": 307,
   "aligned_groups": [
     {
       "canonical_key": "add",
@@ -2087,6 +2095,18 @@
       ]
     },
     {
+      "canonical_key": "katoeulersystembound",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-kato-divisibility-bridge",
+          "node_id": "BSD.TrackB.KatoDivisibilityBridge.katoEulerSystemBound",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
       "canonical_key": "katoeulersystemdata",
       "proof_count": 1,
       "nodes": [
@@ -2095,6 +2115,30 @@
           "node_id": "BSD.TrackB.KatoEulerSystemData",
           "kind": "inductive",
           "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "katoselmerdivisibilitybridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-kato-divisibility-bridge",
+          "node_id": "BSD.TrackB.KatoDivisibilityBridge.KatoSelmerDivisibilityBridge",
+          "kind": "inductive",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "katozetaelementdatum",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-kato-divisibility-bridge",
+          "node_id": "BSD.TrackB.KatoDivisibilityBridge.KatoZetaElementDatum",
+          "kind": "inductive",
+          "prereq_count": 0
         }
       ]
     },
@@ -4195,6 +4239,18 @@
           "node_id": "BSD.Thm_B_Kato_Divisibility.solution",
           "kind": "theorem",
           "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_b_kato_divisibility_bridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-kato-divisibility-bridge",
+          "node_id": "BSD.TrackB.KatoDivisibilityBridge.Thm_B_Kato_Divisibility_Bridge.solution",
+          "kind": "theorem",
+          "prereq_count": 1
         }
       ]
     },

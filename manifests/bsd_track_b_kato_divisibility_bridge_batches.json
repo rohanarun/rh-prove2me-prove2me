@@ -1,0 +1,17 @@
+{
+  "batch_count": 4,
+  "batches": [
+    [
+      "BSD.TrackB.KatoDivisibilityBridge.KatoZetaElementDatum"
+    ],
+    [
+      "BSD.TrackB.KatoDivisibilityBridge.KatoSelmerDivisibilityBridge"
+    ],
+    [
+      "BSD.TrackB.KatoDivisibilityBridge.katoEulerSystemBound"
+    ],
+    [
+      "BSD.TrackB.KatoDivisibilityBridge.Thm_B_Kato_Divisibility_Bridge.solution"
+    ]
+  ]
+}
