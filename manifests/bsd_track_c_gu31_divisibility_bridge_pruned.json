@@ -12,7 +12,7 @@
       "depends_on_value_pruned": []
     },
     {
-      "id": "BSD.TrackC.GU31DivisibilityBridge.GU31SelmerDivisibilityBridge",
+      "id": "BSD.TrackC.GU31DivisibilityBridge.GU31DivisibilityBridge",
       "kind": "inductive",
       "depends_on_type": [
         "BSD.TrackC.GU31DivisibilityBridge.GU31CongruenceDatum"
@@ -25,18 +25,18 @@
       "id": "BSD.TrackC.GU31DivisibilityBridge.Thm_C_GU31_Divisibility_Bridge.solution",
       "kind": "theorem",
       "depends_on_type": [
-        "BSD.TrackC.GU31DivisibilityBridge.gu31DivisibilityBridge"
+        "BSD.TrackC.GU31DivisibilityBridge.gu31CharacteristicDivisibility"
       ],
       "depends_on_value_pruned": []
     },
     {
-      "id": "BSD.TrackC.GU31DivisibilityBridge.gu31DivisibilityBridge",
+      "id": "BSD.TrackC.GU31DivisibilityBridge.gu31CharacteristicDivisibility",
       "kind": "definition",
       "depends_on_type": [
-        "BSD.TrackC.GU31DivisibilityBridge.GU31SelmerDivisibilityBridge"
+        "BSD.TrackC.GU31DivisibilityBridge.GU31DivisibilityBridge"
       ],
       "depends_on_value_pruned": [
-        "BSD.TrackC.GU31DivisibilityBridge.GU31SelmerDivisibilityBridge"
+        "BSD.TrackC.GU31DivisibilityBridge.GU31DivisibilityBridge"
       ]
     }
   ]

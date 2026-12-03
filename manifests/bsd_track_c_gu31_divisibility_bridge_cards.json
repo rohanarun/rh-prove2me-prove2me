@@ -10,7 +10,7 @@
       "prerequisite_batches": {}
     },
     {
-      "card_id": "BSD.TrackC.GU31DivisibilityBridge.GU31SelmerDivisibilityBridge",
+      "card_id": "BSD.TrackC.GU31DivisibilityBridge.GU31DivisibilityBridge",
       "kind": "inductive",
       "batch_index": 1,
       "batch_count": 4,
@@ -22,15 +22,15 @@
       }
     },
     {
-      "card_id": "BSD.TrackC.GU31DivisibilityBridge.gu31DivisibilityBridge",
+      "card_id": "BSD.TrackC.GU31DivisibilityBridge.gu31CharacteristicDivisibility",
       "kind": "definition",
       "batch_index": 2,
       "batch_count": 4,
       "prerequisites": [
-        "BSD.TrackC.GU31DivisibilityBridge.GU31SelmerDivisibilityBridge"
+        "BSD.TrackC.GU31DivisibilityBridge.GU31DivisibilityBridge"
       ],
       "prerequisite_batches": {
-        "BSD.TrackC.GU31DivisibilityBridge.GU31SelmerDivisibilityBridge": 1
+        "BSD.TrackC.GU31DivisibilityBridge.GU31DivisibilityBridge": 1
       }
     },
     {
@@ -39,10 +39,10 @@
       "batch_index": 3,
       "batch_count": 4,
       "prerequisites": [
-        "BSD.TrackC.GU31DivisibilityBridge.gu31DivisibilityBridge"
+        "BSD.TrackC.GU31DivisibilityBridge.gu31CharacteristicDivisibility"
       ],
       "prerequisite_batches": {
-        "BSD.TrackC.GU31DivisibilityBridge.gu31DivisibilityBridge": 2
+        "BSD.TrackC.GU31DivisibilityBridge.gu31CharacteristicDivisibility": 2
       }
     }
   ]

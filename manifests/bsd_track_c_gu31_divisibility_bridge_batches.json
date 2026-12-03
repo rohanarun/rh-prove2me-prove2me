@@ -5,10 +5,10 @@
       "BSD.TrackC.GU31DivisibilityBridge.GU31CongruenceDatum"
     ],
     [
-      "BSD.TrackC.GU31DivisibilityBridge.GU31SelmerDivisibilityBridge"
+      "BSD.TrackC.GU31DivisibilityBridge.GU31DivisibilityBridge"
     ],
     [
-      "BSD.TrackC.GU31DivisibilityBridge.gu31DivisibilityBridge"
+      "BSD.TrackC.GU31DivisibilityBridge.gu31CharacteristicDivisibility"
     ],
     [
       "BSD.TrackC.GU31DivisibilityBridge.Thm_C_GU31_Divisibility_Bridge.solution"
