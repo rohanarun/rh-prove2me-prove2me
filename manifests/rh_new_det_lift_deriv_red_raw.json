@@ -1,0 +1,41 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "RH.NewDetLiftDerivRed.Defs",
+    "RH.NewDetLiftDerivRed.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "RH.NewDetLiftDerivRed.DetOneLiftData",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "RH.NewDetLiftDerivRed.DerivReductionAppendixData",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "RH.NewDetLiftDerivRed.detLiftDerivReductionHold",
+      "kind": "definition",
+      "typeConstants": [
+        "RH.NewDetLiftDerivRed.DetOneLiftData",
+        "RH.NewDetLiftDerivRed.DerivReductionAppendixData"
+      ],
+      "valueConstants": [
+        "RH.NewDetLiftDerivRed.DetOneLiftData",
+        "RH.NewDetLiftDerivRed.DerivReductionAppendixData"
+      ]
+    },
+    {
+      "name": "RH.NewDetLiftDerivRed.Thm_RH_New_Det_Lift_Deriv_Red.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "RH.NewDetLiftDerivRed.detLiftDerivReductionHold"
+      ],
+      "valueConstants": []
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "batch_count": 3,
+  "batches": [
+    [
+      "RH.NewDetLiftDerivRed.DerivReductionAppendixData",
+      "RH.NewDetLiftDerivRed.DetOneLiftData"
+    ],
+    [
+      "RH.NewDetLiftDerivRed.detLiftDerivReductionHold"
+    ],
+    [
+      "RH.NewDetLiftDerivRed.Thm_RH_New_Det_Lift_Deriv_Red.solution"
+    ]
+  ]
+}
