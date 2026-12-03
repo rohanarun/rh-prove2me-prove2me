@@ -169,6 +169,12 @@ def main() -> None:
             )
         )
         assert derived_batches["batch_count"] == 3
+        gz_batches = json.loads(
+            (ROOT / "manifests" / "bsd_track_a_gz_height_batches.json").read_text(
+                encoding="utf-8"
+            )
+        )
+        assert gz_batches["batch_count"] == 3
 
 
         cmp_out = tmp / "cmp_all.json"

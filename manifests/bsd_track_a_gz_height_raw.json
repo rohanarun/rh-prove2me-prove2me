@@ -1,0 +1,44 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "Mathlib"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.TrackA.GZHeight.GZHeightData",
+      "kind": "inductive",
+      "typeConstants": [
+        "LinearOrderedField",
+        "Prop"
+      ],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.TrackA.GZHeight.GrossZagierHeightStatement",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.TrackA.GZHeight.GZHeightData",
+        "LinearOrderedField",
+        "Prop"
+      ],
+      "valueConstants": [
+        "BSD.TrackA.GZHeight.GZHeightData.height_relation_holds",
+        "BSD.TrackA.GZHeight.GZHeightData.neron_tate_height"
+      ]
+    },
+    {
+      "name": "BSD.Thm_A_GZ_Height.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.TrackA.GZHeight.GZHeightData",
+        "BSD.TrackA.GZHeight.GrossZagierHeightStatement",
+        "LinearOrderedField",
+        "Prop"
+      ],
+      "valueConstants": [
+        "BSD.TrackA.GZHeight.GZHeightData",
+        "BSD.TrackA.GZHeight.GrossZagierHeightStatement"
+      ]
+    }
+  ]
+}

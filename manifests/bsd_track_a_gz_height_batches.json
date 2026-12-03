@@ -1,0 +1,14 @@
+{
+  "batch_count": 3,
+  "batches": [
+    [
+      "BSD.TrackA.GZHeight.GZHeightData"
+    ],
+    [
+      "BSD.TrackA.GZHeight.GrossZagierHeightStatement"
+    ],
+    [
+      "BSD.Thm_A_GZ_Height.solution"
+    ]
+  ]
+}

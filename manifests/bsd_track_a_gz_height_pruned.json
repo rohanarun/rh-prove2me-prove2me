@@ -1,0 +1,32 @@
+{
+  "targets": [
+    "BSD.Thm_A_GZ_Height.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 3,
+  "milestones": [
+    {
+      "id": "BSD.Thm_A_GZ_Height.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackA.GZHeight.GZHeightData",
+        "BSD.TrackA.GZHeight.GrossZagierHeightStatement"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackA.GZHeight.GZHeightData",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackA.GZHeight.GrossZagierHeightStatement",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.TrackA.GZHeight.GZHeightData"
+      ],
+      "depends_on_value_pruned": []
+    }
+  ]
+}

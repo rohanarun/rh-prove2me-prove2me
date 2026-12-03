@@ -1,0 +1,39 @@
+{
+  "card_count": 3,
+  "cards": [
+    {
+      "card_id": "BSD.TrackA.GZHeight.GZHeightData",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 3,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "BSD.TrackA.GZHeight.GrossZagierHeightStatement",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 3,
+      "prerequisites": [
+        "BSD.TrackA.GZHeight.GZHeightData"
+      ],
+      "prerequisite_batches": {
+        "BSD.TrackA.GZHeight.GZHeightData": 0
+      }
+    },
+    {
+      "card_id": "BSD.Thm_A_GZ_Height.solution",
+      "kind": "theorem",
+      "batch_index": 2,
+      "batch_count": 3,
+      "prerequisites": [
+        "BSD.TrackA.GZHeight.GZHeightData",
+        "BSD.TrackA.GZHeight.GrossZagierHeightStatement"
+      ],
+      "prerequisite_batches": {
+        "BSD.TrackA.GZHeight.GZHeightData": 0,
+        "BSD.TrackA.GZHeight.GrossZagierHeightStatement": 1
+      }
+    }
+  ]
+}
