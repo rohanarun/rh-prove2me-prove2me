@@ -57,6 +57,14 @@
       "milestone_count": 4
     },
     {
+      "proof_label": "rh-lib-analytic-gl-general",
+      "targets": [
+        "RH.LibAnalyticGLGeneral.Thm_RH_Lib_Analytic_GL_General.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
       "proof_label": "bsd-l0-cm",
       "targets": [
         "BSD.Thm_L0_CM_ConductorInclusion.solution"
@@ -121,7 +129,7 @@
       "milestone_count": 4
     }
   ],
-  "aligned_group_count": 62,
+  "aligned_group_count": 66,
   "aligned_groups": [
     {
       "canonical_key": "adelicandweilhold",
@@ -168,6 +176,30 @@
           "node_id": "RH.LibNew.adelicTraceHold",
           "kind": "definition",
           "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "analyticandtransferhold",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-lib-analytic-gl-general",
+          "node_id": "RH.LibAnalyticGLGeneral.analyticAndTransferHold",
+          "kind": "definition",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "analyticzerobounddata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-lib-analytic-gl-general",
+          "node_id": "RH.LibAnalyticGLGeneral.AnalyticZeroBoundData",
+          "kind": "inductive",
+          "prereq_count": 0
         }
       ]
     },
@@ -556,6 +588,18 @@
       ]
     },
     {
+      "canonical_key": "representationtransferdata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-lib-analytic-gl-general",
+          "node_id": "RH.LibAnalyticGLGeneral.RepresentationTransferData",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
       "canonical_key": "riemannzetazerosonline",
       "proof_count": 1,
       "nodes": [
@@ -778,6 +822,18 @@
         {
           "proof_label": "rh-classfield-galois-padic",
           "node_id": "RH.ClassFieldGaloisPadic.Thm_RH_ClassField_Galois_Padic.solution",
+          "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_rh_lib_analytic_gl_general",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-lib-analytic-gl-general",
+          "node_id": "RH.LibAnalyticGLGeneral.Thm_RH_Lib_Analytic_GL_General.solution",
           "kind": "theorem",
           "prereq_count": 1
         }

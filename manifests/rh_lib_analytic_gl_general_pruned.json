@@ -1,0 +1,41 @@
+{
+  "targets": [
+    "RH.LibAnalyticGLGeneral.Thm_RH_Lib_Analytic_GL_General.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "RH.LibAnalyticGLGeneral.AnalyticCyclotomicData",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "RH.LibAnalyticGLGeneral.GLnLocalGeneralData",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "RH.LibAnalyticGLGeneral.Thm_RH_Lib_Analytic_GL_General.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "RH.LibAnalyticGLGeneral.analyticAndGLGeneralHold"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "RH.LibAnalyticGLGeneral.analyticAndGLGeneralHold",
+      "kind": "definition",
+      "depends_on_type": [
+        "RH.LibAnalyticGLGeneral.AnalyticCyclotomicData",
+        "RH.LibAnalyticGLGeneral.GLnLocalGeneralData"
+      ],
+      "depends_on_value_pruned": [
+        "RH.LibAnalyticGLGeneral.AnalyticCyclotomicData",
+        "RH.LibAnalyticGLGeneral.GLnLocalGeneralData"
+      ]
+    }
+  ]
+}

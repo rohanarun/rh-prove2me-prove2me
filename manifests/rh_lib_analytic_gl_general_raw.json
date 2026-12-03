@@ -1,0 +1,41 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "RH.LibAnalyticGLGeneral.Defs",
+    "RH.LibAnalyticGLGeneral.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "RH.LibAnalyticGLGeneral.AnalyticCyclotomicData",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "RH.LibAnalyticGLGeneral.GLnLocalGeneralData",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "RH.LibAnalyticGLGeneral.analyticAndGLGeneralHold",
+      "kind": "definition",
+      "typeConstants": [
+        "RH.LibAnalyticGLGeneral.AnalyticCyclotomicData",
+        "RH.LibAnalyticGLGeneral.GLnLocalGeneralData"
+      ],
+      "valueConstants": [
+        "RH.LibAnalyticGLGeneral.AnalyticCyclotomicData",
+        "RH.LibAnalyticGLGeneral.GLnLocalGeneralData"
+      ]
+    },
+    {
+      "name": "RH.LibAnalyticGLGeneral.Thm_RH_Lib_Analytic_GL_General.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "RH.LibAnalyticGLGeneral.analyticAndGLGeneralHold"
+      ],
+      "valueConstants": []
+    }
+  ]
+}

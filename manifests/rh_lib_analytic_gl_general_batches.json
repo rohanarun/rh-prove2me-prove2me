@@ -1,0 +1,15 @@
+{
+  "batch_count": 3,
+  "batches": [
+    [
+      "RH.LibAnalyticGLGeneral.AnalyticCyclotomicData",
+      "RH.LibAnalyticGLGeneral.GLnLocalGeneralData"
+    ],
+    [
+      "RH.LibAnalyticGLGeneral.analyticAndGLGeneralHold"
+    ],
+    [
+      "RH.LibAnalyticGLGeneral.Thm_RH_Lib_Analytic_GL_General.solution"
+    ]
+  ]
+}
