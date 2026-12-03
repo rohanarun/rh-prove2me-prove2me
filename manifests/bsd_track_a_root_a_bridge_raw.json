@@ -1,0 +1,43 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "BSD.TrackA.RootAssemblyBridge.Defs",
+    "BSD.TrackA.RootAssemblyBridge.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.TrackA.RootAssemblyBridge.TrackAGZAndKolyvaginDatum",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.TrackA.RootAssemblyBridge.TrackARankAndShaBridge",
+      "kind": "inductive",
+      "typeConstants": [
+        "BSD.TrackA.RootAssemblyBridge.TrackAGZAndKolyvaginDatum"
+      ],
+      "valueConstants": [
+        "BSD.TrackA.RootAssemblyBridge.TrackAGZAndKolyvaginDatum"
+      ]
+    },
+    {
+      "name": "BSD.TrackA.RootAssemblyBridge.trackARankAndShaAssembly",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.TrackA.RootAssemblyBridge.TrackARankAndShaBridge"
+      ],
+      "valueConstants": [
+        "BSD.TrackA.RootAssemblyBridge.TrackARankAndShaBridge"
+      ]
+    },
+    {
+      "name": "BSD.TrackA.RootAssemblyBridge.Thm_A_Root_A_Bridge.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.TrackA.RootAssemblyBridge.trackARankAndShaAssembly"
+      ],
+      "valueConstants": []
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "batch_count": 4,
+  "batches": [
+    [
+      "BSD.TrackA.RootAssemblyBridge.TrackAGZAndKolyvaginDatum"
+    ],
+    [
+      "BSD.TrackA.RootAssemblyBridge.TrackARankAndShaBridge"
+    ],
+    [
+      "BSD.TrackA.RootAssemblyBridge.trackARankAndShaAssembly"
+    ],
+    [
+      "BSD.TrackA.RootAssemblyBridge.Thm_A_Root_A_Bridge.solution"
+    ]
+  ]
+}

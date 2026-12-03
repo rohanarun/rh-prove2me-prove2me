@@ -121,6 +121,14 @@
       "milestone_count": 5
     },
     {
+      "proof_label": "bsd-track-a-root-a-bridge",
+      "targets": [
+        "BSD.TrackA.RootAssemblyBridge.Thm_A_Root_A_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
       "proof_label": "bsd-track-a-root-assembly",
       "targets": [
         "BSD.TrackA.RootAssembly.Thm_A_Root_Assembly.solution"
@@ -450,7 +458,7 @@
       "milestone_count": 2
     }
   ],
-  "aligned_group_count": 332,
+  "aligned_group_count": 336,
   "aligned_groups": [
     {
       "canonical_key": "add",
@@ -4419,6 +4427,18 @@
       ]
     },
     {
+      "canonical_key": "thm_a_root_a_bridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a-root-a-bridge",
+          "node_id": "BSD.TrackA.RootAssemblyBridge.Thm_A_Root_A_Bridge.solution",
+          "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
       "canonical_key": "thm_a_root_assembly",
       "proof_count": 1,
       "nodes": [
@@ -5669,6 +5689,42 @@
           "node_id": "Ring.toZSMul",
           "kind": "definition",
           "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "trackagzandkolyvagindatum",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a-root-a-bridge",
+          "node_id": "BSD.TrackA.RootAssemblyBridge.TrackAGZAndKolyvaginDatum",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "trackarankandshaassembly",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a-root-a-bridge",
+          "node_id": "BSD.TrackA.RootAssemblyBridge.trackARankAndShaAssembly",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "trackarankandshabridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a-root-a-bridge",
+          "node_id": "BSD.TrackA.RootAssemblyBridge.TrackARankAndShaBridge",
+          "kind": "inductive",
+          "prereq_count": 1
         }
       ]
     },

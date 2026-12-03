@@ -1,0 +1,43 @@
+{
+  "targets": [
+    "BSD.TrackA.RootAssemblyBridge.Thm_A_Root_A_Bridge.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "BSD.TrackA.RootAssemblyBridge.Thm_A_Root_A_Bridge.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackA.RootAssemblyBridge.trackARankAndShaAssembly"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackA.RootAssemblyBridge.TrackAGZAndKolyvaginDatum",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackA.RootAssemblyBridge.TrackARankAndShaBridge",
+      "kind": "inductive",
+      "depends_on_type": [
+        "BSD.TrackA.RootAssemblyBridge.TrackAGZAndKolyvaginDatum"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackA.RootAssemblyBridge.TrackAGZAndKolyvaginDatum"
+      ]
+    },
+    {
+      "id": "BSD.TrackA.RootAssemblyBridge.trackARankAndShaAssembly",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.TrackA.RootAssemblyBridge.TrackARankAndShaBridge"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackA.RootAssemblyBridge.TrackARankAndShaBridge"
+      ]
+    }
+  ]
+}
