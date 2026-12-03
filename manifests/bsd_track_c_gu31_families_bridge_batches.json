@@ -1,0 +1,17 @@
+{
+  "batch_count": 4,
+  "batches": [
+    [
+      "BSD.TrackC.GU31FamiliesBridge.GU31HeckeFamilyDatum"
+    ],
+    [
+      "BSD.TrackC.GU31FamiliesBridge.GU31FamilyBridge"
+    ],
+    [
+      "BSD.TrackC.GU31FamiliesBridge.gu31FamilyInterpolationBridge"
+    ],
+    [
+      "BSD.TrackC.GU31FamiliesBridge.Thm_C_GU31_Families_Bridge.solution"
+    ]
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "BSD.TrackC.GU31FamiliesBridge.Defs",
+    "BSD.TrackC.GU31FamiliesBridge.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.TrackC.GU31FamiliesBridge.GU31HeckeFamilyDatum",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.TrackC.GU31FamiliesBridge.GU31FamilyBridge",
+      "kind": "inductive",
+      "typeConstants": [
+        "BSD.TrackC.GU31FamiliesBridge.GU31HeckeFamilyDatum"
+      ],
+      "valueConstants": [
+        "BSD.TrackC.GU31FamiliesBridge.GU31HeckeFamilyDatum"
+      ]
+    },
+    {
+      "name": "BSD.TrackC.GU31FamiliesBridge.gu31FamilyInterpolationBridge",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.TrackC.GU31FamiliesBridge.GU31FamilyBridge"
+      ],
+      "valueConstants": [
+        "BSD.TrackC.GU31FamiliesBridge.GU31FamilyBridge"
+      ]
+    },
+    {
+      "name": "BSD.TrackC.GU31FamiliesBridge.Thm_C_GU31_Families_Bridge.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.TrackC.GU31FamiliesBridge.gu31FamilyInterpolationBridge"
+      ],
+      "valueConstants": []
+    }
+  ]
+}

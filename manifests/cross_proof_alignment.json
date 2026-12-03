@@ -249,6 +249,14 @@
       "milestone_count": 3
     },
     {
+      "proof_label": "bsd-track-c-gu31-families-bridge",
+      "targets": [
+        "BSD.TrackC.GU31FamiliesBridge.Thm_C_GU31_Families_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
       "proof_label": "bsd-track-c-gu31-families",
       "targets": [
         "BSD.Thm_C_GU31_Families.solution"
@@ -402,7 +410,7 @@
       "milestone_count": 2
     }
   ],
-  "aligned_group_count": 311,
+  "aligned_group_count": 315,
   "aligned_groups": [
     {
       "canonical_key": "add",
@@ -1347,6 +1355,30 @@
       ]
     },
     {
+      "canonical_key": "gu31familybridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-c-gu31-families-bridge",
+          "node_id": "BSD.TrackC.GU31FamiliesBridge.GU31FamilyBridge",
+          "kind": "inductive",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "gu31familyinterpolationbridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-c-gu31-families-bridge",
+          "node_id": "BSD.TrackC.GU31FamiliesBridge.gu31FamilyInterpolationBridge",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
       "canonical_key": "gu31familyspec",
       "proof_count": 1,
       "nodes": [
@@ -1367,6 +1399,18 @@
           "node_id": "BSD.TrackC.GU31Families.GU31FamilyStatement",
           "kind": "definition",
           "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "gu31heckefamilydatum",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-c-gu31-families-bridge",
+          "node_id": "BSD.TrackC.GU31FamiliesBridge.GU31HeckeFamilyDatum",
+          "kind": "inductive",
+          "prereq_count": 0
         }
       ]
     },
@@ -4367,6 +4411,18 @@
           "node_id": "BSD.Thm_C_GU31_Families.solution",
           "kind": "theorem",
           "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_c_gu31_families_bridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-c-gu31-families-bridge",
+          "node_id": "BSD.TrackC.GU31FamiliesBridge.Thm_C_GU31_Families_Bridge.solution",
+          "kind": "theorem",
+          "prereq_count": 1
         }
       ]
     },

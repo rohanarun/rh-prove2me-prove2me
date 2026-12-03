@@ -1,0 +1,43 @@
+{
+  "targets": [
+    "BSD.TrackC.GU31FamiliesBridge.Thm_C_GU31_Families_Bridge.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "BSD.TrackC.GU31FamiliesBridge.GU31FamilyBridge",
+      "kind": "inductive",
+      "depends_on_type": [
+        "BSD.TrackC.GU31FamiliesBridge.GU31HeckeFamilyDatum"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackC.GU31FamiliesBridge.GU31HeckeFamilyDatum"
+      ]
+    },
+    {
+      "id": "BSD.TrackC.GU31FamiliesBridge.GU31HeckeFamilyDatum",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackC.GU31FamiliesBridge.Thm_C_GU31_Families_Bridge.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackC.GU31FamiliesBridge.gu31FamilyInterpolationBridge"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackC.GU31FamiliesBridge.gu31FamilyInterpolationBridge",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.TrackC.GU31FamiliesBridge.GU31FamilyBridge"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackC.GU31FamiliesBridge.GU31FamilyBridge"
+      ]
+    }
+  ]
+}
