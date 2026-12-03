@@ -1,0 +1,32 @@
+{
+  "targets": [
+    "BSD.Thm_B_Root.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 3,
+  "milestones": [
+    {
+      "id": "BSD.Thm_B_Root.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackB.Root.MainConjectureData",
+        "BSD.TrackB.Root.TrackBMainConjectureStatement"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackB.Root.MainConjectureData",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackB.Root.TrackBMainConjectureStatement",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.TrackB.Root.MainConjectureData"
+      ],
+      "depends_on_value_pruned": []
+    }
+  ]
+}

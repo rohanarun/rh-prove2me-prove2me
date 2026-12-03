@@ -1,0 +1,46 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "Mathlib"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.TrackB.Root.MainConjectureData",
+      "kind": "inductive",
+      "typeConstants": [
+        "CommRing",
+        "Ideal",
+        "Prop"
+      ],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.TrackB.Root.TrackBMainConjectureStatement",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.TrackB.Root.MainConjectureData",
+        "CommRing",
+        "Prop"
+      ],
+      "valueConstants": [
+        "BSD.TrackB.Root.MainConjectureData.eisenstein_ideal",
+        "BSD.TrackB.Root.MainConjectureData.euler_system_ideal",
+        "BSD.TrackB.Root.MainConjectureData.main_conjecture_holds"
+      ]
+    },
+    {
+      "name": "BSD.Thm_B_Root.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.TrackB.Root.MainConjectureData",
+        "BSD.TrackB.Root.TrackBMainConjectureStatement",
+        "CommRing",
+        "Prop"
+      ],
+      "valueConstants": [
+        "BSD.TrackB.Root.MainConjectureData",
+        "BSD.TrackB.Root.TrackBMainConjectureStatement"
+      ]
+    }
+  ]
+}

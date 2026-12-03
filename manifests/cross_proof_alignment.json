@@ -9,86 +9,6 @@
       "milestone_count": 2
     },
     {
-      "proof_label": "rh-lib-new-milestones",
-      "targets": [
-        "RH.LibNew.Thm_RH_LibNew_Milestones.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 11
-    },
-    {
-      "proof_label": "rh-classfield-cohomology",
-      "targets": [
-        "RH.ClassFieldCohomology.Thm_RH_ClassField_Cohomology.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "rh-shimura-siegel-weil",
-      "targets": [
-        "RH.ShimuraSiegelWeil.Thm_RH_Shimura_SiegelWeil.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "rh-adelic-weil-siegel",
-      "targets": [
-        "RH.AdelicWeilSiegel.Thm_RH_Adelic_Weil_Siegel.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "rh-classfield-galois-padic",
-      "targets": [
-        "RH.ClassFieldGaloisPadic.Thm_RH_ClassField_Galois_Padic.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "rh-shimura-cm-discrete",
-      "targets": [
-        "RH.ShimuraCMDiscrete.Thm_RH_Shimura_CM_Discrete.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "rh-lib-analytic-gl-general",
-      "targets": [
-        "RH.LibAnalyticGLGeneral.Thm_RH_Lib_Analytic_GL_General.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "rh-new-congruences",
-      "targets": [
-        "RH.NewCongruences.Thm_RH_New_Congruences.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "rh-new-spanning-upperbound",
-      "targets": [
-        "RH.NewSpanningUpperBound.Thm_RH_New_Spanning_UpperBound.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "rh-new-det-lift-deriv-red",
-      "targets": [
-        "RH.NewDetLiftDerivRed.Thm_RH_New_Det_Lift_Deriv_Red.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
       "proof_label": "bsd-l0-cm",
       "targets": [
         "BSD.Thm_L0_CM_ConductorInclusion.solution"
@@ -97,9 +17,65 @@
       "milestone_count": 2
     },
     {
+      "proof_label": "bsd-l0-elliptic-selmer",
+      "targets": [
+        "BSD.Thm_L0_Elliptic_Selmer.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
+    },
+    {
+      "proof_label": "bsd-l0-modularity-galois",
+      "targets": [
+        "BSD.Thm_L0_Modularity_Galois.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
+    },
+    {
       "proof_label": "bsd-l0-foundation",
       "targets": [
         "BSD.L0.TargetInterface.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
+    },
+    {
+      "proof_label": "bsd-track-a-heegner-points",
+      "targets": [
+        "BSD.Thm_A_Heegner_Points.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
+    },
+    {
+      "proof_label": "bsd-track-a-derived-l-value",
+      "targets": [
+        "BSD.Thm_A_Derived_L_Value.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
+    },
+    {
+      "proof_label": "bsd-track-a-gz-height",
+      "targets": [
+        "BSD.Thm_A_GZ_Height.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
+    },
+    {
+      "proof_label": "bsd-track-a-kolyvagin-descent",
+      "targets": [
+        "BSD.Thm_A_Kolyvagin_Descent.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
+    },
+    {
+      "proof_label": "bsd-track-a-root",
+      "targets": [
+        "BSD.Thm_A_Root.solution"
       ],
       "missing_targets": [],
       "milestone_count": 3
@@ -113,12 +89,44 @@
       "milestone_count": 5
     },
     {
-      "proof_label": "bsd-track-a-gz-kolyvagin",
+      "proof_label": "bsd-track-b-gu22-eisenstein",
       "targets": [
-        "BSD.TrackA.GZ.Thm_A_GZ_Kolyvagin_Bound.solution"
+        "BSD.Thm_B_GU22_Eisenstein.solution"
       ],
       "missing_targets": [],
-      "milestone_count": 4
+      "milestone_count": 3
+    },
+    {
+      "proof_label": "bsd-track-b-su-twovar-div",
+      "targets": [
+        "BSD.Thm_B_SU_TwoVar_Div.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
+    },
+    {
+      "proof_label": "bsd-track-b-su-cyclotomic-div",
+      "targets": [
+        "BSD.Thm_B_SU_Cyclotomic_Div.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
+    },
+    {
+      "proof_label": "bsd-track-b-kato-divisibility",
+      "targets": [
+        "BSD.Thm_B_Kato_Divisibility.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
+    },
+    {
+      "proof_label": "bsd-track-b-root",
+      "targets": [
+        "BSD.Thm_B_Root.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
     },
     {
       "proof_label": "bsd-track-b",
@@ -129,14 +137,6 @@
       "milestone_count": 5
     },
     {
-      "proof_label": "bsd-track-b-iwasawa-gu22",
-      "targets": [
-        "BSD.TrackB.Iwasawa.Thm_B_Iwasawa_GU22_Bridge.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
       "proof_label": "bsd-track-c",
       "targets": [
         "BSD.TrackC.Root.solution"
@@ -145,169 +145,25 @@
       "milestone_count": 4
     },
     {
-      "proof_label": "bsd-track-c-klingen-gu31",
+      "proof_label": "bsd-track-c-gu31",
       "targets": [
-        "BSD.TrackC.KlingenGU31.Thm_C_Klingen_GU31_Bridge.solution"
+        "BSD.Thm_C_GU31_Divisibility.solution"
       ],
       "missing_targets": [],
       "milestone_count": 4
     }
   ],
-  "aligned_group_count": 78,
+  "aligned_group_count": 59,
   "aligned_groups": [
     {
-      "canonical_key": "adelicandweilhold",
+      "canonical_key": "analyticrankdata",
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh-adelic-weil-siegel",
-          "node_id": "RH.AdelicWeilSiegel.adelicAndWeilHold",
-          "kind": "definition",
-          "prereq_count": 2
-        }
-      ]
-    },
-    {
-      "canonical_key": "adelicquotadata",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "rh-adelic-weil-siegel",
-          "node_id": "RH.AdelicWeilSiegel.AdelicQuotaData",
+          "proof_label": "bsd-track-a-derived-l-value",
+          "node_id": "BSD.TrackA.DerivedLValue.AnalyticRankData",
           "kind": "inductive",
           "prereq_count": 0
-        }
-      ]
-    },
-    {
-      "canonical_key": "adelictracedata",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "rh-lib-new-milestones",
-          "node_id": "RH.LibNew.AdelicTraceData",
-          "kind": "inductive",
-          "prereq_count": 0
-        }
-      ]
-    },
-    {
-      "canonical_key": "adelictracehold",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "rh-lib-new-milestones",
-          "node_id": "RH.LibNew.adelicTraceHold",
-          "kind": "definition",
-          "prereq_count": 1
-        }
-      ]
-    },
-    {
-      "canonical_key": "analyticandglgeneralhold",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "rh-lib-analytic-gl-general",
-          "node_id": "RH.LibAnalyticGLGeneral.analyticAndGLGeneralHold",
-          "kind": "definition",
-          "prereq_count": 2
-        }
-      ]
-    },
-    {
-      "canonical_key": "analyticcyclotomicdata",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "rh-lib-analytic-gl-general",
-          "node_id": "RH.LibAnalyticGLGeneral.AnalyticCyclotomicData",
-          "kind": "inductive",
-          "prereq_count": 0
-        }
-      ]
-    },
-    {
-      "canonical_key": "analyticzerodata",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "rh-lib-new-milestones",
-          "node_id": "RH.LibNew.AnalyticZeroData",
-          "kind": "inductive",
-          "prereq_count": 0
-        }
-      ]
-    },
-    {
-      "canonical_key": "analyticzerohold",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "rh-lib-new-milestones",
-          "node_id": "RH.LibNew.analyticZeroHold",
-          "kind": "definition",
-          "prereq_count": 1
-        }
-      ]
-    },
-    {
-      "canonical_key": "classfieldandpadichold",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "rh-classfield-galois-padic",
-          "node_id": "RH.ClassFieldGaloisPadic.classFieldAndPadicHold",
-          "kind": "definition",
-          "prereq_count": 2
-        }
-      ]
-    },
-    {
-      "canonical_key": "classfieldgaloisdata",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "rh-classfield-galois-padic",
-          "node_id": "RH.ClassFieldGaloisPadic.ClassFieldGaloisData",
-          "kind": "inductive",
-          "prereq_count": 0
-        }
-      ]
-    },
-    {
-      "canonical_key": "cmanddiscretedata",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "rh-shimura-cm-discrete",
-          "node_id": "RH.ShimuraCMDiscrete.CMAndDiscreteData",
-          "kind": "inductive",
-          "prereq_count": 0
-        }
-      ]
-    },
-    {
-      "canonical_key": "cohomologycomparisondata",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "rh-lib-new-milestones",
-          "node_id": "RH.LibNew.CohomologyComparisonData",
-          "kind": "inductive",
-          "prereq_count": 0
-        }
-      ]
-    },
-    {
-      "canonical_key": "cohomologycomparisonhold",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "rh-lib-new-milestones",
-          "node_id": "RH.LibNew.cohomologyComparisonHold",
-          "kind": "definition",
-          "prereq_count": 1
         }
       ]
     },
@@ -324,26 +180,14 @@
       ]
     },
     {
-      "canonical_key": "congruenceliftingdata",
+      "canonical_key": "cyclotomicdivdata",
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh-new-congruences",
-          "node_id": "RH.NewCongruences.CongruenceLiftingData",
+          "proof_label": "bsd-track-b-su-cyclotomic-div",
+          "node_id": "BSD.TrackB.SUCyclotomicDiv.CyclotomicDivData",
           "kind": "inductive",
           "prereq_count": 0
-        }
-      ]
-    },
-    {
-      "canonical_key": "congruencesandselmerhold",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "rh-new-congruences",
-          "node_id": "RH.NewCongruences.congruencesAndSelmerHold",
-          "kind": "definition",
-          "prereq_count": 2
         }
       ]
     },
@@ -355,6 +199,18 @@
           "proof_label": "bsd-track-b",
           "node_id": "BSD.TrackB.SUCyclotomicDiv.cyclotomicDivisibility",
           "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "cyclotomicdivstatement",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-su-cyclotomic-div",
+          "node_id": "BSD.TrackB.SUCyclotomicDiv.CyclotomicDivStatement",
+          "kind": "definition",
           "prereq_count": 1
         }
       ]
@@ -372,74 +228,26 @@
       ]
     },
     {
-      "canonical_key": "detliftandderivativesdata",
+      "canonical_key": "derivedlvaluenonvanishingstatement",
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh-new-det-lift-deriv-red",
-          "node_id": "RH.NewDetLiftDerivRed.DetLiftAndDerivativesData",
-          "kind": "inductive",
-          "prereq_count": 0
-        }
-      ]
-    },
-    {
-      "canonical_key": "detliftderivredhold",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "rh-new-det-lift-deriv-red",
-          "node_id": "RH.NewDetLiftDerivRed.detLiftDerivRedHold",
-          "kind": "definition",
-          "prereq_count": 2
-        }
-      ]
-    },
-    {
-      "canonical_key": "divisorupperbounddata",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "rh-new-spanning-upperbound",
-          "node_id": "RH.NewSpanningUpperBound.DivisorUpperBoundData",
-          "kind": "inductive",
-          "prereq_count": 0
-        }
-      ]
-    },
-    {
-      "canonical_key": "etaleperioddata",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "rh-classfield-cohomology",
-          "node_id": "RH.ClassFieldCohomology.EtalePeriodData",
-          "kind": "inductive",
-          "prereq_count": 0
-        }
-      ]
-    },
-    {
-      "canonical_key": "galoisautomorphicdata",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "rh-lib-new-milestones",
-          "node_id": "RH.LibNew.GaloisAutomorphicData",
-          "kind": "inductive",
-          "prereq_count": 0
-        }
-      ]
-    },
-    {
-      "canonical_key": "galoisautomorphichold",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "rh-lib-new-milestones",
-          "node_id": "RH.LibNew.galoisAutomorphicHold",
+          "proof_label": "bsd-track-a-derived-l-value",
+          "node_id": "BSD.TrackA.DerivedLValue.DerivedLValueNonvanishingStatement",
           "kind": "definition",
           "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "galoisconditiondata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-l0-modularity-galois",
+          "node_id": "BSD.L0.ModularityGalois.GaloisConditionData",
+          "kind": "inductive",
+          "prereq_count": 0
         }
       ]
     },
@@ -451,30 +259,6 @@
           "proof_label": "bsd-l0-foundation",
           "node_id": "BSD.L0.ModularityGalois.galoisRep",
           "kind": "definition",
-          "prereq_count": 1
-        }
-      ]
-    },
-    {
-      "canonical_key": "glnlocalgeneraldata",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "rh-lib-analytic-gl-general",
-          "node_id": "RH.LibAnalyticGLGeneral.GLnLocalGeneralData",
-          "kind": "inductive",
-          "prereq_count": 0
-        }
-      ]
-    },
-    {
-      "canonical_key": "grosszagierdatum",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "bsd-track-a-gz-kolyvagin",
-          "node_id": "BSD.TrackA.GZ.GrossZagierDatum",
-          "kind": "inductive",
           "prereq_count": 1
         }
       ]
@@ -492,12 +276,24 @@
       ]
     },
     {
-      "canonical_key": "gu22congruencedatum",
+      "canonical_key": "grosszagierheightstatement",
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd-track-b-iwasawa-gu22",
-          "node_id": "BSD.TrackB.Iwasawa.GU22CongruenceDatum",
+          "proof_label": "bsd-track-a-gz-height",
+          "node_id": "BSD.TrackA.GZHeight.GrossZagierHeightStatement",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "gu22eisensteindata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-gu22-eisenstein",
+          "node_id": "BSD.TrackB.GU22Eisenstein.GU22EisensteinData",
           "kind": "inductive",
           "prereq_count": 0
         }
@@ -511,6 +307,42 @@
           "proof_label": "bsd-track-b",
           "node_id": "BSD.TrackB.GU22Eisenstein.gu22EisensteinIdeal",
           "kind": "definition",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "gu22eisensteinstatement",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-gu22-eisenstein",
+          "node_id": "BSD.TrackB.GU22Eisenstein.GU22EisensteinStatement",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "gu31divisibilitystatement",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-c-gu31",
+          "node_id": "BSD.TrackC.GU31DivisibilityStatement",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "gu31familydata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-c-gu31",
+          "node_id": "BSD.TrackC.GU31FamilyData",
+          "kind": "inductive",
           "prereq_count": 0
         }
       ]
@@ -540,6 +372,18 @@
       ]
     },
     {
+      "canonical_key": "gzheightdata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a-gz-height",
+          "node_id": "BSD.TrackA.GZHeight.GZHeightData",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
       "canonical_key": "heegnerfamily",
       "proof_count": 1,
       "nodes": [
@@ -552,37 +396,37 @@
       ]
     },
     {
-      "canonical_key": "heegnerpointdatum",
+      "canonical_key": "heegnertowerdata",
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd-track-a-gz-kolyvagin",
-          "node_id": "BSD.TrackA.GZ.HeegnerPointDatum",
+          "proof_label": "bsd-track-a-heegner-points",
+          "node_id": "BSD.TrackA.HeegnerPoints.HeegnerTowerData",
           "kind": "inductive",
           "prereq_count": 0
         }
       ]
     },
     {
-      "canonical_key": "hidafamilydatum",
+      "canonical_key": "heegnertracenormstatement",
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd-track-c-klingen-gu31",
-          "node_id": "BSD.TrackC.KlingenGU31.HidaFamilyDatum",
-          "kind": "inductive",
-          "prereq_count": 0
+          "proof_label": "bsd-track-a-heegner-points",
+          "node_id": "BSD.TrackA.HeegnerPoints.HeegnerTraceNormStatement",
+          "kind": "definition",
+          "prereq_count": 1
         }
       ]
     },
     {
-      "canonical_key": "iwasawadivisibilitydatum",
+      "canonical_key": "katodivisibilitystatement",
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd-track-b-iwasawa-gu22",
-          "node_id": "BSD.TrackB.Iwasawa.IwasawaDivisibilityDatum",
-          "kind": "inductive",
+          "proof_label": "bsd-track-b-kato-divisibility",
+          "node_id": "BSD.TrackB.KatoDivisibility.KatoDivisibilityStatement",
+          "kind": "definition",
           "prereq_count": 1
         }
       ]
@@ -600,12 +444,24 @@
       ]
     },
     {
-      "canonical_key": "klingeneisensteindatum",
+      "canonical_key": "katoeulerdata",
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd-track-c-klingen-gu31",
-          "node_id": "BSD.TrackC.KlingenGU31.KlingenEisensteinDatum",
+          "proof_label": "bsd-track-b-kato-divisibility",
+          "node_id": "BSD.TrackB.KatoDivisibility.KatoEulerData",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "klingeneisensteindata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-c-gu31",
+          "node_id": "BSD.TrackC.KlingenEisensteinData",
           "kind": "inductive",
           "prereq_count": 1
         }
@@ -636,60 +492,60 @@
       ]
     },
     {
-      "canonical_key": "kolyvagindescentbound",
+      "canonical_key": "kolyvagindescentboundstatement",
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd-track-a-gz-kolyvagin",
-          "node_id": "BSD.TrackA.GZ.kolyvaginDescentBound",
+          "proof_label": "bsd-track-a-kolyvagin-descent",
+          "node_id": "BSD.TrackA.KolyvaginDescent.KolyvaginDescentBoundStatement",
           "kind": "definition",
           "prereq_count": 1
         }
       ]
     },
     {
-      "canonical_key": "newreductionspanningdata",
+      "canonical_key": "kolyvaginsystemdata",
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh-lib-new-milestones",
-          "node_id": "RH.LibNew.NewReductionSpanningData",
+          "proof_label": "bsd-track-a-kolyvagin-descent",
+          "node_id": "BSD.TrackA.KolyvaginDescent.KolyvaginSystemData",
           "kind": "inductive",
           "prereq_count": 0
         }
       ]
     },
     {
-      "canonical_key": "newreductionspanninghold",
+      "canonical_key": "mainconjecturedata",
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh-lib-new-milestones",
-          "node_id": "RH.LibNew.newReductionSpanningHold",
+          "proof_label": "bsd-track-b-root",
+          "node_id": "BSD.TrackB.Root.MainConjectureData",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "modularityselmercompatstatement",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-l0-modularity-galois",
+          "node_id": "BSD.L0.ModularityGalois.ModularitySelmerCompatStatement",
           "kind": "definition",
           "prereq_count": 1
         }
       ]
     },
     {
-      "canonical_key": "padichodgecomparisondata",
+      "canonical_key": "rankoneassemblydata",
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh-classfield-galois-padic",
-          "node_id": "RH.ClassFieldGaloisPadic.PadicHodgeComparisonData",
-          "kind": "inductive",
-          "prereq_count": 0
-        }
-      ]
-    },
-    {
-      "canonical_key": "reductionandappendixdata",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "rh-new-det-lift-deriv-red",
-          "node_id": "RH.NewDetLiftDerivRed.ReductionAndAppendixData",
+          "proof_label": "bsd-track-a-root",
+          "node_id": "BSD.TrackA.Root.RankOneAssemblyData",
           "kind": "inductive",
           "prereq_count": 0
         }
@@ -732,38 +588,26 @@
       ]
     },
     {
-      "canonical_key": "selmerandperiodhold",
+      "canonical_key": "selmerdata",
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh-classfield-cohomology",
-          "node_id": "RH.ClassFieldCohomology.selmerAndPeriodHold",
+          "proof_label": "bsd-l0-elliptic-selmer",
+          "node_id": "BSD.L0.EllipticSelmer.SelmerData",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "selmerfinitenessstatement",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-l0-elliptic-selmer",
+          "node_id": "BSD.L0.EllipticSelmer.SelmerFinitenessStatement",
           "kind": "definition",
-          "prereq_count": 2
-        }
-      ]
-    },
-    {
-      "canonical_key": "selmercocycledata",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "rh-classfield-cohomology",
-          "node_id": "RH.ClassFieldCohomology.SelmerCocycleData",
-          "kind": "inductive",
-          "prereq_count": 0
-        }
-      ]
-    },
-    {
-      "canonical_key": "selmergaloisbounddata",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "rh-new-congruences",
-          "node_id": "RH.NewCongruences.SelmerGaloisBoundData",
-          "kind": "inductive",
-          "prereq_count": 0
+          "prereq_count": 1
         }
       ]
     },
@@ -775,66 +619,6 @@
           "proof_label": "bsd-l0-foundation",
           "node_id": "BSD.L0.EllipticSelmer.selmerGroup",
           "kind": "definition",
-          "prereq_count": 0
-        }
-      ]
-    },
-    {
-      "canonical_key": "shimuracmdiscretehold",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "rh-shimura-cm-discrete",
-          "node_id": "RH.ShimuraCMDiscrete.shimuraCMDiscreteHold",
-          "kind": "definition",
-          "prereq_count": 2
-        }
-      ]
-    },
-    {
-      "canonical_key": "shimuraintegraldata",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "rh-shimura-cm-discrete",
-          "node_id": "RH.ShimuraCMDiscrete.ShimuraIntegralData",
-          "kind": "inductive",
-          "prereq_count": 0
-        }
-      ]
-    },
-    {
-      "canonical_key": "shimuraperioddatum",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "rh-shimura-siegel-weil",
-          "node_id": "RH.ShimuraSiegelWeil.ShimuraPeriodDatum",
-          "kind": "inductive",
-          "prereq_count": 0
-        }
-      ]
-    },
-    {
-      "canonical_key": "spanningandupperboundhold",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "rh-new-spanning-upperbound",
-          "node_id": "RH.NewSpanningUpperBound.spanningAndUpperBoundHold",
-          "kind": "definition",
-          "prereq_count": 2
-        }
-      ]
-    },
-    {
-      "canonical_key": "spanningframedata",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "rh-new-spanning-upperbound",
-          "node_id": "RH.NewSpanningUpperBound.SpanningFrameData",
-          "kind": "inductive",
           "prereq_count": 0
         }
       ]
@@ -852,62 +636,134 @@
       ]
     },
     {
-      "canonical_key": "thetaandshimurahold",
+      "canonical_key": "thm_a_derived_l_value",
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh-shimura-siegel-weil",
-          "node_id": "RH.ShimuraSiegelWeil.thetaAndShimuraHold",
-          "kind": "definition",
+          "proof_label": "bsd-track-a-derived-l-value",
+          "node_id": "BSD.Thm_A_Derived_L_Value.solution",
+          "kind": "theorem",
           "prereq_count": 2
         }
       ]
     },
     {
-      "canonical_key": "thetaliftdatum",
+      "canonical_key": "thm_a_gz_height",
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh-shimura-siegel-weil",
-          "node_id": "RH.ShimuraSiegelWeil.ThetaLiftDatum",
-          "kind": "inductive",
-          "prereq_count": 0
+          "proof_label": "bsd-track-a-gz-height",
+          "node_id": "BSD.Thm_A_GZ_Height.solution",
+          "kind": "theorem",
+          "prereq_count": 2
         }
       ]
     },
     {
-      "canonical_key": "thm_a_gz_kolyvagin_bound",
+      "canonical_key": "thm_a_heegner_points",
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd-track-a-gz-kolyvagin",
-          "node_id": "BSD.TrackA.GZ.Thm_A_GZ_Kolyvagin_Bound.solution",
+          "proof_label": "bsd-track-a-heegner-points",
+          "node_id": "BSD.Thm_A_Heegner_Points.solution",
           "kind": "theorem",
-          "prereq_count": 1
+          "prereq_count": 2
         }
       ]
     },
     {
-      "canonical_key": "thm_b_iwasawa_gu22_bridge",
+      "canonical_key": "thm_a_kolyvagin_descent",
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd-track-b-iwasawa-gu22",
-          "node_id": "BSD.TrackB.Iwasawa.Thm_B_Iwasawa_GU22_Bridge.solution",
+          "proof_label": "bsd-track-a-kolyvagin-descent",
+          "node_id": "BSD.Thm_A_Kolyvagin_Descent.solution",
           "kind": "theorem",
-          "prereq_count": 1
+          "prereq_count": 2
         }
       ]
     },
     {
-      "canonical_key": "thm_c_klingen_gu31_bridge",
+      "canonical_key": "thm_a_root",
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd-track-c-klingen-gu31",
-          "node_id": "BSD.TrackC.KlingenGU31.Thm_C_Klingen_GU31_Bridge.solution",
+          "proof_label": "bsd-track-a-root",
+          "node_id": "BSD.Thm_A_Root.solution",
           "kind": "theorem",
-          "prereq_count": 1
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_b_gu22_eisenstein",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-gu22-eisenstein",
+          "node_id": "BSD.Thm_B_GU22_Eisenstein.solution",
+          "kind": "theorem",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_b_kato_divisibility",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-kato-divisibility",
+          "node_id": "BSD.Thm_B_Kato_Divisibility.solution",
+          "kind": "theorem",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_b_root",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-root",
+          "node_id": "BSD.Thm_B_Root.solution",
+          "kind": "theorem",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_b_su_cyclotomic_div",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-su-cyclotomic-div",
+          "node_id": "BSD.Thm_B_SU_Cyclotomic_Div.solution",
+          "kind": "theorem",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_b_su_twovar_div",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-su-twovar-div",
+          "node_id": "BSD.Thm_B_SU_TwoVar_Div.solution",
+          "kind": "theorem",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_c_gu31_divisibility",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-c-gu31",
+          "node_id": "BSD.Thm_C_GU31_Divisibility.solution",
+          "kind": "theorem",
+          "prereq_count": 2
         }
       ]
     },
@@ -924,122 +780,26 @@
       ]
     },
     {
-      "canonical_key": "thm_rh_adelic_weil_siegel",
+      "canonical_key": "thm_l0_elliptic_selmer",
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh-adelic-weil-siegel",
-          "node_id": "RH.AdelicWeilSiegel.Thm_RH_Adelic_Weil_Siegel.solution",
+          "proof_label": "bsd-l0-elliptic-selmer",
+          "node_id": "BSD.Thm_L0_Elliptic_Selmer.solution",
           "kind": "theorem",
-          "prereq_count": 1
+          "prereq_count": 2
         }
       ]
     },
     {
-      "canonical_key": "thm_rh_classfield_cohomology",
+      "canonical_key": "thm_l0_modularity_galois",
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh-classfield-cohomology",
-          "node_id": "RH.ClassFieldCohomology.Thm_RH_ClassField_Cohomology.solution",
+          "proof_label": "bsd-l0-modularity-galois",
+          "node_id": "BSD.Thm_L0_Modularity_Galois.solution",
           "kind": "theorem",
-          "prereq_count": 1
-        }
-      ]
-    },
-    {
-      "canonical_key": "thm_rh_classfield_galois_padic",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "rh-classfield-galois-padic",
-          "node_id": "RH.ClassFieldGaloisPadic.Thm_RH_ClassField_Galois_Padic.solution",
-          "kind": "theorem",
-          "prereq_count": 1
-        }
-      ]
-    },
-    {
-      "canonical_key": "thm_rh_lib_analytic_gl_general",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "rh-lib-analytic-gl-general",
-          "node_id": "RH.LibAnalyticGLGeneral.Thm_RH_Lib_Analytic_GL_General.solution",
-          "kind": "theorem",
-          "prereq_count": 1
-        }
-      ]
-    },
-    {
-      "canonical_key": "thm_rh_libnew_milestones",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "rh-lib-new-milestones",
-          "node_id": "RH.LibNew.Thm_RH_LibNew_Milestones.solution",
-          "kind": "theorem",
-          "prereq_count": 5
-        }
-      ]
-    },
-    {
-      "canonical_key": "thm_rh_new_congruences",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "rh-new-congruences",
-          "node_id": "RH.NewCongruences.Thm_RH_New_Congruences.solution",
-          "kind": "theorem",
-          "prereq_count": 1
-        }
-      ]
-    },
-    {
-      "canonical_key": "thm_rh_new_det_lift_deriv_red",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "rh-new-det-lift-deriv-red",
-          "node_id": "RH.NewDetLiftDerivRed.Thm_RH_New_Det_Lift_Deriv_Red.solution",
-          "kind": "theorem",
-          "prereq_count": 1
-        }
-      ]
-    },
-    {
-      "canonical_key": "thm_rh_new_spanning_upperbound",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "rh-new-spanning-upperbound",
-          "node_id": "RH.NewSpanningUpperBound.Thm_RH_New_Spanning_UpperBound.solution",
-          "kind": "theorem",
-          "prereq_count": 1
-        }
-      ]
-    },
-    {
-      "canonical_key": "thm_rh_shimura_cm_discrete",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "rh-shimura-cm-discrete",
-          "node_id": "RH.ShimuraCMDiscrete.Thm_RH_Shimura_CM_Discrete.solution",
-          "kind": "theorem",
-          "prereq_count": 1
-        }
-      ]
-    },
-    {
-      "canonical_key": "thm_rh_shimura_siegelweil",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "rh-shimura-siegel-weil",
-          "node_id": "RH.ShimuraSiegelWeil.Thm_RH_Shimura_SiegelWeil.solution",
-          "kind": "theorem",
-          "prereq_count": 1
+          "prereq_count": 2
         }
       ]
     },
@@ -1056,26 +816,38 @@
       ]
     },
     {
-      "canonical_key": "trackbmainconjecturebridge",
+      "canonical_key": "trackarankonestatement",
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd-track-b-iwasawa-gu22",
-          "node_id": "BSD.TrackB.Iwasawa.trackBMainConjectureBridge",
+          "proof_label": "bsd-track-a-root",
+          "node_id": "BSD.TrackA.Root.TrackARankOneStatement",
           "kind": "definition",
           "prereq_count": 1
         }
       ]
     },
     {
-      "canonical_key": "trackcklingenbridge",
+      "canonical_key": "trackbmainconjecturestatement",
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd-track-c-klingen-gu31",
-          "node_id": "BSD.TrackC.KlingenGU31.trackCKlingenBridge",
+          "proof_label": "bsd-track-b-root",
+          "node_id": "BSD.TrackB.Root.TrackBMainConjectureStatement",
           "kind": "definition",
           "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "twovardivdata",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-b-su-twovar-div",
+          "node_id": "BSD.TrackB.SUTwoVarDiv.TwoVarDivData",
+          "kind": "inductive",
+          "prereq_count": 0
         }
       ]
     },
@@ -1092,14 +864,14 @@
       ]
     },
     {
-      "canonical_key": "weiloscillatordata",
+      "canonical_key": "twovardivstatement",
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh-adelic-weil-siegel",
-          "node_id": "RH.AdelicWeilSiegel.WeilOscillatorData",
-          "kind": "inductive",
-          "prereq_count": 0
+          "proof_label": "bsd-track-b-su-twovar-div",
+          "node_id": "BSD.TrackB.SUTwoVarDiv.TwoVarDivStatement",
+          "kind": "definition",
+          "prereq_count": 1
         }
       ]
     }
