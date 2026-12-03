@@ -1,0 +1,14 @@
+{
+  "batch_count": 3,
+  "batches": [
+    [
+      "BSD.TrackA.KolyvaginDescent.KolyvaginSystemData"
+    ],
+    [
+      "BSD.TrackA.KolyvaginDescent.KolyvaginDescentBoundStatement"
+    ],
+    [
+      "BSD.Thm_A_Kolyvagin_Descent.solution"
+    ]
+  ]
+}

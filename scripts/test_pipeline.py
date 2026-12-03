@@ -175,6 +175,12 @@ def main() -> None:
             )
         )
         assert gz_batches["batch_count"] == 3
+        koly_batches = json.loads(
+            (ROOT / "manifests" / "bsd_track_a_kolyvagin_descent_batches.json").read_text(
+                encoding="utf-8"
+            )
+        )
+        assert koly_batches["batch_count"] == 3
 
 
         cmp_out = tmp / "cmp_all.json"

@@ -1,0 +1,32 @@
+{
+  "targets": [
+    "BSD.Thm_A_Kolyvagin_Descent.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 3,
+  "milestones": [
+    {
+      "id": "BSD.Thm_A_Kolyvagin_Descent.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackA.KolyvaginDescent.KolyvaginDescentBoundStatement",
+        "BSD.TrackA.KolyvaginDescent.KolyvaginSystemData"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackA.KolyvaginDescent.KolyvaginDescentBoundStatement",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.TrackA.KolyvaginDescent.KolyvaginSystemData"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackA.KolyvaginDescent.KolyvaginSystemData",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    }
+  ]
+}

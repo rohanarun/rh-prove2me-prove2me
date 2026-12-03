@@ -1,0 +1,45 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "Mathlib"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.TrackA.KolyvaginDescent.KolyvaginSystemData",
+      "kind": "inductive",
+      "typeConstants": [
+        "AddCommGroup",
+        "Nat",
+        "Prop"
+      ],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.TrackA.KolyvaginDescent.KolyvaginDescentBoundStatement",
+      "kind": "definition",
+      "typeConstants": [
+        "AddCommGroup",
+        "BSD.TrackA.KolyvaginDescent.KolyvaginSystemData",
+        "Prop"
+      ],
+      "valueConstants": [
+        "BSD.TrackA.KolyvaginDescent.KolyvaginSystemData.euler_system_compatible",
+        "BSD.TrackA.KolyvaginDescent.KolyvaginSystemData.selmer_annihilator_order"
+      ]
+    },
+    {
+      "name": "BSD.Thm_A_Kolyvagin_Descent.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "AddCommGroup",
+        "BSD.TrackA.KolyvaginDescent.KolyvaginDescentBoundStatement",
+        "BSD.TrackA.KolyvaginDescent.KolyvaginSystemData",
+        "Prop"
+      ],
+      "valueConstants": [
+        "BSD.TrackA.KolyvaginDescent.KolyvaginDescentBoundStatement",
+        "BSD.TrackA.KolyvaginDescent.KolyvaginSystemData"
+      ]
+    }
+  ]
+}
