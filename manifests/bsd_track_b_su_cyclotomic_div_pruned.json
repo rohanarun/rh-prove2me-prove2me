@@ -1,0 +1,32 @@
+{
+  "targets": [
+    "BSD.Thm_B_SU_Cyclotomic_Div.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 3,
+  "milestones": [
+    {
+      "id": "BSD.Thm_B_SU_Cyclotomic_Div.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackB.SUCyclotomicDiv.CyclotomicDivData",
+        "BSD.TrackB.SUCyclotomicDiv.CyclotomicDivStatement"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackB.SUCyclotomicDiv.CyclotomicDivData",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackB.SUCyclotomicDiv.CyclotomicDivStatement",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.TrackB.SUCyclotomicDiv.CyclotomicDivData"
+      ],
+      "depends_on_value_pruned": []
+    }
+  ]
+}

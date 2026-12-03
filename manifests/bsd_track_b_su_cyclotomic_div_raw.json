@@ -1,0 +1,46 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "Mathlib"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.TrackB.SUCyclotomicDiv.CyclotomicDivData",
+      "kind": "inductive",
+      "typeConstants": [
+        "CommRing",
+        "Ideal",
+        "Prop"
+      ],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.TrackB.SUCyclotomicDiv.CyclotomicDivStatement",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.TrackB.SUCyclotomicDiv.CyclotomicDivData",
+        "CommRing",
+        "Prop"
+      ],
+      "valueConstants": [
+        "BSD.TrackB.SUCyclotomicDiv.CyclotomicDivData.cyclotomic_div_holds",
+        "BSD.TrackB.SUCyclotomicDiv.CyclotomicDivData.cyclotomic_ideal",
+        "BSD.TrackB.SUCyclotomicDiv.CyclotomicDivData.selmer_char_ideal"
+      ]
+    },
+    {
+      "name": "BSD.Thm_B_SU_Cyclotomic_Div.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.TrackB.SUCyclotomicDiv.CyclotomicDivData",
+        "BSD.TrackB.SUCyclotomicDiv.CyclotomicDivStatement",
+        "CommRing",
+        "Prop"
+      ],
+      "valueConstants": [
+        "BSD.TrackB.SUCyclotomicDiv.CyclotomicDivData",
+        "BSD.TrackB.SUCyclotomicDiv.CyclotomicDivStatement"
+      ]
+    }
+  ]
+}

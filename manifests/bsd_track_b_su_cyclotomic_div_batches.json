@@ -1,0 +1,14 @@
+{
+  "batch_count": 3,
+  "batches": [
+    [
+      "BSD.TrackB.SUCyclotomicDiv.CyclotomicDivData"
+    ],
+    [
+      "BSD.TrackB.SUCyclotomicDiv.CyclotomicDivStatement"
+    ],
+    [
+      "BSD.Thm_B_SU_Cyclotomic_Div.solution"
+    ]
+  ]
+}
