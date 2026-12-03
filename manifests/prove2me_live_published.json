@@ -101,6 +101,76 @@
       "status": "PUBLISHED",
       "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
       "source": "prove2me_port/Definitions/BSDTrackA.lean (BSD-P2M-TrackA-GZ-Kolyvagin)"
+    },
+    {
+      "kind": "problem",
+      "name": "DirichletLNonvanishingHalfPlaneThm",
+      "job_id": "b6cdddf4-08a2-4d0e-bdd8-ebaf916a5e12",
+      "theorem_id": "5c053fc7-d50b-52bc-b997-291fef98d6b0",
+      "status": "PUBLISHED",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2.me/api/v1/publish-jobs (problem)",
+      "theorem_title": "Dirichlet L-function nonvanishing for Re(s) > 1/2"
+    },
+    {
+      "kind": "problem",
+      "name": "BsdTrackCGU31DivisibilityThm",
+      "job_id": "dea7f321-07e8-44dd-9b68-64981a7f9caa",
+      "theorem_id": "e1d93506-bb4a-586e-9e65-a590e3d5ff0d",
+      "status": "PUBLISHED",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2.me/api/v1/publish-jobs (problem)",
+      "theorem_title": "GU(3,1) divisibility target theorem in Track C"
+    },
+    {
+      "kind": "definition",
+      "name": "BsdTrackCGU31KlingenProp",
+      "job_id": "d81e320e-ff6d-490b-b624-7dfdd67aacb9",
+      "theorem_id": "6be8631a-f9d8-5335-ae05-9e7b268df843",
+      "status": "PUBLISHED",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2.me/api/v1/publish-jobs (definition)",
+      "theorem_title": "GU(3,1) Klingen Eisenstein vanishing predicate in Track C"
+    },
+    {
+      "kind": "problem",
+      "name": "BsdTrackBKatoDivisibilityThm",
+      "job_id": "3402dd2f-6195-4558-94fe-3434cdade198",
+      "theorem_id": "b415c7fa-ab30-5616-9a42-5cde9dbb0261",
+      "status": "PUBLISHED",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2.me/api/v1/publish-jobs (problem)",
+      "theorem_title": "Skinner-Urban and Kato divisibility target in Track B"
+    },
+    {
+      "kind": "definition",
+      "name": "BsdTrackBGU22EisensteinProp",
+      "job_id": "ef916a9b-6d2b-47ff-aeca-4174e05b0466",
+      "theorem_id": "e410ab06-60df-52d5-bf1c-c6e33a6e9d58",
+      "status": "PUBLISHED",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2.me/api/v1/publish-jobs (definition)",
+      "theorem_title": "GU(2,2) Eisenstein congruence divisibility predicate in Track B"
+    },
+    {
+      "kind": "definition",
+      "name": "BsdTrackAHeegnerFamilyProp",
+      "job_id": "9ad98d9b-7ecb-4d61-9251-0536873858e4",
+      "theorem_id": "ac2ce03c-9cc5-53ee-bdeb-d3ffd877a27b",
+      "status": "PUBLISHED",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2.me/api/v1/publish-jobs (definition)",
+      "theorem_title": "Heegner point family data predicate in Track A"
+    },
+    {
+      "kind": "problem",
+      "name": "dirichletL_nonvanishing_right_of_half",
+      "job_id": "1a5007f3-ec51-4f73-9151-9c30c8724a76",
+      "theorem_id": "3b785244-c22f-58fb-9b2e-8070ebbbb40b",
+      "status": "PUBLISHED",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "source": "prove2.me/api/v1/publish-jobs (problem)",
+      "theorem_title": "Dirichlet L-function nonvanishing for Re(s) > 1/2"
     }
   ]
 }

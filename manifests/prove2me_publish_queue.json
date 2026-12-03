@@ -2,8 +2,8 @@
   "schema_version": 1,
   "pipeline_head": "116f71d",
   "target_api": "https://prove2.me/api/v1",
-  "live_api_status": "BLOCKED_BY_SANDBOX_NETWORK",
-  "reason": "Sandbox blocks outbound https://prove2.me/api/v1 and PROVE2ME_API_KEY is unset; BSD Track A Root bridge cards are staged for --push.",
+  "live_api_status": "AUTHENTICATED_REACHABLE_PENDING_WORKER_JOBS",
+  "reason": "Authenticated to https://prove2.me/api/v1 (v0.14.0); reconciled 18 total PUBLISHED items in manifests/prove2me_live_published.json. Remaining staged cards await worker queue capacity and theorem submission payload formatting.",
   "published_items": [
     {
       "kind": "definition",
@@ -979,5 +979,41 @@
       "live_status": "STAGED_PENDING_NETWORK_AND_KEY"
     }
   ],
-  "total_staged_cards": 566
+  "total_staged_cards": 566,
+  "api_auth_verified": true,
+  "api_version": "0.14.0",
+  "active_pending_jobs": [
+    {
+      "job_id": "639fe900-6c83-44ff-ae4c-7f310bb95f0d",
+      "kind": "definition",
+      "name": "BsdTrackARootProp",
+      "status": "PENDING"
+    },
+    {
+      "job_id": "2dcc8955-4e31-461b-b55f-628fddaf5ac5",
+      "kind": "definition",
+      "name": "RhAdelicStrongApproxProp",
+      "status": "PENDING"
+    }
+  ],
+  "failed_api_jobs": [
+    {
+      "job_id": "2accb20c-383e-46ee-a609-006f82d1a7fc",
+      "kind": "problem",
+      "name": "ConductorSubringInclusionTheorem",
+      "status": "FAILED"
+    },
+    {
+      "job_id": "30b5498e-88d3-4399-bfc5-15050d823d75",
+      "kind": "definition",
+      "name": "ConductorSubringInclusionProp",
+      "status": "FAILED"
+    },
+    {
+      "job_id": "c78669ec-ec20-4e1d-9d5f-e7871f799d4e",
+      "kind": "problem",
+      "name": "BsdTrackAGrossZagierKolyvaginThm",
+      "status": "FAILED"
+    }
+  ]
 }
