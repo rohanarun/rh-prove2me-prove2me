@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "pipeline_head": "7a426e9",
+  "pipeline_head": "116f71d",
   "target_api": "https://prove2.me/api/v1",
   "live_api_status": "BLOCKED_BY_SANDBOX_NETWORK",
   "reason": "Sandbox blocks outbound https://prove2.me/api/v1 and PROVE2ME_API_KEY is unset; BSD Track A Root bridge cards are staged for --push.",
@@ -785,7 +785,199 @@
         "BSD.TrackA.RootBridge.Thm_A_Root_Bridge.solution"
       ],
       "live_status": "STAGED_PENDING_NETWORK_AND_KEY"
+    },
+    {
+      "track": "bsd-l0-elliptic-selmer",
+      "manifest_prefix": "bsd_l0_elliptic_selmer",
+      "batch_count": 3,
+      "card_count": 3,
+      "card_ids": [
+        "BSD.L0.EllipticSelmer.SelmerData",
+        "BSD.L0.EllipticSelmer.SelmerFinitenessStatement",
+        "BSD.Thm_L0_Elliptic_Selmer.solution"
+      ],
+      "live_status": "STAGED_PENDING_NETWORK_AND_KEY"
+    },
+    {
+      "track": "bsd-l0-modularity-galois",
+      "manifest_prefix": "bsd_l0_modularity_galois",
+      "batch_count": 3,
+      "card_count": 3,
+      "card_ids": [
+        "BSD.L0.ModularityGalois.GaloisConditionData",
+        "BSD.L0.ModularityGalois.ModularitySelmerCompatStatement",
+        "BSD.Thm_L0_Modularity_Galois.solution"
+      ],
+      "live_status": "STAGED_PENDING_NETWORK_AND_KEY"
+    },
+    {
+      "track": "bsd-track-a-heegner-points",
+      "manifest_prefix": "bsd_track_a_heegner_points",
+      "batch_count": 3,
+      "card_count": 3,
+      "card_ids": [
+        "BSD.TrackA.HeegnerPoints.HeegnerTowerData",
+        "BSD.TrackA.HeegnerPoints.HeegnerTraceNormStatement",
+        "BSD.Thm_A_Heegner_Points.solution"
+      ],
+      "live_status": "STAGED_PENDING_NETWORK_AND_KEY"
+    },
+    {
+      "track": "bsd-track-a-derived-l-value",
+      "manifest_prefix": "bsd_track_a_derived_l_value",
+      "batch_count": 3,
+      "card_count": 3,
+      "card_ids": [
+        "BSD.TrackA.DerivedLValue.AnalyticRankData",
+        "BSD.TrackA.DerivedLValue.DerivedLValueNonvanishingStatement",
+        "BSD.Thm_A_Derived_L_Value.solution"
+      ],
+      "live_status": "STAGED_PENDING_NETWORK_AND_KEY"
+    },
+    {
+      "track": "bsd-track-a-gz-height",
+      "manifest_prefix": "bsd_track_a_gz_height",
+      "batch_count": 3,
+      "card_count": 3,
+      "card_ids": [
+        "BSD.TrackA.GZHeight.GZHeightData",
+        "BSD.TrackA.GZHeight.GrossZagierHeightStatement",
+        "BSD.Thm_A_GZ_Height.solution"
+      ],
+      "live_status": "STAGED_PENDING_NETWORK_AND_KEY"
+    },
+    {
+      "track": "bsd-track-a-kolyvagin-descent",
+      "manifest_prefix": "bsd_track_a_kolyvagin_descent",
+      "batch_count": 3,
+      "card_count": 3,
+      "card_ids": [
+        "BSD.TrackA.KolyvaginDescent.KolyvaginSystemData",
+        "BSD.TrackA.KolyvaginDescent.KolyvaginDescentBoundStatement",
+        "BSD.Thm_A_Kolyvagin_Descent.solution"
+      ],
+      "live_status": "STAGED_PENDING_NETWORK_AND_KEY"
+    },
+    {
+      "track": "bsd-track-a-root",
+      "manifest_prefix": "bsd_track_a_root",
+      "batch_count": 3,
+      "card_count": 3,
+      "card_ids": [
+        "BSD.TrackA.Root.RankOneAssemblyData",
+        "BSD.TrackA.Root.TrackARankOneStatement",
+        "BSD.Thm_A_Root.solution"
+      ],
+      "live_status": "STAGED_PENDING_NETWORK_AND_KEY"
+    },
+    {
+      "track": "bsd-track-b-gu22-eisenstein",
+      "manifest_prefix": "bsd_track_b_gu22_eisenstein",
+      "batch_count": 3,
+      "card_count": 3,
+      "card_ids": [
+        "BSD.TrackB.GU22Eisenstein.GU22EisensteinData",
+        "BSD.TrackB.GU22Eisenstein.GU22EisensteinStatement",
+        "BSD.Thm_B_GU22_Eisenstein.solution"
+      ],
+      "live_status": "STAGED_PENDING_NETWORK_AND_KEY"
+    },
+    {
+      "track": "bsd-track-b-su-twovar-div",
+      "manifest_prefix": "bsd_track_b_su_twovar_div",
+      "batch_count": 3,
+      "card_count": 3,
+      "card_ids": [
+        "BSD.TrackB.SUTwoVarDiv.TwoVarDivData",
+        "BSD.TrackB.SUTwoVarDiv.TwoVarDivStatement",
+        "BSD.Thm_B_SU_TwoVar_Div.solution"
+      ],
+      "live_status": "STAGED_PENDING_NETWORK_AND_KEY"
+    },
+    {
+      "track": "bsd-track-b-su-cyclotomic-div",
+      "manifest_prefix": "bsd_track_b_su_cyclotomic_div",
+      "batch_count": 3,
+      "card_count": 3,
+      "card_ids": [
+        "BSD.TrackB.SUCyclotomicDiv.CyclotomicDivData",
+        "BSD.TrackB.SUCyclotomicDiv.CyclotomicDivStatement",
+        "BSD.Thm_B_SU_Cyclotomic_Div.solution"
+      ],
+      "live_status": "STAGED_PENDING_NETWORK_AND_KEY"
+    },
+    {
+      "track": "bsd-track-b-kato-divisibility",
+      "manifest_prefix": "bsd_track_b_kato_divisibility",
+      "batch_count": 3,
+      "card_count": 3,
+      "card_ids": [
+        "BSD.TrackB.KatoDivisibility.KatoEulerData",
+        "BSD.TrackB.KatoDivisibility.KatoDivisibilityStatement",
+        "BSD.Thm_B_Kato_Divisibility.solution"
+      ],
+      "live_status": "STAGED_PENDING_NETWORK_AND_KEY"
+    },
+    {
+      "track": "bsd-track-b-root",
+      "manifest_prefix": "bsd_track_b_root",
+      "batch_count": 3,
+      "card_count": 3,
+      "card_ids": [
+        "BSD.TrackB.Root.MainConjectureData",
+        "BSD.TrackB.Root.TrackBMainConjectureStatement",
+        "BSD.Thm_B_Root.solution"
+      ],
+      "live_status": "STAGED_PENDING_NETWORK_AND_KEY"
+    },
+    {
+      "track": "bsd-track-c-gu31-families",
+      "manifest_prefix": "bsd_track_c_gu31_families",
+      "batch_count": 3,
+      "card_count": 3,
+      "card_ids": [
+        "BSD.TrackC.GU31Families.GU31FamilySpec",
+        "BSD.TrackC.GU31Families.GU31FamilyStatement",
+        "BSD.Thm_C_GU31_Families.solution"
+      ],
+      "live_status": "STAGED_PENDING_NETWORK_AND_KEY"
+    },
+    {
+      "track": "bsd-track-c-klingen-eisenstein",
+      "manifest_prefix": "bsd_track_c_klingen_eisenstein",
+      "batch_count": 3,
+      "card_count": 3,
+      "card_ids": [
+        "BSD.TrackC.KlingenEisenstein.KlingenEisensteinSpec",
+        "BSD.TrackC.KlingenEisenstein.KlingenEisensteinStatement",
+        "BSD.Thm_C_Klingen_Eisenstein.solution"
+      ],
+      "live_status": "STAGED_PENDING_NETWORK_AND_KEY"
+    },
+    {
+      "track": "bsd-track-c-gu31-divisibility",
+      "manifest_prefix": "bsd_track_c_gu31_divisibility",
+      "batch_count": 3,
+      "card_count": 3,
+      "card_ids": [
+        "BSD.TrackC.GU31Divisibility.GU31DivisibilitySpec",
+        "BSD.TrackC.GU31Divisibility.GU31DivisibilityBoundStatement",
+        "BSD.Thm_C_GU31_Divisibility_Bound.solution"
+      ],
+      "live_status": "STAGED_PENDING_NETWORK_AND_KEY"
+    },
+    {
+      "track": "bsd-track-c-root",
+      "manifest_prefix": "bsd_track_c_root",
+      "batch_count": 3,
+      "card_count": 3,
+      "card_ids": [
+        "BSD.TrackC.Root.PlusMinusIwasawaData",
+        "BSD.TrackC.Root.TrackCConverseBSDStatement",
+        "BSD.Thm_C_Root.solution"
+      ],
+      "live_status": "STAGED_PENDING_NETWORK_AND_KEY"
     }
   ],
-  "total_staged_cards": 518
+  "total_staged_cards": 566
 }
