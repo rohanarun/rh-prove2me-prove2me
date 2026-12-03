@@ -1,0 +1,17 @@
+{
+  "batch_count": 4,
+  "batches": [
+    [
+      "BSD.TrackA.DerivedLValueBridge.DerivedLValueDatum"
+    ],
+    [
+      "BSD.TrackA.DerivedLValueBridge.RankOneDerivativeBridge"
+    ],
+    [
+      "BSD.TrackA.DerivedLValueBridge.rankOneDerivativeImpliesNonVanishing"
+    ],
+    [
+      "BSD.TrackA.DerivedLValueBridge.Thm_A_Derived_L_Value_Bridge.solution"
+    ]
+  ]
+}

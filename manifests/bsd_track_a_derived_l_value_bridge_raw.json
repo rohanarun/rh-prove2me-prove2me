@@ -1,0 +1,43 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "BSD.TrackA.DerivedLValueBridge.Defs",
+    "BSD.TrackA.DerivedLValueBridge.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.TrackA.DerivedLValueBridge.DerivedLValueDatum",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.TrackA.DerivedLValueBridge.RankOneDerivativeBridge",
+      "kind": "inductive",
+      "typeConstants": [
+        "BSD.TrackA.DerivedLValueBridge.DerivedLValueDatum"
+      ],
+      "valueConstants": [
+        "BSD.TrackA.DerivedLValueBridge.DerivedLValueDatum"
+      ]
+    },
+    {
+      "name": "BSD.TrackA.DerivedLValueBridge.rankOneDerivativeImpliesNonVanishing",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.TrackA.DerivedLValueBridge.RankOneDerivativeBridge"
+      ],
+      "valueConstants": [
+        "BSD.TrackA.DerivedLValueBridge.RankOneDerivativeBridge"
+      ]
+    },
+    {
+      "name": "BSD.TrackA.DerivedLValueBridge.Thm_A_Derived_L_Value_Bridge.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.TrackA.DerivedLValueBridge.rankOneDerivativeImpliesNonVanishing"
+      ],
+      "valueConstants": []
+    }
+  ]
+}

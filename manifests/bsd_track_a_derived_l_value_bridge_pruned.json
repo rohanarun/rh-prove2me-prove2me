@@ -1,0 +1,43 @@
+{
+  "targets": [
+    "BSD.TrackA.DerivedLValueBridge.Thm_A_Derived_L_Value_Bridge.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "BSD.TrackA.DerivedLValueBridge.DerivedLValueDatum",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackA.DerivedLValueBridge.RankOneDerivativeBridge",
+      "kind": "inductive",
+      "depends_on_type": [
+        "BSD.TrackA.DerivedLValueBridge.DerivedLValueDatum"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackA.DerivedLValueBridge.DerivedLValueDatum"
+      ]
+    },
+    {
+      "id": "BSD.TrackA.DerivedLValueBridge.Thm_A_Derived_L_Value_Bridge.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackA.DerivedLValueBridge.rankOneDerivativeImpliesNonVanishing"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackA.DerivedLValueBridge.rankOneDerivativeImpliesNonVanishing",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.TrackA.DerivedLValueBridge.RankOneDerivativeBridge"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackA.DerivedLValueBridge.RankOneDerivativeBridge"
+      ]
+    }
+  ]
+}

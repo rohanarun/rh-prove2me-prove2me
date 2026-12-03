@@ -33,6 +33,14 @@
       "milestone_count": 3
     },
     {
+      "proof_label": "bsd-track-a-derived-l-value-bridge",
+      "targets": [
+        "BSD.TrackA.DerivedLValueBridge.Thm_A_Derived_L_Value_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
       "proof_label": "bsd-track-a-derived-l-value",
       "targets": [
         "BSD.Thm_A_Derived_L_Value.solution"
@@ -346,7 +354,7 @@
       "milestone_count": 2
     }
   ],
-  "aligned_group_count": 283,
+  "aligned_group_count": 287,
   "aligned_groups": [
     {
       "canonical_key": "add",
@@ -813,6 +821,18 @@
           "node_id": "BSD.TrackA.DerivedLValueData",
           "kind": "inductive",
           "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "derivedlvaluedatum",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a-derived-l-value-bridge",
+          "node_id": "BSD.TrackA.DerivedLValueBridge.DerivedLValueDatum",
+          "kind": "inductive",
+          "prereq_count": 0
         }
       ]
     },
@@ -3337,6 +3357,30 @@
       ]
     },
     {
+      "canonical_key": "rankonederivativebridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a-derived-l-value-bridge",
+          "node_id": "BSD.TrackA.DerivedLValueBridge.RankOneDerivativeBridge",
+          "kind": "inductive",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "rankonederivativeimpliesnonvanishing",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a-derived-l-value-bridge",
+          "node_id": "BSD.TrackA.DerivedLValueBridge.rankOneDerivativeImpliesNonVanishing",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
       "canonical_key": "rec",
       "proof_count": 2,
       "nodes": [
@@ -3855,6 +3899,18 @@
           "node_id": "BSD.Thm_A_Derived_L_Value.solution",
           "kind": "theorem",
           "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_a_derived_l_value_bridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-a-derived-l-value-bridge",
+          "node_id": "BSD.TrackA.DerivedLValueBridge.Thm_A_Derived_L_Value_Bridge.solution",
+          "kind": "theorem",
+          "prereq_count": 1
         }
       ]
     },
