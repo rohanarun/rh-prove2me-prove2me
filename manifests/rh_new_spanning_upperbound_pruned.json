@@ -1,0 +1,41 @@
+{
+  "targets": [
+    "RH.NewSpanningUpperBound.Thm_RH_New_Spanning_UpperBound.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "RH.NewSpanningUpperBound.DivisorUpperBoundData",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "RH.NewSpanningUpperBound.SpanningFrameData",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "RH.NewSpanningUpperBound.Thm_RH_New_Spanning_UpperBound.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "RH.NewSpanningUpperBound.spanningAndUpperBoundHold"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "RH.NewSpanningUpperBound.spanningAndUpperBoundHold",
+      "kind": "definition",
+      "depends_on_type": [
+        "RH.NewSpanningUpperBound.DivisorUpperBoundData",
+        "RH.NewSpanningUpperBound.SpanningFrameData"
+      ],
+      "depends_on_value_pruned": [
+        "RH.NewSpanningUpperBound.DivisorUpperBoundData",
+        "RH.NewSpanningUpperBound.SpanningFrameData"
+      ]
+    }
+  ]
+}

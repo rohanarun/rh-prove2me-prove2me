@@ -1,0 +1,41 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "RH.NewSpanningUpperBound.Defs",
+    "RH.NewSpanningUpperBound.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "RH.NewSpanningUpperBound.SpanningFrameData",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "RH.NewSpanningUpperBound.DivisorUpperBoundData",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "RH.NewSpanningUpperBound.spanningAndUpperBoundHold",
+      "kind": "definition",
+      "typeConstants": [
+        "RH.NewSpanningUpperBound.SpanningFrameData",
+        "RH.NewSpanningUpperBound.DivisorUpperBoundData"
+      ],
+      "valueConstants": [
+        "RH.NewSpanningUpperBound.SpanningFrameData",
+        "RH.NewSpanningUpperBound.DivisorUpperBoundData"
+      ]
+    },
+    {
+      "name": "RH.NewSpanningUpperBound.Thm_RH_New_Spanning_UpperBound.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "RH.NewSpanningUpperBound.spanningAndUpperBoundHold"
+      ],
+      "valueConstants": []
+    }
+  ]
+}

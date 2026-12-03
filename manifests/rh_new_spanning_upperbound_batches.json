@@ -1,0 +1,15 @@
+{
+  "batch_count": 3,
+  "batches": [
+    [
+      "RH.NewSpanningUpperBound.DivisorUpperBoundData",
+      "RH.NewSpanningUpperBound.SpanningFrameData"
+    ],
+    [
+      "RH.NewSpanningUpperBound.spanningAndUpperBoundHold"
+    ],
+    [
+      "RH.NewSpanningUpperBound.Thm_RH_New_Spanning_UpperBound.solution"
+    ]
+  ]
+}
