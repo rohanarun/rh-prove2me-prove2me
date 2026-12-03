@@ -1,0 +1,41 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "RH.ShimuraCMDiscrete.Defs",
+    "RH.ShimuraCMDiscrete.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "RH.ShimuraCMDiscrete.ShimuraIntegralData",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "RH.ShimuraCMDiscrete.CMAndDiscreteData",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "RH.ShimuraCMDiscrete.shimuraCMDiscreteHold",
+      "kind": "definition",
+      "typeConstants": [
+        "RH.ShimuraCMDiscrete.ShimuraIntegralData",
+        "RH.ShimuraCMDiscrete.CMAndDiscreteData"
+      ],
+      "valueConstants": [
+        "RH.ShimuraCMDiscrete.ShimuraIntegralData",
+        "RH.ShimuraCMDiscrete.CMAndDiscreteData"
+      ]
+    },
+    {
+      "name": "RH.ShimuraCMDiscrete.Thm_RH_Shimura_CM_Discrete.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "RH.ShimuraCMDiscrete.shimuraCMDiscreteHold"
+      ],
+      "valueConstants": []
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "targets": [
+    "RH.ShimuraCMDiscrete.Thm_RH_Shimura_CM_Discrete.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "RH.ShimuraCMDiscrete.CMAndDiscreteData",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "RH.ShimuraCMDiscrete.ShimuraIntegralData",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "RH.ShimuraCMDiscrete.Thm_RH_Shimura_CM_Discrete.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "RH.ShimuraCMDiscrete.shimuraCMDiscreteHold"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "RH.ShimuraCMDiscrete.shimuraCMDiscreteHold",
+      "kind": "definition",
+      "depends_on_type": [
+        "RH.ShimuraCMDiscrete.CMAndDiscreteData",
+        "RH.ShimuraCMDiscrete.ShimuraIntegralData"
+      ],
+      "depends_on_value_pruned": [
+        "RH.ShimuraCMDiscrete.CMAndDiscreteData",
+        "RH.ShimuraCMDiscrete.ShimuraIntegralData"
+      ]
+    }
+  ]
+}

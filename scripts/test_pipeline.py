@@ -193,6 +193,12 @@ def main() -> None:
             )
         )
         assert gu22_batches["batch_count"] == 3
+        twovar_batches = json.loads(
+            (ROOT / "manifests" / "bsd_track_b_su_twovar_div_batches.json").read_text(
+                encoding="utf-8"
+            )
+        )
+        assert twovar_batches["batch_count"] == 3
 
 
         cmp_out = tmp / "cmp_all.json"

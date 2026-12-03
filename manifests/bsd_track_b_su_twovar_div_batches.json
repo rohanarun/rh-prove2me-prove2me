@@ -1,0 +1,14 @@
+{
+  "batch_count": 3,
+  "batches": [
+    [
+      "BSD.TrackB.SUTwoVarDiv.TwoVarDivData"
+    ],
+    [
+      "BSD.TrackB.SUTwoVarDiv.TwoVarDivStatement"
+    ],
+    [
+      "BSD.Thm_B_SU_TwoVar_Div.solution"
+    ]
+  ]
+}

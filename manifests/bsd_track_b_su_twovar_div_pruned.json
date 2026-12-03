@@ -1,0 +1,32 @@
+{
+  "targets": [
+    "BSD.Thm_B_SU_TwoVar_Div.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 3,
+  "milestones": [
+    {
+      "id": "BSD.Thm_B_SU_TwoVar_Div.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackB.SUTwoVarDiv.TwoVarDivData",
+        "BSD.TrackB.SUTwoVarDiv.TwoVarDivStatement"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackB.SUTwoVarDiv.TwoVarDivData",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackB.SUTwoVarDiv.TwoVarDivStatement",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.TrackB.SUTwoVarDiv.TwoVarDivData"
+      ],
+      "depends_on_value_pruned": []
+    }
+  ]
+}

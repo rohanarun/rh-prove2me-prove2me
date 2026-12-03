@@ -1,0 +1,39 @@
+{
+  "card_count": 3,
+  "cards": [
+    {
+      "card_id": "BSD.TrackB.SUTwoVarDiv.TwoVarDivData",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 3,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "BSD.TrackB.SUTwoVarDiv.TwoVarDivStatement",
+      "kind": "definition",
+      "batch_index": 1,
+      "batch_count": 3,
+      "prerequisites": [
+        "BSD.TrackB.SUTwoVarDiv.TwoVarDivData"
+      ],
+      "prerequisite_batches": {
+        "BSD.TrackB.SUTwoVarDiv.TwoVarDivData": 0
+      }
+    },
+    {
+      "card_id": "BSD.Thm_B_SU_TwoVar_Div.solution",
+      "kind": "theorem",
+      "batch_index": 2,
+      "batch_count": 3,
+      "prerequisites": [
+        "BSD.TrackB.SUTwoVarDiv.TwoVarDivData",
+        "BSD.TrackB.SUTwoVarDiv.TwoVarDivStatement"
+      ],
+      "prerequisite_batches": {
+        "BSD.TrackB.SUTwoVarDiv.TwoVarDivData": 0,
+        "BSD.TrackB.SUTwoVarDiv.TwoVarDivStatement": 1
+      }
+    }
+  ]
+}

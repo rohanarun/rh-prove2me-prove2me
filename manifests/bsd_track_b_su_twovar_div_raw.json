@@ -1,0 +1,46 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "Mathlib"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.TrackB.SUTwoVarDiv.TwoVarDivData",
+      "kind": "inductive",
+      "typeConstants": [
+        "CommRing",
+        "Ideal",
+        "Prop"
+      ],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.TrackB.SUTwoVarDiv.TwoVarDivStatement",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.TrackB.SUTwoVarDiv.TwoVarDivData",
+        "CommRing",
+        "Prop"
+      ],
+      "valueConstants": [
+        "BSD.TrackB.SUTwoVarDiv.TwoVarDivData.characteristic_ideal",
+        "BSD.TrackB.SUTwoVarDiv.TwoVarDivData.divisibility_holds",
+        "BSD.TrackB.SUTwoVarDiv.TwoVarDivData.p_adic_l_ideal"
+      ]
+    },
+    {
+      "name": "BSD.Thm_B_SU_TwoVar_Div.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.TrackB.SUTwoVarDiv.TwoVarDivData",
+        "BSD.TrackB.SUTwoVarDiv.TwoVarDivStatement",
+        "CommRing",
+        "Prop"
+      ],
+      "valueConstants": [
+        "BSD.TrackB.SUTwoVarDiv.TwoVarDivData",
+        "BSD.TrackB.SUTwoVarDiv.TwoVarDivStatement"
+      ]
+    }
+  ]
+}

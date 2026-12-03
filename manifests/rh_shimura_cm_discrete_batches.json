@@ -1,0 +1,15 @@
+{
+  "batch_count": 3,
+  "batches": [
+    [
+      "RH.ShimuraCMDiscrete.CMAndDiscreteData",
+      "RH.ShimuraCMDiscrete.ShimuraIntegralData"
+    ],
+    [
+      "RH.ShimuraCMDiscrete.shimuraCMDiscreteHold"
+    ],
+    [
+      "RH.ShimuraCMDiscrete.Thm_RH_Shimura_CM_Discrete.solution"
+    ]
+  ]
+}
