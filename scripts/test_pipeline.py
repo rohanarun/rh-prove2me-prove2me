@@ -151,6 +151,12 @@ def main() -> None:
             )
         )
         assert track_c_batches["batch_count"] == 4
+        c_fam_batches = json.loads(
+            (ROOT / "manifests" / "bsd_track_c_gu31_families_batches.json").read_text(
+                encoding="utf-8"
+            )
+        )
+        assert c_fam_batches["batch_count"] == 3
         b_root_batches = json.loads(
             (ROOT / "manifests" / "bsd_track_b_root_batches.json").read_text(
                 encoding="utf-8"

@@ -1,0 +1,14 @@
+{
+  "batch_count": 3,
+  "batches": [
+    [
+      "BSD.TrackC.GU31Families.GU31FamilySpec"
+    ],
+    [
+      "BSD.TrackC.GU31Families.GU31FamilyStatement"
+    ],
+    [
+      "BSD.Thm_C_GU31_Families.solution"
+    ]
+  ]
+}

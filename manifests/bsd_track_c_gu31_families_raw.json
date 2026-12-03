@@ -1,0 +1,46 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "Mathlib"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.TrackC.GU31Families.GU31FamilySpec",
+      "kind": "inductive",
+      "typeConstants": [
+        "CommRing",
+        "Int",
+        "Nat",
+        "Prop"
+      ],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.TrackC.GU31Families.GU31FamilyStatement",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.TrackC.GU31Families.GU31FamilySpec",
+        "CommRing",
+        "Prop"
+      ],
+      "valueConstants": [
+        "BSD.TrackC.GU31Families.GU31FamilySpec.non_ordinary_active",
+        "BSD.TrackC.GU31Families.GU31FamilySpec.prime_modulus"
+      ]
+    },
+    {
+      "name": "BSD.Thm_C_GU31_Families.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.TrackC.GU31Families.GU31FamilySpec",
+        "BSD.TrackC.GU31Families.GU31FamilyStatement",
+        "CommRing",
+        "Prop"
+      ],
+      "valueConstants": [
+        "BSD.TrackC.GU31Families.GU31FamilySpec",
+        "BSD.TrackC.GU31Families.GU31FamilyStatement"
+      ]
+    }
+  ]
+}

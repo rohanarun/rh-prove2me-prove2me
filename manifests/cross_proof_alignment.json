@@ -137,6 +137,14 @@
       "milestone_count": 5
     },
     {
+      "proof_label": "bsd-track-c-gu31-families",
+      "targets": [
+        "BSD.Thm_C_GU31_Families.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
+    },
+    {
       "proof_label": "bsd-track-c",
       "targets": [
         "BSD.TrackC.Root.solution"
@@ -153,7 +161,7 @@
       "milestone_count": 4
     }
   ],
-  "aligned_group_count": 59,
+  "aligned_group_count": 62,
   "aligned_groups": [
     {
       "canonical_key": "analyticrankdata",
@@ -344,6 +352,30 @@
           "node_id": "BSD.TrackC.GU31FamilyData",
           "kind": "inductive",
           "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "gu31familyspec",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-c-gu31-families",
+          "node_id": "BSD.TrackC.GU31Families.GU31FamilySpec",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "gu31familystatement",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-c-gu31-families",
+          "node_id": "BSD.TrackC.GU31Families.GU31FamilyStatement",
+          "kind": "definition",
+          "prereq_count": 1
         }
       ]
     },
@@ -762,6 +794,18 @@
         {
           "proof_label": "bsd-track-c-gu31",
           "node_id": "BSD.Thm_C_GU31_Divisibility.solution",
+          "kind": "theorem",
+          "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_c_gu31_families",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-track-c-gu31-families",
+          "node_id": "BSD.Thm_C_GU31_Families.solution",
           "kind": "theorem",
           "prereq_count": 2
         }
