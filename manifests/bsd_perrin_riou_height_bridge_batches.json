@@ -1,0 +1,17 @@
+{
+  "batch_count": 4,
+  "batches": [
+    [
+      "BSD.PerrinRiouHeightBridge.PerrinRiouPairingDatum"
+    ],
+    [
+      "BSD.PerrinRiouHeightBridge.HigherRankPadicBSDAssembly"
+    ],
+    [
+      "BSD.PerrinRiouHeightBridge.perrinRiouHeightBridge"
+    ],
+    [
+      "BSD.PerrinRiouHeightBridge.Thm_BSD_Perrin_Riou_Height_Bridge.solution"
+    ]
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "BSD.PerrinRiouHeightBridge.Defs",
+    "BSD.PerrinRiouHeightBridge.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.PerrinRiouHeightBridge.PerrinRiouPairingDatum",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.PerrinRiouHeightBridge.HigherRankPadicBSDAssembly",
+      "kind": "inductive",
+      "typeConstants": [
+        "BSD.PerrinRiouHeightBridge.PerrinRiouPairingDatum"
+      ],
+      "valueConstants": [
+        "BSD.PerrinRiouHeightBridge.PerrinRiouPairingDatum"
+      ]
+    },
+    {
+      "name": "BSD.PerrinRiouHeightBridge.perrinRiouHeightBridge",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.PerrinRiouHeightBridge.HigherRankPadicBSDAssembly"
+      ],
+      "valueConstants": [
+        "BSD.PerrinRiouHeightBridge.HigherRankPadicBSDAssembly"
+      ]
+    },
+    {
+      "name": "BSD.PerrinRiouHeightBridge.Thm_BSD_Perrin_Riou_Height_Bridge.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.PerrinRiouHeightBridge.perrinRiouHeightBridge"
+      ],
+      "valueConstants": []
+    }
+  ]
+}

@@ -113,6 +113,14 @@
       "milestone_count": 4
     },
     {
+      "proof_label": "bsd-perrin-riou-height-bridge",
+      "targets": [
+        "BSD.PerrinRiouHeightBridge.Thm_BSD_Perrin_Riou_Height_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
       "proof_label": "bsd-regulator-cassels-tate-bridge",
       "targets": [
         "BSD.RegulatorCasselsTateBridge.Thm_BSD_Regulator_Cassels_Tate_Bridge.solution"
@@ -594,7 +602,7 @@
       "milestone_count": 4
     }
   ],
-  "aligned_group_count": 402,
+  "aligned_group_count": 406,
   "aligned_groups": [
     {
       "canonical_key": "add",
@@ -2099,6 +2107,18 @@
           "node_id": "BSD.TrackC.KlingenGU31.HidaFamilyDatum",
           "kind": "inductive",
           "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "higherrankpadicbsdassembly",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-perrin-riou-height-bridge",
+          "node_id": "BSD.PerrinRiouHeightBridge.HigherRankPadicBSDAssembly",
+          "kind": "inductive",
+          "prereq_count": 1
         }
       ]
     },
@@ -4239,6 +4259,30 @@
       ]
     },
     {
+      "canonical_key": "perrinriouheightbridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-perrin-riou-height-bridge",
+          "node_id": "BSD.PerrinRiouHeightBridge.perrinRiouHeightBridge",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "perrinrioupairingdatum",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-perrin-riou-height-bridge",
+          "node_id": "BSD.PerrinRiouHeightBridge.PerrinRiouPairingDatum",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
       "canonical_key": "plusminusbsddeduction",
       "proof_count": 1,
       "nodes": [
@@ -5361,6 +5405,18 @@
         {
           "proof_label": "bsd-padic-mtt-bridge",
           "node_id": "BSD.PadicMTTBridge.Thm_BSD_Padic_MTT_Bridge.solution",
+          "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_bsd_perrin_riou_height_bridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-perrin-riou-height-bridge",
+          "node_id": "BSD.PerrinRiouHeightBridge.Thm_BSD_Perrin_Riou_Height_Bridge.solution",
           "kind": "theorem",
           "prereq_count": 1
         }

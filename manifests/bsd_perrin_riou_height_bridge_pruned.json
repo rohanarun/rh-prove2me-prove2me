@@ -1,0 +1,43 @@
+{
+  "targets": [
+    "BSD.PerrinRiouHeightBridge.Thm_BSD_Perrin_Riou_Height_Bridge.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "BSD.PerrinRiouHeightBridge.HigherRankPadicBSDAssembly",
+      "kind": "inductive",
+      "depends_on_type": [
+        "BSD.PerrinRiouHeightBridge.PerrinRiouPairingDatum"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.PerrinRiouHeightBridge.PerrinRiouPairingDatum"
+      ]
+    },
+    {
+      "id": "BSD.PerrinRiouHeightBridge.PerrinRiouPairingDatum",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.PerrinRiouHeightBridge.Thm_BSD_Perrin_Riou_Height_Bridge.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.PerrinRiouHeightBridge.perrinRiouHeightBridge"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.PerrinRiouHeightBridge.perrinRiouHeightBridge",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.PerrinRiouHeightBridge.HigherRankPadicBSDAssembly"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.PerrinRiouHeightBridge.HigherRankPadicBSDAssembly"
+      ]
+    }
+  ]
+}
