@@ -1,0 +1,43 @@
+{
+  "targets": [
+    "BSD.FrobeniusTraceBridge.Thm_BSD_Frobenius_Trace_Bridge.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "BSD.FrobeniusTraceBridge.FrobeniusRankAssembly",
+      "kind": "inductive",
+      "depends_on_type": [
+        "BSD.FrobeniusTraceBridge.FrobeniusTraceDatum"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.FrobeniusTraceBridge.FrobeniusTraceDatum"
+      ]
+    },
+    {
+      "id": "BSD.FrobeniusTraceBridge.FrobeniusTraceDatum",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.FrobeniusTraceBridge.Thm_BSD_Frobenius_Trace_Bridge.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.FrobeniusTraceBridge.frobeniusTraceRankBridge"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.FrobeniusTraceBridge.frobeniusTraceRankBridge",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.FrobeniusTraceBridge.FrobeniusRankAssembly"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.FrobeniusTraceBridge.FrobeniusRankAssembly"
+      ]
+    }
+  ]
+}

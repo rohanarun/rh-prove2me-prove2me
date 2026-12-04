@@ -1379,9 +1379,22 @@
         "BSD.NekovarParityBridge.Thm_BSD_Nekovar_Parity_Bridge.solution"
       ],
       "live_status": "STAGED_PENDING_NETWORK_AND_KEY"
+    },
+    {
+      "track": "bsd-frobenius-trace-bridge",
+      "manifest_prefix": "bsd_frobenius_trace_bridge",
+      "batch_count": 4,
+      "card_count": 4,
+      "card_ids": [
+        "BSD.FrobeniusTraceBridge.FrobeniusTraceDatum",
+        "BSD.FrobeniusTraceBridge.FrobeniusRankAssembly",
+        "BSD.FrobeniusTraceBridge.frobeniusTraceRankBridge",
+        "BSD.FrobeniusTraceBridge.Thm_BSD_Frobenius_Trace_Bridge.solution"
+      ],
+      "live_status": "STAGED_PENDING_NETWORK_AND_KEY"
     }
   ],
-  "total_staged_cards": 689,
+  "total_staged_cards": 693,
   "api_auth_verified": true,
   "api_version": "0.14.0",
   "active_pending_jobs": [

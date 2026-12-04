@@ -1,0 +1,43 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "BSD.FrobeniusTraceBridge.Defs",
+    "BSD.FrobeniusTraceBridge.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.FrobeniusTraceBridge.FrobeniusTraceDatum",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.FrobeniusTraceBridge.FrobeniusRankAssembly",
+      "kind": "inductive",
+      "typeConstants": [
+        "BSD.FrobeniusTraceBridge.FrobeniusTraceDatum"
+      ],
+      "valueConstants": [
+        "BSD.FrobeniusTraceBridge.FrobeniusTraceDatum"
+      ]
+    },
+    {
+      "name": "BSD.FrobeniusTraceBridge.frobeniusTraceRankBridge",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.FrobeniusTraceBridge.FrobeniusRankAssembly"
+      ],
+      "valueConstants": [
+        "BSD.FrobeniusTraceBridge.FrobeniusRankAssembly"
+      ]
+    },
+    {
+      "name": "BSD.FrobeniusTraceBridge.Thm_BSD_Frobenius_Trace_Bridge.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.FrobeniusTraceBridge.frobeniusTraceRankBridge"
+      ],
+      "valueConstants": []
+    }
+  ]
+}

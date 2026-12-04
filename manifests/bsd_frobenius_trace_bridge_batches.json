@@ -1,0 +1,17 @@
+{
+  "batch_count": 4,
+  "batches": [
+    [
+      "BSD.FrobeniusTraceBridge.FrobeniusTraceDatum"
+    ],
+    [
+      "BSD.FrobeniusTraceBridge.FrobeniusRankAssembly"
+    ],
+    [
+      "BSD.FrobeniusTraceBridge.frobeniusTraceRankBridge"
+    ],
+    [
+      "BSD.FrobeniusTraceBridge.Thm_BSD_Frobenius_Trace_Bridge.solution"
+    ]
+  ]
+}
