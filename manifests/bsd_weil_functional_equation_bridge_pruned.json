@@ -1,0 +1,43 @@
+{
+  "targets": [
+    "BSD.WeilFunctionalEquationBridge.Thm_BSD_Weil_Functional_Equation_Bridge.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "BSD.WeilFunctionalEquationBridge.FunctionalEquationAssembly",
+      "kind": "inductive",
+      "depends_on_type": [
+        "BSD.WeilFunctionalEquationBridge.FunctionalEquationDatum"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.WeilFunctionalEquationBridge.FunctionalEquationDatum"
+      ]
+    },
+    {
+      "id": "BSD.WeilFunctionalEquationBridge.FunctionalEquationDatum",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.WeilFunctionalEquationBridge.Thm_BSD_Weil_Functional_Equation_Bridge.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.WeilFunctionalEquationBridge.weilFunctionalEquationBridge"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.WeilFunctionalEquationBridge.weilFunctionalEquationBridge",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.WeilFunctionalEquationBridge.FunctionalEquationAssembly"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.WeilFunctionalEquationBridge.FunctionalEquationAssembly"
+      ]
+    }
+  ]
+}

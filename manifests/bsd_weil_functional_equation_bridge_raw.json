@@ -1,0 +1,43 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "BSD.WeilFunctionalEquationBridge.Defs",
+    "BSD.WeilFunctionalEquationBridge.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.WeilFunctionalEquationBridge.FunctionalEquationDatum",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.WeilFunctionalEquationBridge.FunctionalEquationAssembly",
+      "kind": "inductive",
+      "typeConstants": [
+        "BSD.WeilFunctionalEquationBridge.FunctionalEquationDatum"
+      ],
+      "valueConstants": [
+        "BSD.WeilFunctionalEquationBridge.FunctionalEquationDatum"
+      ]
+    },
+    {
+      "name": "BSD.WeilFunctionalEquationBridge.weilFunctionalEquationBridge",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.WeilFunctionalEquationBridge.FunctionalEquationAssembly"
+      ],
+      "valueConstants": [
+        "BSD.WeilFunctionalEquationBridge.FunctionalEquationAssembly"
+      ]
+    },
+    {
+      "name": "BSD.WeilFunctionalEquationBridge.Thm_BSD_Weil_Functional_Equation_Bridge.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.WeilFunctionalEquationBridge.weilFunctionalEquationBridge"
+      ],
+      "valueConstants": []
+    }
+  ]
+}

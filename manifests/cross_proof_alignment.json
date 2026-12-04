@@ -481,6 +481,14 @@
       "milestone_count": 3
     },
     {
+      "proof_label": "bsd-weil-functional-equation-bridge",
+      "targets": [
+        "BSD.WeilFunctionalEquationBridge.Thm_BSD_Weil_Functional_Equation_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
       "proof_label": "rh-adelic-weil-siegel",
       "targets": [
         "RH.AdelicWeilSiegel.Thm_RH_Adelic_Weil_Siegel.solution"
@@ -602,7 +610,7 @@
       "milestone_count": 4
     }
   ],
-  "aligned_group_count": 406,
+  "aligned_group_count": 410,
   "aligned_groups": [
     {
       "canonical_key": "add",
@@ -1495,6 +1503,30 @@
           "node_id": "BSD.FrobeniusTraceBridge.frobeniusTraceRankBridge",
           "kind": "definition",
           "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "functionalequationassembly",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-weil-functional-equation-bridge",
+          "node_id": "BSD.WeilFunctionalEquationBridge.FunctionalEquationAssembly",
+          "kind": "inductive",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "functionalequationdatum",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-weil-functional-equation-bridge",
+          "node_id": "BSD.WeilFunctionalEquationBridge.FunctionalEquationDatum",
+          "kind": "inductive",
+          "prereq_count": 0
         }
       ]
     },
@@ -5459,6 +5491,18 @@
       ]
     },
     {
+      "canonical_key": "thm_bsd_weil_functional_equation_bridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-weil-functional-equation-bridge",
+          "node_id": "BSD.WeilFunctionalEquationBridge.Thm_BSD_Weil_Functional_Equation_Bridge.solution",
+          "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
       "canonical_key": "thm_c_gu31_divisibility_bound",
       "proof_count": 1,
       "nodes": [
@@ -6990,6 +7034,18 @@
           "proof_label": "rh-label-characters",
           "node_id": "PUnit.unit",
           "kind": "constructor",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "weilfunctionalequationbridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-weil-functional-equation-bridge",
+          "node_id": "BSD.WeilFunctionalEquationBridge.weilFunctionalEquationBridge",
+          "kind": "definition",
           "prereq_count": 1
         }
       ]

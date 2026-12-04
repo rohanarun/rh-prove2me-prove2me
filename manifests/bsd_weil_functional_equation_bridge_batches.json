@@ -1,0 +1,17 @@
+{
+  "batch_count": 4,
+  "batches": [
+    [
+      "BSD.WeilFunctionalEquationBridge.FunctionalEquationDatum"
+    ],
+    [
+      "BSD.WeilFunctionalEquationBridge.FunctionalEquationAssembly"
+    ],
+    [
+      "BSD.WeilFunctionalEquationBridge.weilFunctionalEquationBridge"
+    ],
+    [
+      "BSD.WeilFunctionalEquationBridge.Thm_BSD_Weil_Functional_Equation_Bridge.solution"
+    ]
+  ]
+}
