@@ -1,0 +1,43 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "BSD.ColemanGrossHeightBridge.Defs",
+    "BSD.ColemanGrossHeightBridge.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.ColemanGrossHeightBridge.ColemanGrossPairingDatum",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.ColemanGrossHeightBridge.ColemanGrossBSDAssembly",
+      "kind": "inductive",
+      "typeConstants": [
+        "BSD.ColemanGrossHeightBridge.ColemanGrossPairingDatum"
+      ],
+      "valueConstants": [
+        "BSD.ColemanGrossHeightBridge.ColemanGrossPairingDatum"
+      ]
+    },
+    {
+      "name": "BSD.ColemanGrossHeightBridge.colemanGrossHeightBridge",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.ColemanGrossHeightBridge.ColemanGrossBSDAssembly"
+      ],
+      "valueConstants": [
+        "BSD.ColemanGrossHeightBridge.ColemanGrossBSDAssembly"
+      ]
+    },
+    {
+      "name": "BSD.ColemanGrossHeightBridge.Thm_BSD_Coleman_Gross_Height_Bridge.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.ColemanGrossHeightBridge.colemanGrossHeightBridge"
+      ],
+      "valueConstants": []
+    }
+  ]
+}

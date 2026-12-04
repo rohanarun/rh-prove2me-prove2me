@@ -1,0 +1,43 @@
+{
+  "targets": [
+    "BSD.ColemanGrossHeightBridge.Thm_BSD_Coleman_Gross_Height_Bridge.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "BSD.ColemanGrossHeightBridge.ColemanGrossBSDAssembly",
+      "kind": "inductive",
+      "depends_on_type": [
+        "BSD.ColemanGrossHeightBridge.ColemanGrossPairingDatum"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.ColemanGrossHeightBridge.ColemanGrossPairingDatum"
+      ]
+    },
+    {
+      "id": "BSD.ColemanGrossHeightBridge.ColemanGrossPairingDatum",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.ColemanGrossHeightBridge.Thm_BSD_Coleman_Gross_Height_Bridge.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.ColemanGrossHeightBridge.colemanGrossHeightBridge"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.ColemanGrossHeightBridge.colemanGrossHeightBridge",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.ColemanGrossHeightBridge.ColemanGrossBSDAssembly"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.ColemanGrossHeightBridge.ColemanGrossBSDAssembly"
+      ]
+    }
+  ]
+}

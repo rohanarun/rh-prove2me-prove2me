@@ -25,6 +25,14 @@
       "milestone_count": 4
     },
     {
+      "proof_label": "bsd-coleman-gross-height-bridge",
+      "targets": [
+        "BSD.ColemanGrossHeightBridge.Thm_BSD_Coleman_Gross_Height_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
       "proof_label": "bsd-converse-selmer-bridge",
       "targets": [
         "BSD.ConverseSelmerBridge.Thm_BSD_Converse_Selmer_Bridge.solution"
@@ -626,7 +634,7 @@
       "milestone_count": 4
     }
   ],
-  "aligned_group_count": 417,
+  "aligned_group_count": 421,
   "aligned_groups": [
     {
       "canonical_key": "add",
@@ -1099,6 +1107,42 @@
           "node_id": "RH.LibNew.cohomologyComparisonHold",
           "kind": "definition",
           "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "colemangrossbsdassembly",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-coleman-gross-height-bridge",
+          "node_id": "BSD.ColemanGrossHeightBridge.ColemanGrossBSDAssembly",
+          "kind": "inductive",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "colemangrossheightbridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-coleman-gross-height-bridge",
+          "node_id": "BSD.ColemanGrossHeightBridge.colemanGrossHeightBridge",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "colemangrosspairingdatum",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-coleman-gross-height-bridge",
+          "node_id": "BSD.ColemanGrossHeightBridge.ColemanGrossPairingDatum",
+          "kind": "inductive",
+          "prereq_count": 0
         }
       ]
     },
@@ -5471,6 +5515,18 @@
         {
           "proof_label": "bsd-bloch-kato-tamagawa-bridge",
           "node_id": "BSD.BlochKatoTamagawaBridge.Thm_BSD_Bloch_Kato_Tamagawa_Bridge.solution",
+          "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_bsd_coleman_gross_height_bridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-coleman-gross-height-bridge",
+          "node_id": "BSD.ColemanGrossHeightBridge.Thm_BSD_Coleman_Gross_Height_Bridge.solution",
           "kind": "theorem",
           "prereq_count": 1
         }

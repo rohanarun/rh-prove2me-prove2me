@@ -1,0 +1,49 @@
+{
+  "card_count": 4,
+  "cards": [
+    {
+      "card_id": "BSD.ColemanGrossHeightBridge.ColemanGrossPairingDatum",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 4,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "BSD.ColemanGrossHeightBridge.ColemanGrossBSDAssembly",
+      "kind": "inductive",
+      "batch_index": 1,
+      "batch_count": 4,
+      "prerequisites": [
+        "BSD.ColemanGrossHeightBridge.ColemanGrossPairingDatum"
+      ],
+      "prerequisite_batches": {
+        "BSD.ColemanGrossHeightBridge.ColemanGrossPairingDatum": 0
+      }
+    },
+    {
+      "card_id": "BSD.ColemanGrossHeightBridge.colemanGrossHeightBridge",
+      "kind": "definition",
+      "batch_index": 2,
+      "batch_count": 4,
+      "prerequisites": [
+        "BSD.ColemanGrossHeightBridge.ColemanGrossBSDAssembly"
+      ],
+      "prerequisite_batches": {
+        "BSD.ColemanGrossHeightBridge.ColemanGrossBSDAssembly": 1
+      }
+    },
+    {
+      "card_id": "BSD.ColemanGrossHeightBridge.Thm_BSD_Coleman_Gross_Height_Bridge.solution",
+      "kind": "theorem",
+      "batch_index": 3,
+      "batch_count": 4,
+      "prerequisites": [
+        "BSD.ColemanGrossHeightBridge.colemanGrossHeightBridge"
+      ],
+      "prerequisite_batches": {
+        "BSD.ColemanGrossHeightBridge.colemanGrossHeightBridge": 2
+      }
+    }
+  ]
+}
