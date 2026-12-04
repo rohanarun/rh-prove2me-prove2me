@@ -1,0 +1,43 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "BSD.TorsionIsogenyBridge.Defs",
+    "BSD.TorsionIsogenyBridge.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.TorsionIsogenyBridge.IsogenyInvarianceDatum",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.TorsionIsogenyBridge.TorsionIsogenyAssembly",
+      "kind": "inductive",
+      "typeConstants": [
+        "BSD.TorsionIsogenyBridge.IsogenyInvarianceDatum"
+      ],
+      "valueConstants": [
+        "BSD.TorsionIsogenyBridge.IsogenyInvarianceDatum"
+      ]
+    },
+    {
+      "name": "BSD.TorsionIsogenyBridge.torsionIsogenyInvarianceBridge",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.TorsionIsogenyBridge.TorsionIsogenyAssembly"
+      ],
+      "valueConstants": [
+        "BSD.TorsionIsogenyBridge.TorsionIsogenyAssembly"
+      ]
+    },
+    {
+      "name": "BSD.TorsionIsogenyBridge.Thm_BSD_Torsion_Isogeny_Bridge.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.TorsionIsogenyBridge.torsionIsogenyInvarianceBridge"
+      ],
+      "valueConstants": []
+    }
+  ]
+}

@@ -113,6 +113,14 @@
       "milestone_count": 4
     },
     {
+      "proof_label": "bsd-torsion-isogeny-bridge",
+      "targets": [
+        "BSD.TorsionIsogenyBridge.Thm_BSD_Torsion_Isogeny_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
       "proof_label": "bsd-track-a-derived-l-value-bridge",
       "targets": [
         "BSD.TrackA.DerivedLValueBridge.Thm_A_Derived_L_Value_Bridge.solution"
@@ -570,7 +578,7 @@
       "milestone_count": 4
     }
   ],
-  "aligned_group_count": 390,
+  "aligned_group_count": 394,
   "aligned_groups": [
     {
       "canonical_key": "add",
@@ -2531,6 +2539,18 @@
           "node_id": "Ring.intCast_ofNat",
           "kind": "theorem",
           "prereq_count": 10
+        }
+      ]
+    },
+    {
+      "canonical_key": "isogenyinvariancedatum",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-torsion-isogeny-bridge",
+          "node_id": "BSD.TorsionIsogenyBridge.IsogenyInvarianceDatum",
+          "kind": "inductive",
+          "prereq_count": 0
         }
       ]
     },
@@ -5259,6 +5279,18 @@
       ]
     },
     {
+      "canonical_key": "thm_bsd_torsion_isogeny_bridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-torsion-isogeny-bridge",
+          "node_id": "BSD.TorsionIsogenyBridge.Thm_BSD_Torsion_Isogeny_Bridge.solution",
+          "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
       "canonical_key": "thm_c_gu31_divisibility_bound",
       "proof_count": 1,
       "nodes": [
@@ -6233,6 +6265,30 @@
           "node_id": "PartialOrder.toPreorder",
           "kind": "definition",
           "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "torsionisogenyassembly",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-torsion-isogeny-bridge",
+          "node_id": "BSD.TorsionIsogenyBridge.TorsionIsogenyAssembly",
+          "kind": "inductive",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "torsionisogenyinvariancebridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-torsion-isogeny-bridge",
+          "node_id": "BSD.TorsionIsogenyBridge.torsionIsogenyInvarianceBridge",
+          "kind": "definition",
+          "prereq_count": 1
         }
       ]
     },

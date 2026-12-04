@@ -1,0 +1,17 @@
+{
+  "batch_count": 4,
+  "batches": [
+    [
+      "BSD.TorsionIsogenyBridge.IsogenyInvarianceDatum"
+    ],
+    [
+      "BSD.TorsionIsogenyBridge.TorsionIsogenyAssembly"
+    ],
+    [
+      "BSD.TorsionIsogenyBridge.torsionIsogenyInvarianceBridge"
+    ],
+    [
+      "BSD.TorsionIsogenyBridge.Thm_BSD_Torsion_Isogeny_Bridge.solution"
+    ]
+  ]
+}
