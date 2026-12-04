@@ -1,0 +1,17 @@
+{
+  "batch_count": 4,
+  "batches": [
+    [
+      "BSD.ConverseSelmerBridge.ConverseDivisibilityDatum"
+    ],
+    [
+      "BSD.ConverseSelmerBridge.ConverseSelmerAssembly"
+    ],
+    [
+      "BSD.ConverseSelmerBridge.converseSelmerImplication"
+    ],
+    [
+      "BSD.ConverseSelmerBridge.Thm_BSD_Converse_Selmer_Bridge.solution"
+    ]
+  ]
+}

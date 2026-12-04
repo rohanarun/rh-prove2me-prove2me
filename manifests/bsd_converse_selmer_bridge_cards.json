@@ -1,0 +1,49 @@
+{
+  "card_count": 4,
+  "cards": [
+    {
+      "card_id": "BSD.ConverseSelmerBridge.ConverseDivisibilityDatum",
+      "kind": "inductive",
+      "batch_index": 0,
+      "batch_count": 4,
+      "prerequisites": [],
+      "prerequisite_batches": {}
+    },
+    {
+      "card_id": "BSD.ConverseSelmerBridge.ConverseSelmerAssembly",
+      "kind": "inductive",
+      "batch_index": 1,
+      "batch_count": 4,
+      "prerequisites": [
+        "BSD.ConverseSelmerBridge.ConverseDivisibilityDatum"
+      ],
+      "prerequisite_batches": {
+        "BSD.ConverseSelmerBridge.ConverseDivisibilityDatum": 0
+      }
+    },
+    {
+      "card_id": "BSD.ConverseSelmerBridge.converseSelmerImplication",
+      "kind": "definition",
+      "batch_index": 2,
+      "batch_count": 4,
+      "prerequisites": [
+        "BSD.ConverseSelmerBridge.ConverseSelmerAssembly"
+      ],
+      "prerequisite_batches": {
+        "BSD.ConverseSelmerBridge.ConverseSelmerAssembly": 1
+      }
+    },
+    {
+      "card_id": "BSD.ConverseSelmerBridge.Thm_BSD_Converse_Selmer_Bridge.solution",
+      "kind": "theorem",
+      "batch_index": 3,
+      "batch_count": 4,
+      "prerequisites": [
+        "BSD.ConverseSelmerBridge.converseSelmerImplication"
+      ],
+      "prerequisite_batches": {
+        "BSD.ConverseSelmerBridge.converseSelmerImplication": 2
+      }
+    }
+  ]
+}

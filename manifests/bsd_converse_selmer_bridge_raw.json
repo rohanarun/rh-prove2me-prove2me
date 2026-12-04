@@ -1,0 +1,43 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "BSD.ConverseSelmerBridge.Defs",
+    "BSD.ConverseSelmerBridge.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.ConverseSelmerBridge.ConverseDivisibilityDatum",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.ConverseSelmerBridge.ConverseSelmerAssembly",
+      "kind": "inductive",
+      "typeConstants": [
+        "BSD.ConverseSelmerBridge.ConverseDivisibilityDatum"
+      ],
+      "valueConstants": [
+        "BSD.ConverseSelmerBridge.ConverseDivisibilityDatum"
+      ]
+    },
+    {
+      "name": "BSD.ConverseSelmerBridge.converseSelmerImplication",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.ConverseSelmerBridge.ConverseSelmerAssembly"
+      ],
+      "valueConstants": [
+        "BSD.ConverseSelmerBridge.ConverseSelmerAssembly"
+      ]
+    },
+    {
+      "name": "BSD.ConverseSelmerBridge.Thm_BSD_Converse_Selmer_Bridge.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.ConverseSelmerBridge.converseSelmerImplication"
+      ],
+      "valueConstants": []
+    }
+  ]
+}
