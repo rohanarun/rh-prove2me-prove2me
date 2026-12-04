@@ -17,6 +17,14 @@
       "milestone_count": 4
     },
     {
+      "proof_label": "bsd-bloch-kato-tamagawa-bridge",
+      "targets": [
+        "BSD.BlochKatoTamagawaBridge.Thm_BSD_Bloch_Kato_Tamagawa_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
       "proof_label": "bsd-converse-selmer-bridge",
       "targets": [
         "BSD.ConverseSelmerBridge.Thm_BSD_Converse_Selmer_Bridge.solution"
@@ -618,7 +626,7 @@
       "milestone_count": 4
     }
   ],
-  "aligned_group_count": 413,
+  "aligned_group_count": 417,
   "aligned_groups": [
     {
       "canonical_key": "add",
@@ -940,6 +948,42 @@
           "proof_label": "bsd-anticyclotomic-iwasawa-bridge",
           "node_id": "BSD.AnticyclotomicIwasawaBridge.BertoliniDarmonAssembly",
           "kind": "inductive",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "blochkatolocaldatum",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-bloch-kato-tamagawa-bridge",
+          "node_id": "BSD.BlochKatoTamagawaBridge.BlochKatoLocalDatum",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "blochkatoselmerassembly",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-bloch-kato-tamagawa-bridge",
+          "node_id": "BSD.BlochKatoTamagawaBridge.BlochKatoSelmerAssembly",
+          "kind": "inductive",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "blochkatotamagawabridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-bloch-kato-tamagawa-bridge",
+          "node_id": "BSD.BlochKatoTamagawaBridge.blochKatoTamagawaBridge",
+          "kind": "definition",
           "prereq_count": 1
         }
       ]
@@ -5415,6 +5459,18 @@
         {
           "proof_label": "bsd-beilinson-kato-iwasawa-bridge",
           "node_id": "BSD.BeilinsonKatoIwasawaBridge.Thm_BSD_Beilinson_Kato_Iwasawa_Bridge.solution",
+          "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_bsd_bloch_kato_tamagawa_bridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-bloch-kato-tamagawa-bridge",
+          "node_id": "BSD.BlochKatoTamagawaBridge.Thm_BSD_Bloch_Kato_Tamagawa_Bridge.solution",
           "kind": "theorem",
           "prereq_count": 1
         }

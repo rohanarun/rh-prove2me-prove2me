@@ -1,0 +1,17 @@
+{
+  "batch_count": 4,
+  "batches": [
+    [
+      "BSD.BlochKatoTamagawaBridge.BlochKatoLocalDatum"
+    ],
+    [
+      "BSD.BlochKatoTamagawaBridge.BlochKatoSelmerAssembly"
+    ],
+    [
+      "BSD.BlochKatoTamagawaBridge.blochKatoTamagawaBridge"
+    ],
+    [
+      "BSD.BlochKatoTamagawaBridge.Thm_BSD_Bloch_Kato_Tamagawa_Bridge.solution"
+    ]
+  ]
+}

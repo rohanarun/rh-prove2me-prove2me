@@ -1,0 +1,43 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "BSD.BlochKatoTamagawaBridge.Defs",
+    "BSD.BlochKatoTamagawaBridge.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.BlochKatoTamagawaBridge.BlochKatoLocalDatum",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.BlochKatoTamagawaBridge.BlochKatoSelmerAssembly",
+      "kind": "inductive",
+      "typeConstants": [
+        "BSD.BlochKatoTamagawaBridge.BlochKatoLocalDatum"
+      ],
+      "valueConstants": [
+        "BSD.BlochKatoTamagawaBridge.BlochKatoLocalDatum"
+      ]
+    },
+    {
+      "name": "BSD.BlochKatoTamagawaBridge.blochKatoTamagawaBridge",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.BlochKatoTamagawaBridge.BlochKatoSelmerAssembly"
+      ],
+      "valueConstants": [
+        "BSD.BlochKatoTamagawaBridge.BlochKatoSelmerAssembly"
+      ]
+    },
+    {
+      "name": "BSD.BlochKatoTamagawaBridge.Thm_BSD_Bloch_Kato_Tamagawa_Bridge.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.BlochKatoTamagawaBridge.blochKatoTamagawaBridge"
+      ],
+      "valueConstants": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "targets": [
+    "BSD.BlochKatoTamagawaBridge.Thm_BSD_Bloch_Kato_Tamagawa_Bridge.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "BSD.BlochKatoTamagawaBridge.BlochKatoLocalDatum",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.BlochKatoTamagawaBridge.BlochKatoSelmerAssembly",
+      "kind": "inductive",
+      "depends_on_type": [
+        "BSD.BlochKatoTamagawaBridge.BlochKatoLocalDatum"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.BlochKatoTamagawaBridge.BlochKatoLocalDatum"
+      ]
+    },
+    {
+      "id": "BSD.BlochKatoTamagawaBridge.Thm_BSD_Bloch_Kato_Tamagawa_Bridge.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.BlochKatoTamagawaBridge.blochKatoTamagawaBridge"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.BlochKatoTamagawaBridge.blochKatoTamagawaBridge",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.BlochKatoTamagawaBridge.BlochKatoSelmerAssembly"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.BlochKatoTamagawaBridge.BlochKatoSelmerAssembly"
+      ]
+    }
+  ]
+}
