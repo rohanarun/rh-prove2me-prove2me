@@ -1,0 +1,43 @@
+{
+  "targets": [
+    "BSD.AnticyclotomicIwasawaBridge.Thm_BSD_Anticyclotomic_Iwasawa_Bridge.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "BSD.AnticyclotomicIwasawaBridge.AnticyclotomicTowerDatum",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.AnticyclotomicIwasawaBridge.BertoliniDarmonAssembly",
+      "kind": "inductive",
+      "depends_on_type": [
+        "BSD.AnticyclotomicIwasawaBridge.AnticyclotomicTowerDatum"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.AnticyclotomicIwasawaBridge.AnticyclotomicTowerDatum"
+      ]
+    },
+    {
+      "id": "BSD.AnticyclotomicIwasawaBridge.Thm_BSD_Anticyclotomic_Iwasawa_Bridge.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.AnticyclotomicIwasawaBridge.anticyclotomicIwasawaBridge"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.AnticyclotomicIwasawaBridge.anticyclotomicIwasawaBridge",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.AnticyclotomicIwasawaBridge.BertoliniDarmonAssembly"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.AnticyclotomicIwasawaBridge.BertoliniDarmonAssembly"
+      ]
+    }
+  ]
+}

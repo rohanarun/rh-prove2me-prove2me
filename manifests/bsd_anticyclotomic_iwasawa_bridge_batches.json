@@ -1,0 +1,17 @@
+{
+  "batch_count": 4,
+  "batches": [
+    [
+      "BSD.AnticyclotomicIwasawaBridge.AnticyclotomicTowerDatum"
+    ],
+    [
+      "BSD.AnticyclotomicIwasawaBridge.BertoliniDarmonAssembly"
+    ],
+    [
+      "BSD.AnticyclotomicIwasawaBridge.anticyclotomicIwasawaBridge"
+    ],
+    [
+      "BSD.AnticyclotomicIwasawaBridge.Thm_BSD_Anticyclotomic_Iwasawa_Bridge.solution"
+    ]
+  ]
+}

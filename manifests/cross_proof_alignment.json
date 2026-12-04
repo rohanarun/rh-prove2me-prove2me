@@ -1,6 +1,14 @@
 {
   "proofs": [
     {
+      "proof_label": "bsd-anticyclotomic-iwasawa-bridge",
+      "targets": [
+        "BSD.AnticyclotomicIwasawaBridge.Thm_BSD_Anticyclotomic_Iwasawa_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
       "proof_label": "bsd-beilinson-kato-iwasawa-bridge",
       "targets": [
         "BSD.BeilinsonKatoIwasawaBridge.Thm_BSD_Beilinson_Kato_Iwasawa_Bridge.solution"
@@ -805,6 +813,30 @@
       ]
     },
     {
+      "canonical_key": "anticyclotomiciwasawabridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-anticyclotomic-iwasawa-bridge",
+          "node_id": "BSD.AnticyclotomicIwasawaBridge.anticyclotomicIwasawaBridge",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "anticyclotomictowerdatum",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-anticyclotomic-iwasawa-bridge",
+          "node_id": "BSD.AnticyclotomicIwasawaBridge.AnticyclotomicTowerDatum",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
       "canonical_key": "autoparam",
       "proof_count": 2,
       "nodes": [
@@ -849,6 +881,18 @@
           "node_id": "Nat.below",
           "kind": "definition",
           "prereq_count": 4
+        }
+      ]
+    },
+    {
+      "canonical_key": "bertolinidarmonassembly",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-anticyclotomic-iwasawa-bridge",
+          "node_id": "BSD.AnticyclotomicIwasawaBridge.BertoliniDarmonAssembly",
+          "kind": "inductive",
+          "prereq_count": 1
         }
       ]
     },
@@ -5125,6 +5169,18 @@
         {
           "proof_label": "bsd-track-b-su-twovar-div-bridge",
           "node_id": "BSD.TrackB.SUTwoVarDivBridge.Thm_B_SU_TwoVar_Div_Bridge.solution",
+          "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_bsd_anticyclotomic_iwasawa_bridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-anticyclotomic-iwasawa-bridge",
+          "node_id": "BSD.AnticyclotomicIwasawaBridge.Thm_BSD_Anticyclotomic_Iwasawa_Bridge.solution",
           "kind": "theorem",
           "prereq_count": 1
         }

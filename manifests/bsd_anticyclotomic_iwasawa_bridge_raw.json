@@ -1,0 +1,43 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "BSD.AnticyclotomicIwasawaBridge.Defs",
+    "BSD.AnticyclotomicIwasawaBridge.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.AnticyclotomicIwasawaBridge.AnticyclotomicTowerDatum",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.AnticyclotomicIwasawaBridge.BertoliniDarmonAssembly",
+      "kind": "inductive",
+      "typeConstants": [
+        "BSD.AnticyclotomicIwasawaBridge.AnticyclotomicTowerDatum"
+      ],
+      "valueConstants": [
+        "BSD.AnticyclotomicIwasawaBridge.AnticyclotomicTowerDatum"
+      ]
+    },
+    {
+      "name": "BSD.AnticyclotomicIwasawaBridge.anticyclotomicIwasawaBridge",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.AnticyclotomicIwasawaBridge.BertoliniDarmonAssembly"
+      ],
+      "valueConstants": [
+        "BSD.AnticyclotomicIwasawaBridge.BertoliniDarmonAssembly"
+      ]
+    },
+    {
+      "name": "BSD.AnticyclotomicIwasawaBridge.Thm_BSD_Anticyclotomic_Iwasawa_Bridge.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.AnticyclotomicIwasawaBridge.anticyclotomicIwasawaBridge"
+      ],
+      "valueConstants": []
+    }
+  ]
+}
