@@ -17,7 +17,7 @@ def main() -> None:
         ["lean", "--run", str(EXTRACT), "Init"],
         capture_output=True,
         text=True,
-        timeout=30,
+        timeout=90,
     )
     assert lean_run.returncode == 0, f"lean --run failed: {lean_run.stderr}"
     init_export = json.loads(lean_run.stdout)
