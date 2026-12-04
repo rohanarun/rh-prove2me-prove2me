@@ -1,0 +1,43 @@
+{
+  "targets": [
+    "BSD.PadicMTTBridge.Thm_BSD_Padic_MTT_Bridge.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "BSD.PadicMTTBridge.PadicBSDAssembly",
+      "kind": "inductive",
+      "depends_on_type": [
+        "BSD.PadicMTTBridge.PadicExceptionalZeroDatum"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.PadicMTTBridge.PadicExceptionalZeroDatum"
+      ]
+    },
+    {
+      "id": "BSD.PadicMTTBridge.PadicExceptionalZeroDatum",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.PadicMTTBridge.Thm_BSD_Padic_MTT_Bridge.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.PadicMTTBridge.padicMTTInterpolationBridge"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.PadicMTTBridge.padicMTTInterpolationBridge",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.PadicMTTBridge.PadicBSDAssembly"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.PadicMTTBridge.PadicBSDAssembly"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "batch_count": 4,
+  "batches": [
+    [
+      "BSD.PadicMTTBridge.PadicExceptionalZeroDatum"
+    ],
+    [
+      "BSD.PadicMTTBridge.PadicBSDAssembly"
+    ],
+    [
+      "BSD.PadicMTTBridge.padicMTTInterpolationBridge"
+    ],
+    [
+      "BSD.PadicMTTBridge.Thm_BSD_Padic_MTT_Bridge.solution"
+    ]
+  ]
+}

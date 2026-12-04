@@ -1,0 +1,43 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "BSD.PadicMTTBridge.Defs",
+    "BSD.PadicMTTBridge.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.PadicMTTBridge.PadicExceptionalZeroDatum",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.PadicMTTBridge.PadicBSDAssembly",
+      "kind": "inductive",
+      "typeConstants": [
+        "BSD.PadicMTTBridge.PadicExceptionalZeroDatum"
+      ],
+      "valueConstants": [
+        "BSD.PadicMTTBridge.PadicExceptionalZeroDatum"
+      ]
+    },
+    {
+      "name": "BSD.PadicMTTBridge.padicMTTInterpolationBridge",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.PadicMTTBridge.PadicBSDAssembly"
+      ],
+      "valueConstants": [
+        "BSD.PadicMTTBridge.PadicBSDAssembly"
+      ]
+    },
+    {
+      "name": "BSD.PadicMTTBridge.Thm_BSD_Padic_MTT_Bridge.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.PadicMTTBridge.padicMTTInterpolationBridge"
+      ],
+      "valueConstants": []
+    }
+  ]
+}

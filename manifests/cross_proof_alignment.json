@@ -89,6 +89,14 @@
       "milestone_count": 4
     },
     {
+      "proof_label": "bsd-padic-mtt-bridge",
+      "targets": [
+        "BSD.PadicMTTBridge.Thm_BSD_Padic_MTT_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
       "proof_label": "bsd-regulator-cassels-tate-bridge",
       "targets": [
         "BSD.RegulatorCasselsTateBridge.Thm_BSD_Regulator_Cassels_Tate_Bridge.solution"
@@ -377,14 +385,6 @@
       "milestone_count": 4
     },
     {
-      "proof_label": "bsd-track-c-gu31",
-      "targets": [
-        "BSD.Thm_C_GU31_Divisibility.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
       "proof_label": "bsd-track-c-klingen-const-term-bridge",
       "targets": [
         "BSD.TrackC.KlingenConstTermBridge.Thm_C_Klingen_ConstTerm_Bridge.solution"
@@ -570,7 +570,7 @@
       "milestone_count": 4
     }
   ],
-  "aligned_group_count": 386,
+  "aligned_group_count": 390,
   "aligned_groups": [
     {
       "canonical_key": "add",
@@ -1761,18 +1761,6 @@
       ]
     },
     {
-      "canonical_key": "gu31divisibilitystatement",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "bsd-track-c-gu31",
-          "node_id": "BSD.TrackC.GU31DivisibilityStatement",
-          "kind": "definition",
-          "prereq_count": 1
-        }
-      ]
-    },
-    {
       "canonical_key": "gu31familybridge",
       "proof_count": 1,
       "nodes": [
@@ -1781,18 +1769,6 @@
           "node_id": "BSD.TrackC.GU31FamiliesBridge.GU31FamilyBridge",
           "kind": "inductive",
           "prereq_count": 1
-        }
-      ]
-    },
-    {
-      "canonical_key": "gu31familydata",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "bsd-track-c-gu31",
-          "node_id": "BSD.TrackC.GU31FamilyData",
-          "kind": "inductive",
-          "prereq_count": 0
         }
       ]
     },
@@ -2753,18 +2729,6 @@
           "node_id": "BSD.TrackC.KlingenConstTermBridge.KlingenConstTermDatum",
           "kind": "inductive",
           "prereq_count": 0
-        }
-      ]
-    },
-    {
-      "canonical_key": "klingeneisensteindata",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "bsd-track-c-gu31",
-          "node_id": "BSD.TrackC.KlingenEisensteinData",
-          "kind": "inductive",
-          "prereq_count": 1
         }
       ]
     },
@@ -4113,6 +4077,30 @@
       ]
     },
     {
+      "canonical_key": "padicbsdassembly",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-padic-mtt-bridge",
+          "node_id": "BSD.PadicMTTBridge.PadicBSDAssembly",
+          "kind": "inductive",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "padicexceptionalzerodatum",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-padic-mtt-bridge",
+          "node_id": "BSD.PadicMTTBridge.PadicExceptionalZeroDatum",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
       "canonical_key": "padichodgecomparisondata",
       "proof_count": 1,
       "nodes": [
@@ -4121,6 +4109,18 @@
           "node_id": "RH.ClassFieldGaloisPadic.PadicHodgeComparisonData",
           "kind": "inductive",
           "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "padicmttinterpolationbridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-padic-mtt-bridge",
+          "node_id": "BSD.PadicMTTBridge.padicMTTInterpolationBridge",
+          "kind": "definition",
+          "prereq_count": 1
         }
       ]
     },
@@ -5223,6 +5223,18 @@
       ]
     },
     {
+      "canonical_key": "thm_bsd_padic_mtt_bridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-padic-mtt-bridge",
+          "node_id": "BSD.PadicMTTBridge.Thm_BSD_Padic_MTT_Bridge.solution",
+          "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
       "canonical_key": "thm_bsd_regulator_cassels_tate_bridge",
       "proof_count": 1,
       "nodes": [
@@ -5243,18 +5255,6 @@
           "node_id": "BSD.TamagawaPeriodBridge.Thm_BSD_Tamagawa_Period_Bridge.solution",
           "kind": "theorem",
           "prereq_count": 1
-        }
-      ]
-    },
-    {
-      "canonical_key": "thm_c_gu31_divisibility",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "bsd-track-c-gu31",
-          "node_id": "BSD.Thm_C_GU31_Divisibility.solution",
-          "kind": "theorem",
-          "prereq_count": 2
         }
       ]
     },
