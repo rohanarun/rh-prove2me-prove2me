@@ -1,0 +1,43 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "BSD.TrackC.GU31HeckeShimuraBridge.Defs",
+    "BSD.TrackC.GU31HeckeShimuraBridge.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.TrackC.GU31HeckeShimuraBridge.GU31ShimuraDatum",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.TrackC.GU31HeckeShimuraBridge.GU31HeckeAtPBridge",
+      "kind": "inductive",
+      "typeConstants": [
+        "BSD.TrackC.GU31HeckeShimuraBridge.GU31ShimuraDatum"
+      ],
+      "valueConstants": [
+        "BSD.TrackC.GU31HeckeShimuraBridge.GU31ShimuraDatum"
+      ]
+    },
+    {
+      "name": "BSD.TrackC.GU31HeckeShimuraBridge.gu31HeckeShimuraControlBridge",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.TrackC.GU31HeckeShimuraBridge.GU31HeckeAtPBridge"
+      ],
+      "valueConstants": [
+        "BSD.TrackC.GU31HeckeShimuraBridge.GU31HeckeAtPBridge"
+      ]
+    },
+    {
+      "name": "BSD.TrackC.GU31HeckeShimuraBridge.Thm_C_GU31_HeckeShimura_Bridge.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.TrackC.GU31HeckeShimuraBridge.gu31HeckeShimuraControlBridge"
+      ],
+      "valueConstants": []
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "batch_count": 4,
+  "batches": [
+    [
+      "BSD.TrackC.GU31HeckeShimuraBridge.GU31ShimuraDatum"
+    ],
+    [
+      "BSD.TrackC.GU31HeckeShimuraBridge.GU31HeckeAtPBridge"
+    ],
+    [
+      "BSD.TrackC.GU31HeckeShimuraBridge.gu31HeckeShimuraControlBridge"
+    ],
+    [
+      "BSD.TrackC.GU31HeckeShimuraBridge.Thm_C_GU31_HeckeShimura_Bridge.solution"
+    ]
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "targets": [
+    "BSD.TrackC.GU31HeckeShimuraBridge.Thm_C_GU31_HeckeShimura_Bridge.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "BSD.TrackC.GU31HeckeShimuraBridge.GU31HeckeAtPBridge",
+      "kind": "inductive",
+      "depends_on_type": [
+        "BSD.TrackC.GU31HeckeShimuraBridge.GU31ShimuraDatum"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackC.GU31HeckeShimuraBridge.GU31ShimuraDatum"
+      ]
+    },
+    {
+      "id": "BSD.TrackC.GU31HeckeShimuraBridge.GU31ShimuraDatum",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackC.GU31HeckeShimuraBridge.Thm_C_GU31_HeckeShimura_Bridge.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TrackC.GU31HeckeShimuraBridge.gu31HeckeShimuraControlBridge"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TrackC.GU31HeckeShimuraBridge.gu31HeckeShimuraControlBridge",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.TrackC.GU31HeckeShimuraBridge.GU31HeckeAtPBridge"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TrackC.GU31HeckeShimuraBridge.GU31HeckeAtPBridge"
+      ]
+    }
+  ]
+}
