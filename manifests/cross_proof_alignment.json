@@ -65,6 +65,14 @@
       "milestone_count": 3
     },
     {
+      "proof_label": "bsd-local-global-root-number-bridge",
+      "targets": [
+        "BSD.LocalGlobalRootNumberBridge.Thm_BSD_Local_Global_Root_Number_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
       "proof_label": "bsd-regulator-cassels-tate-bridge",
       "targets": [
         "BSD.RegulatorCasselsTateBridge.Thm_BSD_Regulator_Cassels_Tate_Bridge.solution"
@@ -538,7 +546,7 @@
       "milestone_count": 4
     }
   ],
-  "aligned_group_count": 374,
+  "aligned_group_count": 378,
   "aligned_groups": [
     {
       "canonical_key": "add",
@@ -1417,6 +1425,18 @@
         {
           "proof_label": "bsd-tamagawa-period-bridge",
           "node_id": "BSD.TamagawaPeriodBridge.GlobalPeriodAssembly",
+          "kind": "inductive",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "globalrootparityassembly",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-local-global-root-number-bridge",
+          "node_id": "BSD.LocalGlobalRootNumberBridge.GlobalRootParityAssembly",
           "kind": "inductive",
           "prereq_count": 1
         }
@@ -2905,6 +2925,30 @@
         {
           "proof_label": "rh-label-characters",
           "node_id": "LinearOrder",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "localglobalrootparitybridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-local-global-root-number-bridge",
+          "node_id": "BSD.LocalGlobalRootNumberBridge.localGlobalRootParityBridge",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "localrootfactordatum",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-local-global-root-number-bridge",
+          "node_id": "BSD.LocalGlobalRootNumberBridge.LocalRootFactorDatum",
           "kind": "inductive",
           "prereq_count": 0
         }
@@ -5005,6 +5049,18 @@
         {
           "proof_label": "bsd-converse-selmer-bridge",
           "node_id": "BSD.ConverseSelmerBridge.Thm_BSD_Converse_Selmer_Bridge.solution",
+          "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_bsd_local_global_root_number_bridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-local-global-root-number-bridge",
+          "node_id": "BSD.LocalGlobalRootNumberBridge.Thm_BSD_Local_Global_Root_Number_Bridge.solution",
           "kind": "theorem",
           "prereq_count": 1
         }

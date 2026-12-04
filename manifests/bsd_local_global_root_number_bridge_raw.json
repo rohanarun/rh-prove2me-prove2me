@@ -1,0 +1,43 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "BSD.LocalGlobalRootNumberBridge.Defs",
+    "BSD.LocalGlobalRootNumberBridge.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.LocalGlobalRootNumberBridge.LocalRootFactorDatum",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.LocalGlobalRootNumberBridge.GlobalRootParityAssembly",
+      "kind": "inductive",
+      "typeConstants": [
+        "BSD.LocalGlobalRootNumberBridge.LocalRootFactorDatum"
+      ],
+      "valueConstants": [
+        "BSD.LocalGlobalRootNumberBridge.LocalRootFactorDatum"
+      ]
+    },
+    {
+      "name": "BSD.LocalGlobalRootNumberBridge.localGlobalRootParityBridge",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.LocalGlobalRootNumberBridge.GlobalRootParityAssembly"
+      ],
+      "valueConstants": [
+        "BSD.LocalGlobalRootNumberBridge.GlobalRootParityAssembly"
+      ]
+    },
+    {
+      "name": "BSD.LocalGlobalRootNumberBridge.Thm_BSD_Local_Global_Root_Number_Bridge.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.LocalGlobalRootNumberBridge.localGlobalRootParityBridge"
+      ],
+      "valueConstants": []
+    }
+  ]
+}

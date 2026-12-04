@@ -1,0 +1,17 @@
+{
+  "batch_count": 4,
+  "batches": [
+    [
+      "BSD.LocalGlobalRootNumberBridge.LocalRootFactorDatum"
+    ],
+    [
+      "BSD.LocalGlobalRootNumberBridge.GlobalRootParityAssembly"
+    ],
+    [
+      "BSD.LocalGlobalRootNumberBridge.localGlobalRootParityBridge"
+    ],
+    [
+      "BSD.LocalGlobalRootNumberBridge.Thm_BSD_Local_Global_Root_Number_Bridge.solution"
+    ]
+  ]
+}

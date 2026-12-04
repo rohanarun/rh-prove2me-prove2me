@@ -1,0 +1,43 @@
+{
+  "targets": [
+    "BSD.LocalGlobalRootNumberBridge.Thm_BSD_Local_Global_Root_Number_Bridge.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "BSD.LocalGlobalRootNumberBridge.GlobalRootParityAssembly",
+      "kind": "inductive",
+      "depends_on_type": [
+        "BSD.LocalGlobalRootNumberBridge.LocalRootFactorDatum"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.LocalGlobalRootNumberBridge.LocalRootFactorDatum"
+      ]
+    },
+    {
+      "id": "BSD.LocalGlobalRootNumberBridge.LocalRootFactorDatum",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.LocalGlobalRootNumberBridge.Thm_BSD_Local_Global_Root_Number_Bridge.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.LocalGlobalRootNumberBridge.localGlobalRootParityBridge"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.LocalGlobalRootNumberBridge.localGlobalRootParityBridge",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.LocalGlobalRootNumberBridge.GlobalRootParityAssembly"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.LocalGlobalRootNumberBridge.GlobalRootParityAssembly"
+      ]
+    }
+  ]
+}
