@@ -1,0 +1,17 @@
+{
+  "batch_count": 4,
+  "batches": [
+    [
+      "BSD.BeilinsonKatoIwasawaBridge.KatoNormSystemDatum"
+    ],
+    [
+      "BSD.BeilinsonKatoIwasawaBridge.IwasawaMainDivisibilityAssembly"
+    ],
+    [
+      "BSD.BeilinsonKatoIwasawaBridge.beilinsonKatoIwasawaBridge"
+    ],
+    [
+      "BSD.BeilinsonKatoIwasawaBridge.Thm_BSD_Beilinson_Kato_Iwasawa_Bridge.solution"
+    ]
+  ]
+}

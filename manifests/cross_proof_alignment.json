@@ -1,6 +1,14 @@
 {
   "proofs": [
     {
+      "proof_label": "bsd-beilinson-kato-iwasawa-bridge",
+      "targets": [
+        "BSD.BeilinsonKatoIwasawaBridge.Thm_BSD_Beilinson_Kato_Iwasawa_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
       "proof_label": "bsd-converse-selmer-bridge",
       "targets": [
         "BSD.ConverseSelmerBridge.Thm_BSD_Converse_Selmer_Bridge.solution"
@@ -546,7 +554,7 @@
       "milestone_count": 4
     }
   ],
-  "aligned_group_count": 378,
+  "aligned_group_count": 382,
   "aligned_groups": [
     {
       "canonical_key": "add",
@@ -803,6 +811,18 @@
           "node_id": "autoParam",
           "kind": "definition",
           "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "beilinsonkatoiwasawabridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-beilinson-kato-iwasawa-bridge",
+          "node_id": "BSD.BeilinsonKatoIwasawaBridge.beilinsonKatoIwasawaBridge",
+          "kind": "definition",
+          "prereq_count": 1
         }
       ]
     },
@@ -2493,6 +2513,18 @@
       ]
     },
     {
+      "canonical_key": "iwasawamaindivisibilityassembly",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-beilinson-kato-iwasawa-bridge",
+          "node_id": "BSD.BeilinsonKatoIwasawaBridge.IwasawaMainDivisibilityAssembly",
+          "kind": "inductive",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
       "canonical_key": "katodivisibilitystatement",
       "proof_count": 1,
       "nodes": [
@@ -2549,6 +2581,18 @@
           "node_id": "BSD.TrackB.KatoEulerSystemData",
           "kind": "inductive",
           "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "katonormsystemdatum",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-beilinson-kato-iwasawa-bridge",
+          "node_id": "BSD.BeilinsonKatoIwasawaBridge.KatoNormSystemDatum",
+          "kind": "inductive",
+          "prereq_count": 0
         }
       ]
     },
@@ -5037,6 +5081,18 @@
         {
           "proof_label": "bsd-track-b-su-twovar-div-bridge",
           "node_id": "BSD.TrackB.SUTwoVarDivBridge.Thm_B_SU_TwoVar_Div_Bridge.solution",
+          "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_bsd_beilinson_kato_iwasawa_bridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-beilinson-kato-iwasawa-bridge",
+          "node_id": "BSD.BeilinsonKatoIwasawaBridge.Thm_BSD_Beilinson_Kato_Iwasawa_Bridge.solution",
           "kind": "theorem",
           "prereq_count": 1
         }

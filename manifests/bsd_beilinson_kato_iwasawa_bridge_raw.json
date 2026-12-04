@@ -1,0 +1,43 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "BSD.BeilinsonKatoIwasawaBridge.Defs",
+    "BSD.BeilinsonKatoIwasawaBridge.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.BeilinsonKatoIwasawaBridge.KatoNormSystemDatum",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.BeilinsonKatoIwasawaBridge.IwasawaMainDivisibilityAssembly",
+      "kind": "inductive",
+      "typeConstants": [
+        "BSD.BeilinsonKatoIwasawaBridge.KatoNormSystemDatum"
+      ],
+      "valueConstants": [
+        "BSD.BeilinsonKatoIwasawaBridge.KatoNormSystemDatum"
+      ]
+    },
+    {
+      "name": "BSD.BeilinsonKatoIwasawaBridge.beilinsonKatoIwasawaBridge",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.BeilinsonKatoIwasawaBridge.IwasawaMainDivisibilityAssembly"
+      ],
+      "valueConstants": [
+        "BSD.BeilinsonKatoIwasawaBridge.IwasawaMainDivisibilityAssembly"
+      ]
+    },
+    {
+      "name": "BSD.BeilinsonKatoIwasawaBridge.Thm_BSD_Beilinson_Kato_Iwasawa_Bridge.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.BeilinsonKatoIwasawaBridge.beilinsonKatoIwasawaBridge"
+      ],
+      "valueConstants": []
+    }
+  ]
+}

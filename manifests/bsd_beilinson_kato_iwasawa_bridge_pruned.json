@@ -1,0 +1,43 @@
+{
+  "targets": [
+    "BSD.BeilinsonKatoIwasawaBridge.Thm_BSD_Beilinson_Kato_Iwasawa_Bridge.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "BSD.BeilinsonKatoIwasawaBridge.IwasawaMainDivisibilityAssembly",
+      "kind": "inductive",
+      "depends_on_type": [
+        "BSD.BeilinsonKatoIwasawaBridge.KatoNormSystemDatum"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.BeilinsonKatoIwasawaBridge.KatoNormSystemDatum"
+      ]
+    },
+    {
+      "id": "BSD.BeilinsonKatoIwasawaBridge.KatoNormSystemDatum",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.BeilinsonKatoIwasawaBridge.Thm_BSD_Beilinson_Kato_Iwasawa_Bridge.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.BeilinsonKatoIwasawaBridge.beilinsonKatoIwasawaBridge"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.BeilinsonKatoIwasawaBridge.beilinsonKatoIwasawaBridge",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.BeilinsonKatoIwasawaBridge.IwasawaMainDivisibilityAssembly"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.BeilinsonKatoIwasawaBridge.IwasawaMainDivisibilityAssembly"
+      ]
+    }
+  ]
+}
