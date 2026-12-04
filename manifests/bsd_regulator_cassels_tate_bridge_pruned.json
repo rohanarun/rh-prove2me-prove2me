@@ -1,0 +1,43 @@
+{
+  "targets": [
+    "BSD.RegulatorCasselsTateBridge.Thm_BSD_Regulator_Cassels_Tate_Bridge.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "BSD.RegulatorCasselsTateBridge.RegulatorPairingDatum",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.RegulatorCasselsTateBridge.RegulatorSelmerAssembly",
+      "kind": "inductive",
+      "depends_on_type": [
+        "BSD.RegulatorCasselsTateBridge.RegulatorPairingDatum"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.RegulatorCasselsTateBridge.RegulatorPairingDatum"
+      ]
+    },
+    {
+      "id": "BSD.RegulatorCasselsTateBridge.Thm_BSD_Regulator_Cassels_Tate_Bridge.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.RegulatorCasselsTateBridge.regulatorCasselsTateBridge"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.RegulatorCasselsTateBridge.regulatorCasselsTateBridge",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.RegulatorCasselsTateBridge.RegulatorSelmerAssembly"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.RegulatorCasselsTateBridge.RegulatorSelmerAssembly"
+      ]
+    }
+  ]
+}

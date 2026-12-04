@@ -1,0 +1,43 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "BSD.RegulatorCasselsTateBridge.Defs",
+    "BSD.RegulatorCasselsTateBridge.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.RegulatorCasselsTateBridge.RegulatorPairingDatum",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.RegulatorCasselsTateBridge.RegulatorSelmerAssembly",
+      "kind": "inductive",
+      "typeConstants": [
+        "BSD.RegulatorCasselsTateBridge.RegulatorPairingDatum"
+      ],
+      "valueConstants": [
+        "BSD.RegulatorCasselsTateBridge.RegulatorPairingDatum"
+      ]
+    },
+    {
+      "name": "BSD.RegulatorCasselsTateBridge.regulatorCasselsTateBridge",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.RegulatorCasselsTateBridge.RegulatorSelmerAssembly"
+      ],
+      "valueConstants": [
+        "BSD.RegulatorCasselsTateBridge.RegulatorSelmerAssembly"
+      ]
+    },
+    {
+      "name": "BSD.RegulatorCasselsTateBridge.Thm_BSD_Regulator_Cassels_Tate_Bridge.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.RegulatorCasselsTateBridge.regulatorCasselsTateBridge"
+      ],
+      "valueConstants": []
+    }
+  ]
+}

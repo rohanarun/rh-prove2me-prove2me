@@ -1,0 +1,17 @@
+{
+  "batch_count": 4,
+  "batches": [
+    [
+      "BSD.RegulatorCasselsTateBridge.RegulatorPairingDatum"
+    ],
+    [
+      "BSD.RegulatorCasselsTateBridge.RegulatorSelmerAssembly"
+    ],
+    [
+      "BSD.RegulatorCasselsTateBridge.regulatorCasselsTateBridge"
+    ],
+    [
+      "BSD.RegulatorCasselsTateBridge.Thm_BSD_Regulator_Cassels_Tate_Bridge.solution"
+    ]
+  ]
+}
