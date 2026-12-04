@@ -1,0 +1,17 @@
+{
+  "batch_count": 4,
+  "batches": [
+    [
+      "BSD.KolyvaginEulerSystemBridge.KolyvaginClassDatum"
+    ],
+    [
+      "BSD.KolyvaginEulerSystemBridge.KolyvaginSelmerAssembly"
+    ],
+    [
+      "BSD.KolyvaginEulerSystemBridge.kolyvaginEulerSystemBridge"
+    ],
+    [
+      "BSD.KolyvaginEulerSystemBridge.Thm_BSD_Kolyvagin_Euler_System_Bridge.solution"
+    ]
+  ]
+}

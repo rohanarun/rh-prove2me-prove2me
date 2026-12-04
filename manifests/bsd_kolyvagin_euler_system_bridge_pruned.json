@@ -1,0 +1,43 @@
+{
+  "targets": [
+    "BSD.KolyvaginEulerSystemBridge.Thm_BSD_Kolyvagin_Euler_System_Bridge.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "BSD.KolyvaginEulerSystemBridge.KolyvaginClassDatum",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.KolyvaginEulerSystemBridge.KolyvaginSelmerAssembly",
+      "kind": "inductive",
+      "depends_on_type": [
+        "BSD.KolyvaginEulerSystemBridge.KolyvaginClassDatum"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.KolyvaginEulerSystemBridge.KolyvaginClassDatum"
+      ]
+    },
+    {
+      "id": "BSD.KolyvaginEulerSystemBridge.Thm_BSD_Kolyvagin_Euler_System_Bridge.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.KolyvaginEulerSystemBridge.kolyvaginEulerSystemBridge"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.KolyvaginEulerSystemBridge.kolyvaginEulerSystemBridge",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.KolyvaginEulerSystemBridge.KolyvaginSelmerAssembly"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.KolyvaginEulerSystemBridge.KolyvaginSelmerAssembly"
+      ]
+    }
+  ]
+}

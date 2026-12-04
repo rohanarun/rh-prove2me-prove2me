@@ -3,7 +3,51 @@
     {
       "proof_label": "rh-statements",
       "targets": [
+<<<<<<< HEAD
         "RH.Thm_RiemannZetaZerosOnLine.solution"
+=======
+        "BSD.AnticyclotomicIwasawaBridge.Thm_BSD_Anticyclotomic_Iwasawa_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "bsd-beilinson-kato-iwasawa-bridge",
+      "targets": [
+        "BSD.BeilinsonKatoIwasawaBridge.Thm_BSD_Beilinson_Kato_Iwasawa_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "bsd-converse-selmer-bridge",
+      "targets": [
+        "BSD.ConverseSelmerBridge.Thm_BSD_Converse_Selmer_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "bsd-frobenius-trace-bridge",
+      "targets": [
+        "BSD.FrobeniusTraceBridge.Thm_BSD_Frobenius_Trace_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "bsd-kolyvagin-euler-system-bridge",
+      "targets": [
+        "BSD.KolyvaginEulerSystemBridge.Thm_BSD_Kolyvagin_Euler_System_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "bsd-l0-cm",
+      "targets": [
+        "BSD.Thm_L0_CM_ConductorInclusion.solution"
+>>>>>>> 710722c (Port BSD Kolyvagin Euler system bridge and update manifests)
       ],
       "missing_targets": [],
       "milestone_count": 2
@@ -618,7 +662,11 @@
       "milestone_count": 4
     }
   ],
+<<<<<<< HEAD
   "aligned_group_count": 414,
+=======
+  "aligned_group_count": 413,
+>>>>>>> 710722c (Port BSD Kolyvagin Euler system bridge and update manifests)
   "aligned_groups": [
     {
       "canonical_key": "add",
@@ -2968,8 +3016,14 @@
     },
     {
       "canonical_key": "kolyvaginclassdatum",
-      "proof_count": 1,
+      "proof_count": 2,
       "nodes": [
+        {
+          "proof_label": "bsd-kolyvagin-euler-system-bridge",
+          "node_id": "BSD.KolyvaginEulerSystemBridge.KolyvaginClassDatum",
+          "kind": "inductive",
+          "prereq_count": 0
+        },
         {
           "proof_label": "bsd-track-a-kolyvagin-descent-bridge",
           "node_id": "BSD.TrackA.KolyvaginBridge.KolyvaginClassDatum",
@@ -2998,6 +3052,30 @@
           "proof_label": "bsd-track-a-kolyvagin-descent",
           "node_id": "BSD.TrackA.KolyvaginDescent.KolyvaginDescentBoundStatement",
           "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "kolyvagineulersystembridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-kolyvagin-euler-system-bridge",
+          "node_id": "BSD.KolyvaginEulerSystemBridge.kolyvaginEulerSystemBridge",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "kolyvaginselmerassembly",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-kolyvagin-euler-system-bridge",
+          "node_id": "BSD.KolyvaginEulerSystemBridge.KolyvaginSelmerAssembly",
+          "kind": "inductive",
           "prereq_count": 1
         }
       ]
@@ -5445,6 +5523,18 @@
         {
           "proof_label": "bsd-frobenius-trace-bridge",
           "node_id": "BSD.FrobeniusTraceBridge.Thm_BSD_Frobenius_Trace_Bridge.solution",
+          "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_bsd_kolyvagin_euler_system_bridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-kolyvagin-euler-system-bridge",
+          "node_id": "BSD.KolyvaginEulerSystemBridge.Thm_BSD_Kolyvagin_Euler_System_Bridge.solution",
           "kind": "theorem",
           "prereq_count": 1
         }

@@ -1,0 +1,43 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "BSD.KolyvaginEulerSystemBridge.Defs",
+    "BSD.KolyvaginEulerSystemBridge.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.KolyvaginEulerSystemBridge.KolyvaginClassDatum",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.KolyvaginEulerSystemBridge.KolyvaginSelmerAssembly",
+      "kind": "inductive",
+      "typeConstants": [
+        "BSD.KolyvaginEulerSystemBridge.KolyvaginClassDatum"
+      ],
+      "valueConstants": [
+        "BSD.KolyvaginEulerSystemBridge.KolyvaginClassDatum"
+      ]
+    },
+    {
+      "name": "BSD.KolyvaginEulerSystemBridge.kolyvaginEulerSystemBridge",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.KolyvaginEulerSystemBridge.KolyvaginSelmerAssembly"
+      ],
+      "valueConstants": [
+        "BSD.KolyvaginEulerSystemBridge.KolyvaginSelmerAssembly"
+      ]
+    },
+    {
+      "name": "BSD.KolyvaginEulerSystemBridge.Thm_BSD_Kolyvagin_Euler_System_Bridge.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.KolyvaginEulerSystemBridge.kolyvaginEulerSystemBridge"
+      ],
+      "valueConstants": []
+    }
+  ]
+}
