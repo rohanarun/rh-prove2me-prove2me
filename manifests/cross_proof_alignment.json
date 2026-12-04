@@ -65,6 +65,14 @@
       "milestone_count": 3
     },
     {
+      "proof_label": "bsd-tamagawa-period-bridge",
+      "targets": [
+        "BSD.TamagawaPeriodBridge.Thm_BSD_Tamagawa_Period_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
       "proof_label": "bsd-track-a-derived-l-value-bridge",
       "targets": [
         "BSD.TrackA.DerivedLValueBridge.Thm_A_Derived_L_Value_Bridge.solution"
@@ -514,7 +522,7 @@
       "milestone_count": 4
     }
   ],
-  "aligned_group_count": 362,
+  "aligned_group_count": 366,
   "aligned_groups": [
     {
       "canonical_key": "add",
@@ -1383,6 +1391,18 @@
           "node_id": "RH.LibAnalyticGLGeneral.GLnLocalGeneralData",
           "kind": "inductive",
           "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "globalperiodassembly",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-tamagawa-period-bridge",
+          "node_id": "BSD.TamagawaPeriodBridge.GlobalPeriodAssembly",
+          "kind": "inductive",
+          "prereq_count": 1
         }
       ]
     },
@@ -2833,6 +2853,18 @@
         {
           "proof_label": "rh-label-characters",
           "node_id": "LinearOrder",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "localtamagawadatum",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-tamagawa-period-bridge",
+          "node_id": "BSD.TamagawaPeriodBridge.LocalTamagawaDatum",
           "kind": "inductive",
           "prereq_count": 0
         }
@@ -4519,6 +4551,18 @@
       ]
     },
     {
+      "canonical_key": "tamagawalocaltoglobalbridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-tamagawa-period-bridge",
+          "node_id": "BSD.TamagawaPeriodBridge.tamagawaLocalToGlobalBridge",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
       "canonical_key": "targetinterface",
       "proof_count": 1,
       "nodes": [
@@ -4873,6 +4917,18 @@
         {
           "proof_label": "bsd-converse-selmer-bridge",
           "node_id": "BSD.ConverseSelmerBridge.Thm_BSD_Converse_Selmer_Bridge.solution",
+          "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_bsd_tamagawa_period_bridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-tamagawa-period-bridge",
+          "node_id": "BSD.TamagawaPeriodBridge.Thm_BSD_Tamagawa_Period_Bridge.solution",
           "kind": "theorem",
           "prereq_count": 1
         }

@@ -1,0 +1,17 @@
+{
+  "batch_count": 4,
+  "batches": [
+    [
+      "BSD.TamagawaPeriodBridge.LocalTamagawaDatum"
+    ],
+    [
+      "BSD.TamagawaPeriodBridge.GlobalPeriodAssembly"
+    ],
+    [
+      "BSD.TamagawaPeriodBridge.tamagawaLocalToGlobalBridge"
+    ],
+    [
+      "BSD.TamagawaPeriodBridge.Thm_BSD_Tamagawa_Period_Bridge.solution"
+    ]
+  ]
+}

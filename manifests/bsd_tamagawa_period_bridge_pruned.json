@@ -1,0 +1,43 @@
+{
+  "targets": [
+    "BSD.TamagawaPeriodBridge.Thm_BSD_Tamagawa_Period_Bridge.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "BSD.TamagawaPeriodBridge.GlobalPeriodAssembly",
+      "kind": "inductive",
+      "depends_on_type": [
+        "BSD.TamagawaPeriodBridge.LocalTamagawaDatum"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TamagawaPeriodBridge.LocalTamagawaDatum"
+      ]
+    },
+    {
+      "id": "BSD.TamagawaPeriodBridge.LocalTamagawaDatum",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TamagawaPeriodBridge.Thm_BSD_Tamagawa_Period_Bridge.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.TamagawaPeriodBridge.tamagawaLocalToGlobalBridge"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.TamagawaPeriodBridge.tamagawaLocalToGlobalBridge",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.TamagawaPeriodBridge.GlobalPeriodAssembly"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.TamagawaPeriodBridge.GlobalPeriodAssembly"
+      ]
+    }
+  ]
+}

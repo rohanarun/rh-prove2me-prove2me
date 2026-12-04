@@ -1,0 +1,43 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "BSD.TamagawaPeriodBridge.Defs",
+    "BSD.TamagawaPeriodBridge.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.TamagawaPeriodBridge.LocalTamagawaDatum",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.TamagawaPeriodBridge.GlobalPeriodAssembly",
+      "kind": "inductive",
+      "typeConstants": [
+        "BSD.TamagawaPeriodBridge.LocalTamagawaDatum"
+      ],
+      "valueConstants": [
+        "BSD.TamagawaPeriodBridge.LocalTamagawaDatum"
+      ]
+    },
+    {
+      "name": "BSD.TamagawaPeriodBridge.tamagawaLocalToGlobalBridge",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.TamagawaPeriodBridge.GlobalPeriodAssembly"
+      ],
+      "valueConstants": [
+        "BSD.TamagawaPeriodBridge.GlobalPeriodAssembly"
+      ]
+    },
+    {
+      "name": "BSD.TamagawaPeriodBridge.Thm_BSD_Tamagawa_Period_Bridge.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.TamagawaPeriodBridge.tamagawaLocalToGlobalBridge"
+      ],
+      "valueConstants": []
+    }
+  ]
+}
