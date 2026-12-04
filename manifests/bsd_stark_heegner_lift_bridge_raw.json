@@ -1,0 +1,43 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "BSD.StarkHeegnerLiftBridge.Defs",
+    "BSD.StarkHeegnerLiftBridge.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.StarkHeegnerLiftBridge.StarkHeegnerDatum",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.StarkHeegnerLiftBridge.StarkHeegnerBSDAssembly",
+      "kind": "inductive",
+      "typeConstants": [
+        "BSD.StarkHeegnerLiftBridge.StarkHeegnerDatum"
+      ],
+      "valueConstants": [
+        "BSD.StarkHeegnerLiftBridge.StarkHeegnerDatum"
+      ]
+    },
+    {
+      "name": "BSD.StarkHeegnerLiftBridge.starkHeegnerLiftBridge",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.StarkHeegnerLiftBridge.StarkHeegnerBSDAssembly"
+      ],
+      "valueConstants": [
+        "BSD.StarkHeegnerLiftBridge.StarkHeegnerBSDAssembly"
+      ]
+    },
+    {
+      "name": "BSD.StarkHeegnerLiftBridge.Thm_BSD_Stark_Heegner_Lift_Bridge.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.StarkHeegnerLiftBridge.starkHeegnerLiftBridge"
+      ],
+      "valueConstants": []
+    }
+  ]
+}

@@ -153,6 +153,14 @@
       "milestone_count": 4
     },
     {
+      "proof_label": "bsd-stark-heegner-lift-bridge",
+      "targets": [
+        "BSD.StarkHeegnerLiftBridge.Thm_BSD_Stark_Heegner_Lift_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
       "proof_label": "bsd-tamagawa-period-bridge",
       "targets": [
         "BSD.TamagawaPeriodBridge.Thm_BSD_Tamagawa_Period_Bridge.solution"
@@ -634,7 +642,7 @@
       "milestone_count": 4
     }
   ],
-  "aligned_group_count": 421,
+  "aligned_group_count": 425,
   "aligned_groups": [
     {
       "canonical_key": "add",
@@ -5011,6 +5019,42 @@
       ]
     },
     {
+      "canonical_key": "starkheegnerbsdassembly",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-stark-heegner-lift-bridge",
+          "node_id": "BSD.StarkHeegnerLiftBridge.StarkHeegnerBSDAssembly",
+          "kind": "inductive",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "starkheegnerdatum",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-stark-heegner-lift-bridge",
+          "node_id": "BSD.StarkHeegnerLiftBridge.StarkHeegnerDatum",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "starkheegnerliftbridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-stark-heegner-lift-bridge",
+          "node_id": "BSD.StarkHeegnerLiftBridge.starkHeegnerLiftBridge",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
       "canonical_key": "sub",
       "proof_count": 2,
       "nodes": [
@@ -5623,6 +5667,18 @@
         {
           "proof_label": "bsd-regulator-cassels-tate-bridge",
           "node_id": "BSD.RegulatorCasselsTateBridge.Thm_BSD_Regulator_Cassels_Tate_Bridge.solution",
+          "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_bsd_stark_heegner_lift_bridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-stark-heegner-lift-bridge",
+          "node_id": "BSD.StarkHeegnerLiftBridge.Thm_BSD_Stark_Heegner_Lift_Bridge.solution",
           "kind": "theorem",
           "prereq_count": 1
         }

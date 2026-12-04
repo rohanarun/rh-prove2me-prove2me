@@ -1,0 +1,43 @@
+{
+  "targets": [
+    "BSD.StarkHeegnerLiftBridge.Thm_BSD_Stark_Heegner_Lift_Bridge.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "BSD.StarkHeegnerLiftBridge.StarkHeegnerBSDAssembly",
+      "kind": "inductive",
+      "depends_on_type": [
+        "BSD.StarkHeegnerLiftBridge.StarkHeegnerDatum"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.StarkHeegnerLiftBridge.StarkHeegnerDatum"
+      ]
+    },
+    {
+      "id": "BSD.StarkHeegnerLiftBridge.StarkHeegnerDatum",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.StarkHeegnerLiftBridge.Thm_BSD_Stark_Heegner_Lift_Bridge.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.StarkHeegnerLiftBridge.starkHeegnerLiftBridge"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.StarkHeegnerLiftBridge.starkHeegnerLiftBridge",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.StarkHeegnerLiftBridge.StarkHeegnerBSDAssembly"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.StarkHeegnerLiftBridge.StarkHeegnerBSDAssembly"
+      ]
+    }
+  ]
+}

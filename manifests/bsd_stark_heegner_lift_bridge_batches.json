@@ -1,0 +1,17 @@
+{
+  "batch_count": 4,
+  "batches": [
+    [
+      "BSD.StarkHeegnerLiftBridge.StarkHeegnerDatum"
+    ],
+    [
+      "BSD.StarkHeegnerLiftBridge.StarkHeegnerBSDAssembly"
+    ],
+    [
+      "BSD.StarkHeegnerLiftBridge.starkHeegnerLiftBridge"
+    ],
+    [
+      "BSD.StarkHeegnerLiftBridge.Thm_BSD_Stark_Heegner_Lift_Bridge.solution"
+    ]
+  ]
+}
