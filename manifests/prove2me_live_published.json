@@ -495,7 +495,7 @@
     {
       "kind": "definition",
       "name": "trackARootAssemblyStatement",
-      "theorem_title": "GU(3,1) Family Interpolation and Non-Ordinary Period Predicate",
+      "theorem_title": "Track A Gross-Zagier + Kolyvagin Root Assembly Predicate",
       "job_id": "bf6ceb31-b857-439c-8317-d2b09c86780c",
       "theorem_id": "f1372944-9152-5e93-8cce-fb7c5ae29104",
       "status": "PUBLISHED",
