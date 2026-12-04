@@ -1,10 +1,10 @@
 import Mathlib
 
 /-!
-# BSD Track C: +/- Iwasawa Main Conjecture & BSD Root Bridge
+# BSD Track C: Plus-Minus Iwasawa Main Conjecture & BSD Root Bridge
 
 Ported milestone bridge for `C-Root` (Track C: Xin Wan
-`GU(3,1)`; +/- Iwasawa main conjecture and rank-0/1 / converse
+`GU(3,1)`; plus-minus Iwasawa main conjecture and rank-0/1 and converse
 BSD consequences) in `rohanarun/tauceti-bsd-formalization-plan`.
 -/
 

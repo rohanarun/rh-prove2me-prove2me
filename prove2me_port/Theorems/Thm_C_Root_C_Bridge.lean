@@ -1,7 +1,7 @@
 import prove2me_port.Definitions.BSDTrackCRootC
 
 /-!
-# Target Theorem: BSD Track C +/- Iwasawa & BSD Root Bridge
+# Target Theorem: BSD Track C Plus-Minus Iwasawa & BSD Root Bridge
 -/
 
 theorem solution {R : Type*} [CommRing R]
