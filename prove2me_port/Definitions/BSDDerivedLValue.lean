@@ -9,12 +9,12 @@ Ported target interfaces for `A-Derived-L-Value`
 
 namespace BSD.TrackA.DerivedLValue
 
-structure AnalyticRankData (L : Type*) [LinearOrderedField L] where
+structure AnalyticRankData (L : Type*) [Field L] [LinearOrder L] [IsStrictOrderedRing L] where
   analytic_rank : ℕ
   derivative_at_one : L
   period_factor : L
 
-def DerivedLValueNonvanishingStatement {L : Type*} [LinearOrderedField L]
+def DerivedLValueNonvanishingStatement {L : Type*} [Field L] [LinearOrder L] [IsStrictOrderedRing L]
     (A : AnalyticRankData L) : Prop :=
   A.analytic_rank ≤ 1 ∧ 0 < A.period_factor
 

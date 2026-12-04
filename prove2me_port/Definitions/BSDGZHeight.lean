@@ -9,12 +9,12 @@ Ported target interfaces for `A-GZ-Height`
 
 namespace BSD.TrackA.GZHeight
 
-structure GZHeightData (H : Type*) [LinearOrderedField H] where
+structure GZHeightData (H : Type*) [Field H] [LinearOrder H] [IsStrictOrderedRing H] where
   neron_tate_height : H
   l_derivative_scale : H
   height_relation_holds : Prop
 
-def GrossZagierHeightStatement {H : Type*} [LinearOrderedField H]
+def GrossZagierHeightStatement {H : Type*} [Field H] [LinearOrder H] [IsStrictOrderedRing H]
     (G : GZHeightData H) : Prop :=
   G.height_relation_holds ∧ 0 < G.neron_tate_height
 

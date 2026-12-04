@@ -20,7 +20,7 @@ structure DerivedLValueData (R : Type*) [CommRing R] where
   analytic_rank_one : Prop
   derivative_nonzero : Prop
 
-def GrossZagierKolyvaginStatement {R : Type*) [CommRing R]
+def GrossZagierKolyvaginStatement {R : Type*} [CommRing R]
     (D : DerivedLValueData R) : Prop :=
   D.analytic_rank_one ∧ D.derivative_nonzero →
     D.family.has_norm_compatible_points

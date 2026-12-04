@@ -6,7 +6,7 @@ import prove2me_port.Definitions.BSDGZHeight
 Target statement for `A-GZ-Height` (`rohanarun/tauceti-bsd-formalization-plan` #7).
 -/
 
-theorem solution {H : Type*} [LinearOrderedField H]
+theorem solution {H : Type*} [Field H] [LinearOrder H] [IsStrictOrderedRing H]
     (G : BSD.TrackA.GZHeight.GZHeightData H)
     (hrel : G.height_relation_holds)
     (hpos : 0 < G.neron_tate_height) :

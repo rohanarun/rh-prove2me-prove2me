@@ -18,7 +18,7 @@ structure KatoEulerSystemData (R : Type*) [CommRing R] where
   eisenstein : GU22EisensteinData R
   selmer_characteristic_bounded : Prop
 
-def SkinnerUrbanKatoStatement {R : Type*) [CommRing R]
+def SkinnerUrbanKatoStatement {R : Type*} [CommRing R]
     (K : KatoEulerSystemData R) : Prop :=
   K.eisenstein.congruence_ideal_divides →
     K.selmer_characteristic_bounded
