@@ -2,16 +2,16 @@
   "batch_count": 4,
   "batches": [
     [
-      "BSD.L0.ModularityGaloisBridge.ModularityGaloisDatum"
+      "BSD.Foundation.ModularityGaloisBridge.ModularGaloisDatum"
     ],
     [
-      "BSD.L0.ModularityGaloisBridge.ModularityGaloisBridge"
+      "BSD.Foundation.ModularityGaloisBridge.SelmerModularityBridge"
     ],
     [
-      "BSD.L0.ModularityGaloisBridge.modularityGaloisBridge"
+      "BSD.Foundation.ModularityGaloisBridge.modularGaloisSelmerBridge"
     ],
     [
-      "BSD.L0.ModularityGaloisBridge.Thm_L0_Modularity_Galois_Bridge.solution"
+      "BSD.Foundation.ModularityGaloisBridge.Thm_L0_Modularity_Galois_Bridge.solution"
     ]
   ]
 }

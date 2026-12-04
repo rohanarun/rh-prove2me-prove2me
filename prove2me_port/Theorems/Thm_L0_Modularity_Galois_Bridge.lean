@@ -1,10 +1,10 @@
-import prove2me_port.Definitions.BSDL0ModularityGaloisBridge
+import prove2me_port.Definitions.BSDModularityGaloisBridge
 
 /-!
-# Target Theorem: BSD Track L0 Modularity & Galois Bridge
+# Target Theorem: BSD Modular Galois & Selmer Parity Bridge
 -/
 
-theorem solution {V L : Type*} [AddCommGroup V] [AddCommGroup L]
-    (b : BSD.L0.ModularityGaloisBridge.ModularityGaloisBridge V L) :
-    BSD.L0.ModularityGaloisBridge.modularityGaloisBridge b := by
+theorem solution {R : Type*} [CommRing R]
+    (b : BSD.Foundation.ModularityGaloisBridge.SelmerModularityBridge R) :
+    BSD.Foundation.ModularityGaloisBridge.modularGaloisSelmerBridge b := by
   sorry

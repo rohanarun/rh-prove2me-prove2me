@@ -1,0 +1,43 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "RHToBSD.TraceAlignment.Defs",
+    "RHToBSD.TraceAlignment.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "RHToBSD.TraceAlignment.SpectralSelmerTrace",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "RHToBSD.TraceAlignment.CrossProofAlignmentBridge",
+      "kind": "inductive",
+      "typeConstants": [
+        "RHToBSD.TraceAlignment.SpectralSelmerTrace"
+      ],
+      "valueConstants": [
+        "RHToBSD.TraceAlignment.SpectralSelmerTrace"
+      ]
+    },
+    {
+      "name": "RHToBSD.TraceAlignment.crossProofTraceInvariant",
+      "kind": "definition",
+      "typeConstants": [
+        "RHToBSD.TraceAlignment.CrossProofAlignmentBridge"
+      ],
+      "valueConstants": [
+        "RHToBSD.TraceAlignment.CrossProofAlignmentBridge"
+      ]
+    },
+    {
+      "name": "RHToBSD.TraceAlignment.Thm_RH_To_BSD_Trace_Alignment.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "RHToBSD.TraceAlignment.crossProofTraceInvariant"
+      ],
+      "valueConstants": []
+    }
+  ]
+}

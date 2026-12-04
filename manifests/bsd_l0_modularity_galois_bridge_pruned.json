@@ -1,42 +1,42 @@
 {
   "targets": [
-    "BSD.L0.ModularityGaloisBridge.Thm_L0_Modularity_Galois_Bridge.solution"
+    "BSD.Foundation.ModularityGaloisBridge.Thm_L0_Modularity_Galois_Bridge.solution"
   ],
   "missing_targets": [],
   "milestone_count": 4,
   "milestones": [
     {
-      "id": "BSD.L0.ModularityGaloisBridge.ModularityGaloisBridge",
-      "kind": "inductive",
-      "depends_on_type": [
-        "BSD.L0.ModularityGaloisBridge.ModularityGaloisDatum"
-      ],
-      "depends_on_value_pruned": [
-        "BSD.L0.ModularityGaloisBridge.ModularityGaloisDatum"
-      ]
-    },
-    {
-      "id": "BSD.L0.ModularityGaloisBridge.ModularityGaloisDatum",
+      "id": "BSD.Foundation.ModularityGaloisBridge.ModularGaloisDatum",
       "kind": "inductive",
       "depends_on_type": [],
       "depends_on_value_pruned": []
     },
     {
-      "id": "BSD.L0.ModularityGaloisBridge.Thm_L0_Modularity_Galois_Bridge.solution",
+      "id": "BSD.Foundation.ModularityGaloisBridge.SelmerModularityBridge",
+      "kind": "inductive",
+      "depends_on_type": [
+        "BSD.Foundation.ModularityGaloisBridge.ModularGaloisDatum"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.Foundation.ModularityGaloisBridge.ModularGaloisDatum"
+      ]
+    },
+    {
+      "id": "BSD.Foundation.ModularityGaloisBridge.Thm_L0_Modularity_Galois_Bridge.solution",
       "kind": "theorem",
       "depends_on_type": [
-        "BSD.L0.ModularityGaloisBridge.modularityGaloisBridge"
+        "BSD.Foundation.ModularityGaloisBridge.modularGaloisSelmerBridge"
       ],
       "depends_on_value_pruned": []
     },
     {
-      "id": "BSD.L0.ModularityGaloisBridge.modularityGaloisBridge",
+      "id": "BSD.Foundation.ModularityGaloisBridge.modularGaloisSelmerBridge",
       "kind": "definition",
       "depends_on_type": [
-        "BSD.L0.ModularityGaloisBridge.ModularityGaloisBridge"
+        "BSD.Foundation.ModularityGaloisBridge.SelmerModularityBridge"
       ],
       "depends_on_value_pruned": [
-        "BSD.L0.ModularityGaloisBridge.ModularityGaloisBridge"
+        "BSD.Foundation.ModularityGaloisBridge.SelmerModularityBridge"
       ]
     }
   ]

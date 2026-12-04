@@ -1,0 +1,17 @@
+{
+  "batch_count": 4,
+  "batches": [
+    [
+      "RHToBSD.TraceAlignment.SpectralSelmerTrace"
+    ],
+    [
+      "RHToBSD.TraceAlignment.CrossProofAlignmentBridge"
+    ],
+    [
+      "RHToBSD.TraceAlignment.crossProofTraceInvariant"
+    ],
+    [
+      "RHToBSD.TraceAlignment.Thm_RH_To_BSD_Trace_Alignment.solution"
+    ]
+  ]
+}

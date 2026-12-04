@@ -1,0 +1,43 @@
+{
+  "targets": [
+    "RHToBSD.TraceAlignment.Thm_RH_To_BSD_Trace_Alignment.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "RHToBSD.TraceAlignment.CrossProofAlignmentBridge",
+      "kind": "inductive",
+      "depends_on_type": [
+        "RHToBSD.TraceAlignment.SpectralSelmerTrace"
+      ],
+      "depends_on_value_pruned": [
+        "RHToBSD.TraceAlignment.SpectralSelmerTrace"
+      ]
+    },
+    {
+      "id": "RHToBSD.TraceAlignment.SpectralSelmerTrace",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "RHToBSD.TraceAlignment.Thm_RH_To_BSD_Trace_Alignment.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "RHToBSD.TraceAlignment.crossProofTraceInvariant"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "RHToBSD.TraceAlignment.crossProofTraceInvariant",
+      "kind": "definition",
+      "depends_on_type": [
+        "RHToBSD.TraceAlignment.CrossProofAlignmentBridge"
+      ],
+      "depends_on_value_pruned": [
+        "RHToBSD.TraceAlignment.CrossProofAlignmentBridge"
+      ]
+    }
+  ]
+}

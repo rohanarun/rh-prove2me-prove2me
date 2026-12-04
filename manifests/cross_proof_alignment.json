@@ -1,7 +1,7 @@
 {
   "proofs": [
     {
-      "proof_label": "bsd_l0_cm",
+      "proof_label": "bsd-l0-cm",
       "targets": [
         "BSD.Thm_L0_CM_ConductorInclusion.solution"
       ],
@@ -9,7 +9,7 @@
       "milestone_count": 2
     },
     {
-      "proof_label": "bsd_l0_cm_quadratic_bridge",
+      "proof_label": "bsd-l0-cm-quadratic-bridge",
       "targets": [
         "BSD.L0.CMQuadraticBridge.Thm_L0_CM_Quadratic_Bridge.solution"
       ],
@@ -17,7 +17,7 @@
       "milestone_count": 4
     },
     {
-      "proof_label": "bsd_l0_elliptic_selmer_bridge",
+      "proof_label": "bsd-l0-elliptic-selmer-bridge",
       "targets": [
         "BSD.L0.EllipticSelmerBridge.Thm_L0_Elliptic_Selmer_Bridge.solution"
       ],
@@ -25,7 +25,7 @@
       "milestone_count": 4
     },
     {
-      "proof_label": "bsd_l0_elliptic_selmer",
+      "proof_label": "bsd-l0-elliptic-selmer",
       "targets": [
         "BSD.Thm_L0_Elliptic_Selmer.solution"
       ],
@@ -33,7 +33,7 @@
       "milestone_count": 3
     },
     {
-      "proof_label": "bsd_l0_foundation",
+      "proof_label": "bsd-l0-foundation",
       "targets": [
         "BSD.L0.TargetInterface.solution"
       ],
@@ -41,15 +41,15 @@
       "milestone_count": 3
     },
     {
-      "proof_label": "bsd_l0_modularity_galois_bridge",
+      "proof_label": "bsd-l0-modularity-galois-bridge",
       "targets": [
-        "BSD.L0.ModularityGaloisBridge.Thm_L0_Modularity_Galois_Bridge.solution"
+        "BSD.Foundation.ModularityGaloisBridge.Thm_L0_Modularity_Galois_Bridge.solution"
       ],
       "missing_targets": [],
       "milestone_count": 4
     },
     {
-      "proof_label": "bsd_l0_modularity_galois",
+      "proof_label": "bsd-l0-modularity-galois",
       "targets": [
         "BSD.Thm_L0_Modularity_Galois.solution"
       ],
@@ -57,7 +57,7 @@
       "milestone_count": 3
     },
     {
-      "proof_label": "bsd_track_a_derived_l_value_bridge",
+      "proof_label": "bsd-track-a-derived-l-value-bridge",
       "targets": [
         "BSD.TrackA.DerivedLValueBridge.Thm_A_Derived_L_Value_Bridge.solution"
       ],
@@ -65,7 +65,7 @@
       "milestone_count": 4
     },
     {
-      "proof_label": "bsd_track_a_derived_l_value",
+      "proof_label": "bsd-track-a-derived-l-value",
       "targets": [
         "BSD.Thm_A_Derived_L_Value.solution"
       ],
@@ -73,7 +73,7 @@
       "milestone_count": 3
     },
     {
-      "proof_label": "bsd_track_a_gz_height_bridge",
+      "proof_label": "bsd-track-a-gz-height-bridge",
       "targets": [
         "BSD.TrackA.GZHeightBridge.Thm_A_GZ_Height_Bridge.solution"
       ],
@@ -81,7 +81,7 @@
       "milestone_count": 4
     },
     {
-      "proof_label": "bsd_track_a_gz_height",
+      "proof_label": "bsd-track-a-gz-height",
       "targets": [
         "BSD.Thm_A_GZ_Height.solution"
       ],
@@ -89,7 +89,7 @@
       "milestone_count": 3
     },
     {
-      "proof_label": "bsd_track_a_gz_kolyvagin",
+      "proof_label": "bsd-track-a-gz-kolyvagin",
       "targets": [
         "BSD.TrackA.GZ.Thm_A_GZ_Kolyvagin_Bound.solution"
       ],
@@ -97,7 +97,7 @@
       "milestone_count": 4
     },
     {
-      "proof_label": "bsd_track_a_heegner_points_bridge",
+      "proof_label": "bsd-track-a-heegner-points-bridge",
       "targets": [
         "BSD.TrackA.HeegnerBridge.Thm_A_Heegner_Points_Bridge.solution"
       ],
@@ -105,7 +105,7 @@
       "milestone_count": 4
     },
     {
-      "proof_label": "bsd_track_a_heegner_points",
+      "proof_label": "bsd-track-a-heegner-points",
       "targets": [
         "BSD.Thm_A_Heegner_Points.solution"
       ],
@@ -113,7 +113,7 @@
       "milestone_count": 3
     },
     {
-      "proof_label": "bsd_track_a_kolyvagin_descent_bridge",
+      "proof_label": "bsd-track-a-kolyvagin-descent-bridge",
       "targets": [
         "BSD.TrackA.KolyvaginBridge.Thm_A_Kolyvagin_Descent_Bridge.solution"
       ],
@@ -121,7 +121,7 @@
       "milestone_count": 4
     },
     {
-      "proof_label": "bsd_track_a_kolyvagin_descent",
+      "proof_label": "bsd-track-a-kolyvagin-descent",
       "targets": [
         "BSD.Thm_A_Kolyvagin_Descent.solution"
       ],
@@ -129,7 +129,7 @@
       "milestone_count": 3
     },
     {
-      "proof_label": "bsd_track_a_port",
+      "proof_label": "bsd-track-a-port",
       "targets": [
         "BSD.TrackA.Thm_A_GZ_Kolyvagin.solution"
       ],
@@ -137,7 +137,7 @@
       "milestone_count": 4
     },
     {
-      "proof_label": "bsd_track_a",
+      "proof_label": "bsd-track-a",
       "targets": [
         "BSD.TrackA.Root.solution"
       ],
@@ -145,7 +145,7 @@
       "milestone_count": 5
     },
     {
-      "proof_label": "bsd_track_a_root_a_bridge",
+      "proof_label": "bsd-track-a-root-a-bridge",
       "targets": [
         "BSD.TrackA.RootAssemblyBridge.Thm_A_Root_A_Bridge.solution"
       ],
@@ -153,7 +153,7 @@
       "milestone_count": 4
     },
     {
-      "proof_label": "bsd_track_a_root_assembly",
+      "proof_label": "bsd-track-a-root-assembly",
       "targets": [
         "BSD.TrackA.RootAssembly.Thm_A_Root_Assembly.solution"
       ],
@@ -161,7 +161,7 @@
       "milestone_count": 4
     },
     {
-      "proof_label": "bsd_track_a_root_bridge",
+      "proof_label": "bsd-track-a-root-bridge",
       "targets": [
         "BSD.TrackA.RootBridge.Thm_A_Root_Bridge.solution"
       ],
@@ -169,7 +169,7 @@
       "milestone_count": 4
     },
     {
-      "proof_label": "bsd_track_a_root",
+      "proof_label": "bsd-track-a-root",
       "targets": [
         "BSD.Thm_A_Root.solution"
       ],
@@ -177,7 +177,7 @@
       "milestone_count": 3
     },
     {
-      "proof_label": "bsd_track_b_gu22_eisenstein_bridge",
+      "proof_label": "bsd-track-b-gu22-eisenstein-bridge",
       "targets": [
         "BSD.TrackB.GU22EisensteinBridge.Thm_B_GU22_Eisenstein_Bridge.solution"
       ],
@@ -185,7 +185,7 @@
       "milestone_count": 4
     },
     {
-      "proof_label": "bsd_track_b_gu22_eisenstein",
+      "proof_label": "bsd-track-b-gu22-eisenstein",
       "targets": [
         "BSD.Thm_B_GU22_Eisenstein.solution"
       ],
@@ -193,7 +193,7 @@
       "milestone_count": 3
     },
     {
-      "proof_label": "bsd_track_b_iwasawa_gu22",
+      "proof_label": "bsd-track-b-iwasawa-gu22",
       "targets": [
         "BSD.TrackB.Iwasawa.Thm_B_Iwasawa_GU22_Bridge.solution"
       ],
@@ -201,7 +201,7 @@
       "milestone_count": 4
     },
     {
-      "proof_label": "bsd_track_b_kato_divisibility_bridge",
+      "proof_label": "bsd-track-b-kato-divisibility-bridge",
       "targets": [
         "BSD.TrackB.KatoDivisibilityBridge.Thm_B_Kato_Divisibility_Bridge.solution"
       ],
@@ -209,7 +209,7 @@
       "milestone_count": 4
     },
     {
-      "proof_label": "bsd_track_b_kato_divisibility",
+      "proof_label": "bsd-track-b-kato-divisibility",
       "targets": [
         "BSD.Thm_B_Kato_Divisibility.solution"
       ],
@@ -217,7 +217,7 @@
       "milestone_count": 3
     },
     {
-      "proof_label": "bsd_track_b_port",
+      "proof_label": "bsd-track-b-port",
       "targets": [
         "BSD.TrackB.Thm_B_GU22_Kato.solution"
       ],
@@ -225,7 +225,7 @@
       "milestone_count": 4
     },
     {
-      "proof_label": "bsd_track_b",
+      "proof_label": "bsd-track-b",
       "targets": [
         "BSD.TrackB.Root.solution"
       ],
@@ -233,7 +233,7 @@
       "milestone_count": 5
     },
     {
-      "proof_label": "bsd_track_b_root_bridge",
+      "proof_label": "bsd-track-b-root-bridge",
       "targets": [
         "BSD.TrackB.RootBridge.Thm_B_Root_Bridge.solution"
       ],
@@ -241,7 +241,7 @@
       "milestone_count": 4
     },
     {
-      "proof_label": "bsd_track_b_root",
+      "proof_label": "bsd-track-b-root",
       "targets": [
         "BSD.Thm_B_Root.solution"
       ],
@@ -249,7 +249,7 @@
       "milestone_count": 3
     },
     {
-      "proof_label": "bsd_track_b_su_cyclotomic_div_bridge",
+      "proof_label": "bsd-track-b-su-cyclotomic-div-bridge",
       "targets": [
         "BSD.TrackB.SUCyclotomicDivBridge.Thm_B_SU_Cyclotomic_Div_Bridge.solution"
       ],
@@ -257,7 +257,7 @@
       "milestone_count": 4
     },
     {
-      "proof_label": "bsd_track_b_su_cyclotomic_div",
+      "proof_label": "bsd-track-b-su-cyclotomic-div",
       "targets": [
         "BSD.Thm_B_SU_Cyclotomic_Div.solution"
       ],
@@ -265,7 +265,7 @@
       "milestone_count": 3
     },
     {
-      "proof_label": "bsd_track_b_su_twovar_div_bridge",
+      "proof_label": "bsd-track-b-su-twovar-div-bridge",
       "targets": [
         "BSD.TrackB.SUTwoVarDivBridge.Thm_B_SU_TwoVar_Div_Bridge.solution"
       ],
@@ -273,7 +273,7 @@
       "milestone_count": 4
     },
     {
-      "proof_label": "bsd_track_b_su_twovar_div",
+      "proof_label": "bsd-track-b-su-twovar-div",
       "targets": [
         "BSD.Thm_B_SU_TwoVar_Div.solution"
       ],
@@ -281,7 +281,7 @@
       "milestone_count": 3
     },
     {
-      "proof_label": "bsd_track_c_gu31_div_root",
+      "proof_label": "bsd-track-c-gu31-div-root",
       "targets": [
         "BSD.TrackC.GU31DivRoot.Thm_C_GU31_Divisibility_Root.solution"
       ],
@@ -289,7 +289,7 @@
       "milestone_count": 4
     },
     {
-      "proof_label": "bsd_track_c_gu31_divisibility_bridge",
+      "proof_label": "bsd-track-c-gu31-divisibility-bridge",
       "targets": [
         "BSD.TrackC.GU31DivisibilityBridge.Thm_C_GU31_Divisibility_Bridge.solution"
       ],
@@ -297,7 +297,7 @@
       "milestone_count": 4
     },
     {
-      "proof_label": "bsd_track_c_gu31_divisibility",
+      "proof_label": "bsd-track-c-gu31-divisibility",
       "targets": [
         "BSD.Thm_C_GU31_Divisibility_Bound.solution"
       ],
@@ -305,7 +305,7 @@
       "milestone_count": 3
     },
     {
-      "proof_label": "bsd_track_c_gu31_families_bridge",
+      "proof_label": "bsd-track-c-gu31-families-bridge",
       "targets": [
         "BSD.TrackC.GU31FamiliesBridge.Thm_C_GU31_Families_Bridge.solution"
       ],
@@ -313,7 +313,7 @@
       "milestone_count": 4
     },
     {
-      "proof_label": "bsd_track_c_gu31_families",
+      "proof_label": "bsd-track-c-gu31-families",
       "targets": [
         "BSD.Thm_C_GU31_Families.solution"
       ],
@@ -321,19 +321,7 @@
       "milestone_count": 3
     },
     {
-<<<<<<< HEAD
       "proof_label": "bsd-track-c-klingen-const-term-bridge",
-=======
-      "proof_label": "bsd_track_c_gu31",
-      "targets": [
-        "BSD.Thm_C_GU31_Divisibility.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "bsd_track_c_klingen_const_term_bridge",
->>>>>>> 308269d (Port BSD Track L0 bridge definitions, theorems, and manifests (#2, #3, #4))
       "targets": [
         "BSD.TrackC.KlingenConstTermBridge.Thm_C_Klingen_ConstTerm_Bridge.solution"
       ],
@@ -341,7 +329,7 @@
       "milestone_count": 4
     },
     {
-      "proof_label": "bsd_track_c_klingen_eisenstein_bridge",
+      "proof_label": "bsd-track-c-klingen-eisenstein-bridge",
       "targets": [
         "BSD.TrackC.KlingenEisensteinBridge.Thm_C_Klingen_Eisenstein_Bridge.solution"
       ],
@@ -349,7 +337,7 @@
       "milestone_count": 4
     },
     {
-      "proof_label": "bsd_track_c_klingen_eisenstein",
+      "proof_label": "bsd-track-c-klingen-eisenstein",
       "targets": [
         "BSD.Thm_C_Klingen_Eisenstein.solution"
       ],
@@ -357,7 +345,7 @@
       "milestone_count": 3
     },
     {
-      "proof_label": "bsd_track_c_klingen_gu31",
+      "proof_label": "bsd-track-c-klingen-gu31",
       "targets": [
         "BSD.TrackC.KlingenGU31.Thm_C_Klingen_GU31_Bridge.solution"
       ],
@@ -365,7 +353,7 @@
       "milestone_count": 4
     },
     {
-      "proof_label": "bsd_track_c",
+      "proof_label": "bsd-track-c",
       "targets": [
         "BSD.TrackC.Root.solution"
       ],
@@ -373,7 +361,7 @@
       "milestone_count": 4
     },
     {
-      "proof_label": "bsd_track_c_root_bridge",
+      "proof_label": "bsd-track-c-root-bridge",
       "targets": [
         "BSD.Thm_C_Root_Bridge.solution"
       ],
@@ -381,7 +369,6 @@
       "milestone_count": 3
     },
     {
-<<<<<<< HEAD
       "proof_label": "bsd-track-c-root-c-bridge",
       "targets": [
         "BSD.TrackC.RootCBridge.Thm_C_Root_C_Bridge.solution"
@@ -391,9 +378,6 @@
     },
     {
       "proof_label": "bsd-track-c-root",
-=======
-      "proof_label": "bsd_track_c_root",
->>>>>>> 308269d (Port BSD Track L0 bridge definitions, theorems, and manifests (#2, #3, #4))
       "targets": [
         "BSD.Thm_C_Root.solution"
       ],
@@ -401,7 +385,7 @@
       "milestone_count": 3
     },
     {
-      "proof_label": "rh_adelic_weil_siegel",
+      "proof_label": "rh-adelic-weil-siegel",
       "targets": [
         "RH.AdelicWeilSiegel.Thm_RH_Adelic_Weil_Siegel.solution"
       ],
@@ -409,7 +393,7 @@
       "milestone_count": 4
     },
     {
-      "proof_label": "rh_classfield_cohomology",
+      "proof_label": "rh-classfield-cohomology",
       "targets": [
         "RH.ClassFieldCohomology.Thm_RH_ClassField_Cohomology.solution"
       ],
@@ -417,7 +401,7 @@
       "milestone_count": 4
     },
     {
-      "proof_label": "rh_classfield_galois_padic",
+      "proof_label": "rh-classfield-galois-padic",
       "targets": [
         "RH.ClassFieldGaloisPadic.Thm_RH_ClassField_Galois_Padic.solution"
       ],
@@ -425,7 +409,7 @@
       "milestone_count": 4
     },
     {
-      "proof_label": "rh_dirichlet_l",
+      "proof_label": "rh-dirichlet-l",
       "targets": [
         "RH.Thm_DirichletLZerosOnLine.dirichletL_nonvanishing_right_of_half",
         "RH.Thm_DirichletLZerosOnLine.dirichletL_zeros_on_line"
@@ -434,7 +418,7 @@
       "milestone_count": 4
     },
     {
-      "proof_label": "rh_isotropic_splitting",
+      "proof_label": "rh-isotropic-splitting",
       "targets": [
         "monovaryOn_iff_forall_mul_nonneg"
       ],
@@ -442,7 +426,7 @@
       "milestone_count": 207
     },
     {
-      "proof_label": "rh_label_characters",
+      "proof_label": "rh-label-characters",
       "targets": [
         "monovaryOn_iff_forall_mul_nonneg"
       ],
@@ -450,7 +434,7 @@
       "milestone_count": 207
     },
     {
-      "proof_label": "rh_lib_analytic_gl_general",
+      "proof_label": "rh-lib-analytic-gl-general",
       "targets": [
         "RH.LibAnalyticGLGeneral.Thm_RH_Lib_Analytic_GL_General.solution"
       ],
@@ -458,7 +442,7 @@
       "milestone_count": 4
     },
     {
-      "proof_label": "rh_lib_new_milestones",
+      "proof_label": "rh-lib-new-milestones",
       "targets": [
         "RH.LibNew.Thm_RH_LibNew_Milestones.solution"
       ],
@@ -466,7 +450,7 @@
       "milestone_count": 11
     },
     {
-      "proof_label": "rh_new_congruences",
+      "proof_label": "rh-new-congruences",
       "targets": [
         "RH.NewCongruences.Thm_RH_New_Congruences.solution"
       ],
@@ -474,7 +458,7 @@
       "milestone_count": 4
     },
     {
-      "proof_label": "rh_new_det_lift_deriv_red",
+      "proof_label": "rh-new-det-lift-deriv-red",
       "targets": [
         "RH.NewDetLiftDerivRed.Thm_RH_New_Det_Lift_Deriv_Red.solution"
       ],
@@ -482,7 +466,7 @@
       "milestone_count": 4
     },
     {
-      "proof_label": "rh_new_spanning_upperbound",
+      "proof_label": "rh-new-spanning-upperbound",
       "targets": [
         "RH.NewSpanningUpperBound.Thm_RH_New_Spanning_UpperBound.solution"
       ],
@@ -490,7 +474,7 @@
       "milestone_count": 4
     },
     {
-      "proof_label": "rh_shimura_cm_discrete",
+      "proof_label": "rh-shimura-cm-discrete",
       "targets": [
         "RH.ShimuraCMDiscrete.Thm_RH_Shimura_CM_Discrete.solution"
       ],
@@ -498,7 +482,7 @@
       "milestone_count": 4
     },
     {
-      "proof_label": "rh_shimura_siegel_weil",
+      "proof_label": "rh-shimura-siegel-weil",
       "targets": [
         "RH.ShimuraSiegelWeil.Thm_RH_Shimura_SiegelWeil.solution"
       ],
@@ -506,52 +490,60 @@
       "milestone_count": 4
     },
     {
-      "proof_label": "rh_statements",
+      "proof_label": "rh-statements",
       "targets": [
         "RH.Thm_RiemannZetaZerosOnLine.solution"
       ],
       "missing_targets": [],
       "milestone_count": 2
+    },
+    {
+      "proof_label": "rh-to-bsd-trace-alignment",
+      "targets": [
+        "RHToBSD.TraceAlignment.Thm_RH_To_BSD_Trace_Alignment.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
     }
   ],
-  "aligned_group_count": 353,
+  "aligned_group_count": 358,
   "aligned_groups": [
     {
       "canonical_key": "add",
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Add",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Add.add",
           "kind": "definition",
           "prereq_count": 1
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Nat.add",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Add",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Add.add",
           "kind": "definition",
           "prereq_count": 1
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Nat.add",
           "kind": "definition",
           "prereq_count": 2
@@ -563,13 +555,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "AddCommMonoid",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "AddCommMonoid",
           "kind": "inductive",
           "prereq_count": 0
@@ -581,13 +573,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "AddGroup",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "AddGroup",
           "kind": "inductive",
           "prereq_count": 0
@@ -599,13 +591,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "AddGroupWithOne",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "AddGroupWithOne",
           "kind": "inductive",
           "prereq_count": 0
@@ -617,13 +609,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "AddMonoid",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "AddMonoid",
           "kind": "inductive",
           "prereq_count": 0
@@ -635,13 +627,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "AddMonoidWithOne",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "AddMonoidWithOne",
           "kind": "inductive",
           "prereq_count": 0
@@ -653,7 +645,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_adelic_weil_siegel",
+          "proof_label": "rh-adelic-weil-siegel",
           "node_id": "RH.AdelicWeilSiegel.adelicAndWeilHold",
           "kind": "definition",
           "prereq_count": 2
@@ -665,7 +657,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_adelic_weil_siegel",
+          "proof_label": "rh-adelic-weil-siegel",
           "node_id": "RH.AdelicWeilSiegel.AdelicQuotaData",
           "kind": "inductive",
           "prereq_count": 0
@@ -677,7 +669,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_lib_new_milestones",
+          "proof_label": "rh-lib-new-milestones",
           "node_id": "RH.LibNew.AdelicTraceData",
           "kind": "inductive",
           "prereq_count": 0
@@ -689,7 +681,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_lib_new_milestones",
+          "proof_label": "rh-lib-new-milestones",
           "node_id": "RH.LibNew.adelicTraceHold",
           "kind": "definition",
           "prereq_count": 1
@@ -701,7 +693,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_lib_analytic_gl_general",
+          "proof_label": "rh-lib-analytic-gl-general",
           "node_id": "RH.LibAnalyticGLGeneral.analyticAndGLGeneralHold",
           "kind": "definition",
           "prereq_count": 2
@@ -713,7 +705,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_lib_analytic_gl_general",
+          "proof_label": "rh-lib-analytic-gl-general",
           "node_id": "RH.LibAnalyticGLGeneral.AnalyticCyclotomicData",
           "kind": "inductive",
           "prereq_count": 0
@@ -725,7 +717,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_derived_l_value",
+          "proof_label": "bsd-track-a-derived-l-value",
           "node_id": "BSD.TrackA.DerivedLValue.AnalyticRankData",
           "kind": "inductive",
           "prereq_count": 0
@@ -737,7 +729,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_lib_new_milestones",
+          "proof_label": "rh-lib-new-milestones",
           "node_id": "RH.LibNew.AnalyticZeroData",
           "kind": "inductive",
           "prereq_count": 0
@@ -749,7 +741,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_lib_new_milestones",
+          "proof_label": "rh-lib-new-milestones",
           "node_id": "RH.LibNew.analyticZeroHold",
           "kind": "definition",
           "prereq_count": 1
@@ -761,13 +753,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "autoParam",
           "kind": "definition",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "autoParam",
           "kind": "definition",
           "prereq_count": 0
@@ -779,13 +771,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Nat.below",
           "kind": "definition",
           "prereq_count": 4
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Nat.below",
           "kind": "definition",
           "prereq_count": 4
@@ -797,13 +789,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Nat.brecOn",
           "kind": "definition",
           "prereq_count": 4
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Nat.brecOn",
           "kind": "definition",
           "prereq_count": 4
@@ -815,13 +807,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Nat.cast",
           "kind": "definition",
           "prereq_count": 3
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Nat.cast",
           "kind": "definition",
           "prereq_count": 3
@@ -833,7 +825,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_classfield_galois_padic",
+          "proof_label": "rh-classfield-galois-padic",
           "node_id": "RH.ClassFieldGaloisPadic.classFieldAndPadicHold",
           "kind": "definition",
           "prereq_count": 2
@@ -845,7 +837,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_classfield_galois_padic",
+          "proof_label": "rh-classfield-galois-padic",
           "node_id": "RH.ClassFieldGaloisPadic.ClassFieldGaloisData",
           "kind": "inductive",
           "prereq_count": 0
@@ -857,7 +849,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_shimura_cm_discrete",
+          "proof_label": "rh-shimura-cm-discrete",
           "node_id": "RH.ShimuraCMDiscrete.CMAndDiscreteData",
           "kind": "inductive",
           "prereq_count": 0
@@ -869,13 +861,13 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_l0_cm_quadratic_bridge",
+          "proof_label": "bsd-l0-cm-quadratic-bridge",
           "node_id": "BSD.L0.CMQuadraticBridge.CMQuadraticBridge",
           "kind": "inductive",
           "prereq_count": 1
         },
         {
-          "proof_label": "bsd_l0_cm_quadratic_bridge",
+          "proof_label": "bsd-l0-cm-quadratic-bridge",
           "node_id": "BSD.L0.CMQuadraticBridge.cmQuadraticBridge",
           "kind": "definition",
           "prereq_count": 1
@@ -887,7 +879,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_lib_new_milestones",
+          "proof_label": "rh-lib-new-milestones",
           "node_id": "RH.LibNew.CohomologyComparisonData",
           "kind": "inductive",
           "prereq_count": 0
@@ -899,7 +891,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_lib_new_milestones",
+          "proof_label": "rh-lib-new-milestones",
           "node_id": "RH.LibNew.cohomologyComparisonHold",
           "kind": "definition",
           "prereq_count": 1
@@ -911,7 +903,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_l0_cm",
+          "proof_label": "bsd-l0-cm",
           "node_id": "BSD.Foundation.ConductorSubring",
           "kind": "inductive",
           "prereq_count": 0
@@ -923,7 +915,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_new_congruences",
+          "proof_label": "rh-new-congruences",
           "node_id": "RH.NewCongruences.CongruenceLiftingData",
           "kind": "inductive",
           "prereq_count": 0
@@ -935,10 +927,34 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_new_congruences",
+          "proof_label": "rh-new-congruences",
           "node_id": "RH.NewCongruences.congruencesAndSelmerHold",
           "kind": "definition",
           "prereq_count": 2
+        }
+      ]
+    },
+    {
+      "canonical_key": "crossproofalignmentbridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-to-bsd-trace-alignment",
+          "node_id": "RHToBSD.TraceAlignment.CrossProofAlignmentBridge",
+          "kind": "inductive",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "crossprooftraceinvariant",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-to-bsd-trace-alignment",
+          "node_id": "RHToBSD.TraceAlignment.crossProofTraceInvariant",
+          "kind": "definition",
+          "prereq_count": 1
         }
       ]
     },
@@ -947,7 +963,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b_su_cyclotomic_div",
+          "proof_label": "bsd-track-b-su-cyclotomic-div",
           "node_id": "BSD.TrackB.SUCyclotomicDiv.CyclotomicDivData",
           "kind": "inductive",
           "prereq_count": 0
@@ -959,7 +975,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b",
+          "proof_label": "bsd-track-b",
           "node_id": "BSD.TrackB.SUCyclotomicDiv.cyclotomicDivisibility",
           "kind": "theorem",
           "prereq_count": 1
@@ -971,7 +987,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b_su_cyclotomic_div",
+          "proof_label": "bsd-track-b-su-cyclotomic-div",
           "node_id": "BSD.TrackB.SUCyclotomicDiv.CyclotomicDivStatement",
           "kind": "definition",
           "prereq_count": 1
@@ -983,7 +999,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b_su_cyclotomic_div_bridge",
+          "proof_label": "bsd-track-b-su-cyclotomic-div-bridge",
           "node_id": "BSD.TrackB.SUCyclotomicDivBridge.CyclotomicProjectionBridge",
           "kind": "inductive",
           "prereq_count": 1
@@ -995,7 +1011,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a",
+          "proof_label": "bsd-track-a",
           "node_id": "BSD.TrackA.DerivedLValue.derivativeLValue",
           "kind": "definition",
           "prereq_count": 1
@@ -1007,7 +1023,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_port",
+          "proof_label": "bsd-track-a-port",
           "node_id": "BSD.TrackA.DerivedLValueData",
           "kind": "inductive",
           "prereq_count": 1
@@ -1019,7 +1035,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_derived_l_value_bridge",
+          "proof_label": "bsd-track-a-derived-l-value-bridge",
           "node_id": "BSD.TrackA.DerivedLValueBridge.DerivedLValueDatum",
           "kind": "inductive",
           "prereq_count": 0
@@ -1031,7 +1047,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_derived_l_value",
+          "proof_label": "bsd-track-a-derived-l-value",
           "node_id": "BSD.TrackA.DerivedLValue.DerivedLValueNonvanishingStatement",
           "kind": "definition",
           "prereq_count": 1
@@ -1043,7 +1059,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_new_det_lift_deriv_red",
+          "proof_label": "rh-new-det-lift-deriv-red",
           "node_id": "RH.NewDetLiftDerivRed.DerivReductionAppendixData",
           "kind": "inductive",
           "prereq_count": 0
@@ -1055,7 +1071,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_kolyvagin_descent_bridge",
+          "proof_label": "bsd-track-a-kolyvagin-descent-bridge",
           "node_id": "BSD.TrackA.KolyvaginBridge.descentBoundFromClass",
           "kind": "definition",
           "prereq_count": 1
@@ -1067,7 +1083,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_new_det_lift_deriv_red",
+          "proof_label": "rh-new-det-lift-deriv-red",
           "node_id": "RH.NewDetLiftDerivRed.detLiftDerivReductionHold",
           "kind": "definition",
           "prereq_count": 2
@@ -1079,7 +1095,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_new_det_lift_deriv_red",
+          "proof_label": "rh-new-det-lift-deriv-red",
           "node_id": "RH.NewDetLiftDerivRed.DetOneLiftData",
           "kind": "inductive",
           "prereq_count": 0
@@ -1091,7 +1107,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_dirichlet_l",
+          "proof_label": "rh-dirichlet-l",
           "node_id": "RH.Thm_DirichletLZerosOnLine.dirichletL_nonvanishing_right_of_half",
           "kind": "theorem",
           "prereq_count": 1
@@ -1103,7 +1119,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_dirichlet_l",
+          "proof_label": "rh-dirichlet-l",
           "node_id": "RH.Thm_DirichletLZerosOnLine.dirichletL_zeros_on_line",
           "kind": "theorem",
           "prereq_count": 1
@@ -1115,7 +1131,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_dirichlet_l",
+          "proof_label": "rh-dirichlet-l",
           "node_id": "DirichletLNonvanishingRightOfHalf",
           "kind": "definition",
           "prereq_count": 0
@@ -1127,7 +1143,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_dirichlet_l",
+          "proof_label": "rh-dirichlet-l",
           "node_id": "DirichletLZerosOnLine",
           "kind": "definition",
           "prereq_count": 0
@@ -1139,13 +1155,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Distrib",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Distrib",
           "kind": "inductive",
           "prereq_count": 0
@@ -1157,13 +1173,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "DistribLattice",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "DistribLattice",
           "kind": "inductive",
           "prereq_count": 0
@@ -1175,7 +1191,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_new_spanning_upperbound",
+          "proof_label": "rh-new-spanning-upperbound",
           "node_id": "RH.NewSpanningUpperBound.DivisorUpperBoundData",
           "kind": "inductive",
           "prereq_count": 0
@@ -1187,7 +1203,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b_gu22_eisenstein_bridge",
+          "proof_label": "bsd-track-b-gu22-eisenstein-bridge",
           "node_id": "BSD.TrackB.GU22EisensteinBridge.eisensteinCongruenceBridge",
           "kind": "definition",
           "prereq_count": 1
@@ -1199,13 +1215,13 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_l0_elliptic_selmer_bridge",
+          "proof_label": "bsd-l0-elliptic-selmer-bridge",
           "node_id": "BSD.L0.EllipticSelmerBridge.EllipticSelmerBridge",
           "kind": "inductive",
           "prereq_count": 1
         },
         {
-          "proof_label": "bsd_l0_elliptic_selmer_bridge",
+          "proof_label": "bsd-l0-elliptic-selmer-bridge",
           "node_id": "BSD.L0.EllipticSelmerBridge.ellipticSelmerBridge",
           "kind": "definition",
           "prereq_count": 1
@@ -1217,7 +1233,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_l0_elliptic_selmer_bridge",
+          "proof_label": "bsd-l0-elliptic-selmer-bridge",
           "node_id": "BSD.L0.EllipticSelmerBridge.EllipticSelmerDatum",
           "kind": "inductive",
           "prereq_count": 0
@@ -1229,13 +1245,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Eq",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Eq",
           "kind": "inductive",
           "prereq_count": 0
@@ -1247,7 +1263,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_classfield_cohomology",
+          "proof_label": "rh-classfield-cohomology",
           "node_id": "RH.ClassFieldCohomology.EtalePeriodData",
           "kind": "inductive",
           "prereq_count": 0
@@ -1259,7 +1275,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_kolyvagin_descent_bridge",
+          "proof_label": "bsd-track-a-kolyvagin-descent-bridge",
           "node_id": "BSD.TrackA.KolyvaginBridge.EulerSystemDescentBridge",
           "kind": "inductive",
           "prereq_count": 1
@@ -1271,7 +1287,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_lib_new_milestones",
+          "proof_label": "rh-lib-new-milestones",
           "node_id": "RH.LibNew.GaloisAutomorphicData",
           "kind": "inductive",
           "prereq_count": 0
@@ -1283,7 +1299,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_lib_new_milestones",
+          "proof_label": "rh-lib-new-milestones",
           "node_id": "RH.LibNew.galoisAutomorphicHold",
           "kind": "definition",
           "prereq_count": 1
@@ -1295,7 +1311,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_l0_modularity_galois",
+          "proof_label": "bsd-l0-modularity-galois",
           "node_id": "BSD.L0.ModularityGalois.GaloisConditionData",
           "kind": "inductive",
           "prereq_count": 0
@@ -1307,7 +1323,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_l0_foundation",
+          "proof_label": "bsd-l0-foundation",
           "node_id": "BSD.L0.ModularityGalois.galoisRep",
           "kind": "definition",
           "prereq_count": 1
@@ -1319,7 +1335,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_lib_analytic_gl_general",
+          "proof_label": "rh-lib-analytic-gl-general",
           "node_id": "RH.LibAnalyticGLGeneral.GLnLocalGeneralData",
           "kind": "inductive",
           "prereq_count": 0
@@ -1331,13 +1347,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Nat.brecOn.go",
           "kind": "definition",
           "prereq_count": 9
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Nat.brecOn.go",
           "kind": "definition",
           "prereq_count": 9
@@ -1349,7 +1365,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_gz_kolyvagin",
+          "proof_label": "bsd-track-a-gz-kolyvagin",
           "node_id": "BSD.TrackA.GZ.GrossZagierDatum",
           "kind": "inductive",
           "prereq_count": 1
@@ -1361,7 +1377,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a",
+          "proof_label": "bsd-track-a",
           "node_id": "BSD.TrackA.GZHeight.grossZagierHeight",
           "kind": "definition",
           "prereq_count": 2
@@ -1373,13 +1389,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_gz_height_bridge",
+          "proof_label": "bsd-track-a-gz-height-bridge",
           "node_id": "BSD.TrackA.GZHeightBridge.GrossZagierHeightDatum",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "bsd_track_a_root_assembly",
+          "proof_label": "bsd-track-a-root-assembly",
           "node_id": "BSD.TrackA.RootAssembly.GrossZagierHeightDatum",
           "kind": "inductive",
           "prereq_count": 0
@@ -1391,7 +1407,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_gz_height_bridge",
+          "proof_label": "bsd-track-a-gz-height-bridge",
           "node_id": "BSD.TrackA.GZHeightBridge.grossZagierHeightIdentity",
           "kind": "definition",
           "prereq_count": 1
@@ -1403,7 +1419,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_gz_height",
+          "proof_label": "bsd-track-a-gz-height",
           "node_id": "BSD.TrackA.GZHeight.GrossZagierHeightStatement",
           "kind": "definition",
           "prereq_count": 1
@@ -1415,7 +1431,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_port",
+          "proof_label": "bsd-track-a-port",
           "node_id": "BSD.TrackA.GrossZagierKolyvaginStatement",
           "kind": "definition",
           "prereq_count": 1
@@ -1427,7 +1443,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b_gu22_eisenstein_bridge",
+          "proof_label": "bsd-track-b-gu22-eisenstein-bridge",
           "node_id": "BSD.TrackB.GU22EisensteinBridge.GU22AutomorphicDatum",
           "kind": "inductive",
           "prereq_count": 0
@@ -1439,7 +1455,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b_iwasawa_gu22",
+          "proof_label": "bsd-track-b-iwasawa-gu22",
           "node_id": "BSD.TrackB.Iwasawa.GU22CongruenceDatum",
           "kind": "inductive",
           "prereq_count": 0
@@ -1451,7 +1467,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b_gu22_eisenstein_bridge",
+          "proof_label": "bsd-track-b-gu22-eisenstein-bridge",
           "node_id": "BSD.TrackB.GU22EisensteinBridge.GU22EisensteinBridge",
           "kind": "inductive",
           "prereq_count": 1
@@ -1463,13 +1479,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "bsd_track_b_gu22_eisenstein",
+          "proof_label": "bsd-track-b-gu22-eisenstein",
           "node_id": "BSD.TrackB.GU22Eisenstein.GU22EisensteinData",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "bsd_track_b_port",
+          "proof_label": "bsd-track-b-port",
           "node_id": "BSD.TrackB.GU22EisensteinData",
           "kind": "inductive",
           "prereq_count": 0
@@ -1481,7 +1497,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b",
+          "proof_label": "bsd-track-b",
           "node_id": "BSD.TrackB.GU22Eisenstein.gu22EisensteinIdeal",
           "kind": "definition",
           "prereq_count": 0
@@ -1493,7 +1509,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b_gu22_eisenstein",
+          "proof_label": "bsd-track-b-gu22-eisenstein",
           "node_id": "BSD.TrackB.GU22Eisenstein.GU22EisensteinStatement",
           "kind": "definition",
           "prereq_count": 1
@@ -1505,7 +1521,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_c_gu31_divisibility_bridge",
+          "proof_label": "bsd-track-c-gu31-divisibility-bridge",
           "node_id": "BSD.TrackC.GU31DivisibilityBridge.gu31CharacteristicDivisibility",
           "kind": "definition",
           "prereq_count": 1
@@ -1517,7 +1533,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_c_gu31_divisibility_bridge",
+          "proof_label": "bsd-track-c-gu31-divisibility-bridge",
           "node_id": "BSD.TrackC.GU31DivisibilityBridge.GU31CongruenceDatum",
           "kind": "inductive",
           "prereq_count": 0
@@ -1529,7 +1545,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_c_gu31_divisibility",
+          "proof_label": "bsd-track-c-gu31-divisibility",
           "node_id": "BSD.TrackC.GU31Divisibility.GU31DivisibilityBoundStatement",
           "kind": "definition",
           "prereq_count": 1
@@ -1541,7 +1557,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_c_gu31_divisibility_bridge",
+          "proof_label": "bsd-track-c-gu31-divisibility-bridge",
           "node_id": "BSD.TrackC.GU31DivisibilityBridge.GU31DivisibilityBridge",
           "kind": "inductive",
           "prereq_count": 1
@@ -1553,7 +1569,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_c_gu31_div_root",
+          "proof_label": "bsd-track-c-gu31-div-root",
           "node_id": "BSD.TrackC.GU31DivRoot.GU31DivisibilityDatum",
           "kind": "inductive",
           "prereq_count": 0
@@ -1565,7 +1581,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_c_gu31_divisibility",
+          "proof_label": "bsd-track-c-gu31-divisibility",
           "node_id": "BSD.TrackC.GU31Divisibility.GU31DivisibilitySpec",
           "kind": "inductive",
           "prereq_count": 0
@@ -1573,26 +1589,11 @@
       ]
     },
     {
-<<<<<<< HEAD
-=======
-      "canonical_key": "gu31divisibilitystatement",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "bsd_track_c_gu31",
-          "node_id": "BSD.TrackC.GU31DivisibilityStatement",
-          "kind": "definition",
-          "prereq_count": 1
-        }
-      ]
-    },
-    {
->>>>>>> 308269d (Port BSD Track L0 bridge definitions, theorems, and manifests (#2, #3, #4))
       "canonical_key": "gu31familybridge",
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_c_gu31_families_bridge",
+          "proof_label": "bsd-track-c-gu31-families-bridge",
           "node_id": "BSD.TrackC.GU31FamiliesBridge.GU31FamilyBridge",
           "kind": "inductive",
           "prereq_count": 1
@@ -1600,26 +1601,11 @@
       ]
     },
     {
-<<<<<<< HEAD
-=======
-      "canonical_key": "gu31familydata",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "bsd_track_c_gu31",
-          "node_id": "BSD.TrackC.GU31FamilyData",
-          "kind": "inductive",
-          "prereq_count": 0
-        }
-      ]
-    },
-    {
->>>>>>> 308269d (Port BSD Track L0 bridge definitions, theorems, and manifests (#2, #3, #4))
       "canonical_key": "gu31familyinterpolationbridge",
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_c_gu31_families_bridge",
+          "proof_label": "bsd-track-c-gu31-families-bridge",
           "node_id": "BSD.TrackC.GU31FamiliesBridge.gu31FamilyInterpolationBridge",
           "kind": "definition",
           "prereq_count": 1
@@ -1631,7 +1617,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_c_gu31_families",
+          "proof_label": "bsd-track-c-gu31-families",
           "node_id": "BSD.TrackC.GU31Families.GU31FamilySpec",
           "kind": "inductive",
           "prereq_count": 0
@@ -1643,7 +1629,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_c_gu31_families",
+          "proof_label": "bsd-track-c-gu31-families",
           "node_id": "BSD.TrackC.GU31Families.GU31FamilyStatement",
           "kind": "definition",
           "prereq_count": 1
@@ -1655,7 +1641,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_c_gu31_families_bridge",
+          "proof_label": "bsd-track-c-gu31-families-bridge",
           "node_id": "BSD.TrackC.GU31FamiliesBridge.GU31HeckeFamilyDatum",
           "kind": "inductive",
           "prereq_count": 0
@@ -1667,7 +1653,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_c",
+          "proof_label": "bsd-track-c",
           "node_id": "BSD.TrackC.GU31Families.gu31HidaFamily",
           "kind": "definition",
           "prereq_count": 0
@@ -1679,7 +1665,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_c",
+          "proof_label": "bsd-track-c",
           "node_id": "BSD.TrackC.GU31Divisibility.gu31IwasawaDivisibility",
           "kind": "theorem",
           "prereq_count": 2
@@ -1691,7 +1677,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_c_gu31_div_root",
+          "proof_label": "bsd-track-c-gu31-div-root",
           "node_id": "BSD.TrackC.GU31DivRoot.GU31RootDatum",
           "kind": "inductive",
           "prereq_count": 1
@@ -1703,7 +1689,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_gz_height",
+          "proof_label": "bsd-track-a-gz-height",
           "node_id": "BSD.TrackA.GZHeight.GZHeightData",
           "kind": "inductive",
           "prereq_count": 0
@@ -1715,7 +1701,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_gz_height_bridge",
+          "proof_label": "bsd-track-a-gz-height-bridge",
           "node_id": "BSD.TrackA.GZHeightBridge.GZHeightFormulaBridge",
           "kind": "inductive",
           "prereq_count": 1
@@ -1727,25 +1713,25 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "HAdd",
           "kind": "inductive",
           "prereq_count": 1
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "HAdd.hAdd",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "HAdd",
           "kind": "inductive",
           "prereq_count": 1
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "HAdd.hAdd",
           "kind": "definition",
           "prereq_count": 2
@@ -1757,7 +1743,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a",
+          "proof_label": "bsd-track-a",
           "node_id": "BSD.TrackA.HeegnerPoints.heegnerFamily",
           "kind": "definition",
           "prereq_count": 0
@@ -1769,7 +1755,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_port",
+          "proof_label": "bsd-track-a-port",
           "node_id": "BSD.TrackA.HeegnerFamilyData",
           "kind": "inductive",
           "prereq_count": 0
@@ -1781,7 +1767,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_heegner_points_bridge",
+          "proof_label": "bsd-track-a-heegner-points-bridge",
           "node_id": "BSD.TrackA.HeegnerBridge.heegnerNormCompatibility",
           "kind": "definition",
           "prereq_count": 1
@@ -1793,7 +1779,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_gz_kolyvagin",
+          "proof_label": "bsd-track-a-gz-kolyvagin",
           "node_id": "BSD.TrackA.GZ.HeegnerPointDatum",
           "kind": "inductive",
           "prereq_count": 0
@@ -1805,7 +1791,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_heegner_points_bridge",
+          "proof_label": "bsd-track-a-heegner-points-bridge",
           "node_id": "BSD.TrackA.HeegnerBridge.HeegnerSystemDatum",
           "kind": "inductive",
           "prereq_count": 1
@@ -1817,7 +1803,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_heegner_points",
+          "proof_label": "bsd-track-a-heegner-points",
           "node_id": "BSD.TrackA.HeegnerPoints.HeegnerTowerData",
           "kind": "inductive",
           "prereq_count": 0
@@ -1829,7 +1815,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_heegner_points",
+          "proof_label": "bsd-track-a-heegner-points",
           "node_id": "BSD.TrackA.HeegnerPoints.HeegnerTraceNormStatement",
           "kind": "definition",
           "prereq_count": 1
@@ -1841,7 +1827,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_c_klingen_gu31",
+          "proof_label": "bsd-track-c-klingen-gu31",
           "node_id": "BSD.TrackC.KlingenGU31.HidaFamilyDatum",
           "kind": "inductive",
           "prereq_count": 0
@@ -1853,25 +1839,25 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "HMul",
           "kind": "inductive",
           "prereq_count": 1
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "HMul.hMul",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "HMul",
           "kind": "inductive",
           "prereq_count": 1
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "HMul.hMul",
           "kind": "definition",
           "prereq_count": 2
@@ -1883,25 +1869,25 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "HSMul",
           "kind": "inductive",
           "prereq_count": 1
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "HSMul.hSMul",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "HSMul",
           "kind": "inductive",
           "prereq_count": 1
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "HSMul.hSMul",
           "kind": "definition",
           "prereq_count": 2
@@ -1913,25 +1899,25 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "HSub",
           "kind": "inductive",
           "prereq_count": 1
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "HSub.hSub",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "HSub",
           "kind": "inductive",
           "prereq_count": 1
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "HSub.hSub",
           "kind": "definition",
           "prereq_count": 2
@@ -1943,13 +1929,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Iff",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Iff",
           "kind": "inductive",
           "prereq_count": 0
@@ -1961,25 +1947,25 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Lattice.inf",
           "kind": "definition",
           "prereq_count": 1
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "SemilatticeInf.inf",
           "kind": "definition",
           "prereq_count": 1
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Lattice.inf",
           "kind": "definition",
           "prereq_count": 1
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "SemilatticeInf.inf",
           "kind": "definition",
           "prereq_count": 1
@@ -1991,13 +1977,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Lattice.inf_le_left",
           "kind": "theorem",
           "prereq_count": 7
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Lattice.inf_le_left",
           "kind": "theorem",
           "prereq_count": 7
@@ -2009,13 +1995,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Lattice.inf_le_right",
           "kind": "theorem",
           "prereq_count": 7
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Lattice.inf_le_right",
           "kind": "theorem",
           "prereq_count": 7
@@ -2027,13 +2013,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "inferInstance",
           "kind": "definition",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "inferInstance",
           "kind": "definition",
           "prereq_count": 0
@@ -2045,13 +2031,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "instAddNat",
           "kind": "definition",
           "prereq_count": 4
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "instAddNat",
           "kind": "definition",
           "prereq_count": 4
@@ -2063,13 +2049,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "instDistribLatticeOfLinearOrder",
           "kind": "definition",
           "prereq_count": 4
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "instDistribLatticeOfLinearOrder",
           "kind": "definition",
           "prereq_count": 4
@@ -2081,13 +2067,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "instDistribOfSemiring",
           "kind": "definition",
           "prereq_count": 6
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "instDistribOfSemiring",
           "kind": "definition",
           "prereq_count": 6
@@ -2099,13 +2085,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "instHAdd",
           "kind": "definition",
           "prereq_count": 4
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "instHAdd",
           "kind": "definition",
           "prereq_count": 4
@@ -2117,13 +2103,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "instHMul",
           "kind": "definition",
           "prereq_count": 4
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "instHMul",
           "kind": "definition",
           "prereq_count": 4
@@ -2135,13 +2121,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "instHSMul",
           "kind": "definition",
           "prereq_count": 4
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "instHSMul",
           "kind": "definition",
           "prereq_count": 4
@@ -2153,13 +2139,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "instHSub",
           "kind": "definition",
           "prereq_count": 4
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "instHSub",
           "kind": "definition",
           "prereq_count": 4
@@ -2171,13 +2157,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Set.instMembership",
           "kind": "definition",
           "prereq_count": 4
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Set.instMembership",
           "kind": "definition",
           "prereq_count": 4
@@ -2189,13 +2175,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "instMulZeroClassOfSemiring",
           "kind": "definition",
           "prereq_count": 6
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "instMulZeroClassOfSemiring",
           "kind": "definition",
           "prereq_count": 6
@@ -2207,13 +2193,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "instNatCastInt",
           "kind": "definition",
           "prereq_count": 5
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "instNatCastInt",
           "kind": "definition",
           "prereq_count": 5
@@ -2225,13 +2211,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "instOfNat",
           "kind": "definition",
           "prereq_count": 5
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "instOfNat",
           "kind": "definition",
           "prereq_count": 5
@@ -2243,13 +2229,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "instOfNatNat",
           "kind": "definition",
           "prereq_count": 3
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "instOfNatNat",
           "kind": "definition",
           "prereq_count": 3
@@ -2261,13 +2247,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Int",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Int",
           "kind": "inductive",
           "prereq_count": 0
@@ -2279,25 +2265,25 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "IntCast",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "IntCast.intCast",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "IntCast",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "IntCast.intCast",
           "kind": "definition",
           "prereq_count": 2
@@ -2309,13 +2295,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Ring.intCast_negSucc",
           "kind": "theorem",
           "prereq_count": 16
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Ring.intCast_negSucc",
           "kind": "theorem",
           "prereq_count": 16
@@ -2327,13 +2313,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Ring.intCast_ofNat",
           "kind": "theorem",
           "prereq_count": 10
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Ring.intCast_ofNat",
           "kind": "theorem",
           "prereq_count": 10
@@ -2345,13 +2331,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "IsStrictOrderedRing",
           "kind": "inductive",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "IsStrictOrderedRing",
           "kind": "inductive",
           "prereq_count": 2
@@ -2363,7 +2349,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b_iwasawa_gu22",
+          "proof_label": "bsd-track-b-iwasawa-gu22",
           "node_id": "BSD.TrackB.Iwasawa.IwasawaDivisibilityDatum",
           "kind": "inductive",
           "prereq_count": 1
@@ -2375,7 +2361,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b_kato_divisibility",
+          "proof_label": "bsd-track-b-kato-divisibility",
           "node_id": "BSD.TrackB.KatoDivisibility.KatoDivisibilityStatement",
           "kind": "definition",
           "prereq_count": 1
@@ -2387,7 +2373,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b",
+          "proof_label": "bsd-track-b",
           "node_id": "BSD.TrackB.KatoDivisibility.katoEulerBound",
           "kind": "theorem",
           "prereq_count": 1
@@ -2399,7 +2385,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b_kato_divisibility",
+          "proof_label": "bsd-track-b-kato-divisibility",
           "node_id": "BSD.TrackB.KatoDivisibility.KatoEulerData",
           "kind": "inductive",
           "prereq_count": 0
@@ -2411,7 +2397,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b_kato_divisibility_bridge",
+          "proof_label": "bsd-track-b-kato-divisibility-bridge",
           "node_id": "BSD.TrackB.KatoDivisibilityBridge.katoEulerSystemBound",
           "kind": "definition",
           "prereq_count": 1
@@ -2423,7 +2409,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b_port",
+          "proof_label": "bsd-track-b-port",
           "node_id": "BSD.TrackB.KatoEulerSystemData",
           "kind": "inductive",
           "prereq_count": 1
@@ -2435,7 +2421,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b_kato_divisibility_bridge",
+          "proof_label": "bsd-track-b-kato-divisibility-bridge",
           "node_id": "BSD.TrackB.KatoDivisibilityBridge.KatoSelmerDivisibilityBridge",
           "kind": "inductive",
           "prereq_count": 1
@@ -2447,7 +2433,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b_kato_divisibility_bridge",
+          "proof_label": "bsd-track-b-kato-divisibility-bridge",
           "node_id": "BSD.TrackB.KatoDivisibilityBridge.KatoZetaElementDatum",
           "kind": "inductive",
           "prereq_count": 0
@@ -2459,7 +2445,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_c_klingen_eisenstein_bridge",
+          "proof_label": "bsd-track-c-klingen-eisenstein-bridge",
           "node_id": "BSD.TrackC.KlingenEisensteinBridge.KlingenCongruenceBridge",
           "kind": "inductive",
           "prereq_count": 1
@@ -2471,7 +2457,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_c_klingen_const_term_bridge",
+          "proof_label": "bsd-track-c-klingen-const-term-bridge",
           "node_id": "BSD.TrackC.KlingenConstTermBridge.KlingenCongruencePrimeDatum",
           "kind": "inductive",
           "prereq_count": 1
@@ -2483,7 +2469,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_c_klingen_eisenstein_bridge",
+          "proof_label": "bsd-track-c-klingen-eisenstein-bridge",
           "node_id": "BSD.TrackC.KlingenEisensteinBridge.klingenConstantTermCongruence",
           "kind": "definition",
           "prereq_count": 1
@@ -2495,7 +2481,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_c_klingen_const_term_bridge",
+          "proof_label": "bsd-track-c-klingen-const-term-bridge",
           "node_id": "BSD.TrackC.KlingenConstTermBridge.klingenConstTermCongruenceBridge",
           "kind": "definition",
           "prereq_count": 1
@@ -2507,7 +2493,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_c_klingen_const_term_bridge",
+          "proof_label": "bsd-track-c-klingen-const-term-bridge",
           "node_id": "BSD.TrackC.KlingenConstTermBridge.KlingenConstTermDatum",
           "kind": "inductive",
           "prereq_count": 0
@@ -2515,32 +2501,17 @@
       ]
     },
     {
-<<<<<<< HEAD
-=======
-      "canonical_key": "klingeneisensteindata",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "bsd_track_c_gu31",
-          "node_id": "BSD.TrackC.KlingenEisensteinData",
-          "kind": "inductive",
-          "prereq_count": 1
-        }
-      ]
-    },
-    {
->>>>>>> 308269d (Port BSD Track L0 bridge definitions, theorems, and manifests (#2, #3, #4))
       "canonical_key": "klingeneisensteindatum",
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "bsd_track_c_klingen_eisenstein_bridge",
+          "proof_label": "bsd-track-c-klingen-eisenstein-bridge",
           "node_id": "BSD.TrackC.KlingenEisensteinBridge.KlingenEisensteinDatum",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "bsd_track_c_klingen_gu31",
+          "proof_label": "bsd-track-c-klingen-gu31",
           "node_id": "BSD.TrackC.KlingenGU31.KlingenEisensteinDatum",
           "kind": "inductive",
           "prereq_count": 1
@@ -2552,7 +2523,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_c",
+          "proof_label": "bsd-track-c",
           "node_id": "BSD.TrackC.KlingenEisenstein.klingenEisensteinSeries",
           "kind": "definition",
           "prereq_count": 1
@@ -2564,7 +2535,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_c_klingen_eisenstein",
+          "proof_label": "bsd-track-c-klingen-eisenstein",
           "node_id": "BSD.TrackC.KlingenEisenstein.KlingenEisensteinSpec",
           "kind": "inductive",
           "prereq_count": 0
@@ -2576,7 +2547,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_c_klingen_eisenstein",
+          "proof_label": "bsd-track-c-klingen-eisenstein",
           "node_id": "BSD.TrackC.KlingenEisenstein.KlingenEisensteinStatement",
           "kind": "definition",
           "prereq_count": 1
@@ -2588,7 +2559,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a",
+          "proof_label": "bsd-track-a",
           "node_id": "BSD.TrackA.KolyvaginDescent.kolyvaginBound",
           "kind": "theorem",
           "prereq_count": 2
@@ -2600,7 +2571,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_kolyvagin_descent_bridge",
+          "proof_label": "bsd-track-a-kolyvagin-descent-bridge",
           "node_id": "BSD.TrackA.KolyvaginBridge.KolyvaginClassDatum",
           "kind": "inductive",
           "prereq_count": 0
@@ -2612,7 +2583,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_gz_kolyvagin",
+          "proof_label": "bsd-track-a-gz-kolyvagin",
           "node_id": "BSD.TrackA.GZ.kolyvaginDescentBound",
           "kind": "definition",
           "prereq_count": 1
@@ -2624,7 +2595,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_kolyvagin_descent",
+          "proof_label": "bsd-track-a-kolyvagin-descent",
           "node_id": "BSD.TrackA.KolyvaginDescent.KolyvaginDescentBoundStatement",
           "kind": "definition",
           "prereq_count": 1
@@ -2636,7 +2607,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_root_assembly",
+          "proof_label": "bsd-track-a-root-assembly",
           "node_id": "BSD.TrackA.RootAssembly.KolyvaginShaAssembly",
           "kind": "inductive",
           "prereq_count": 1
@@ -2648,7 +2619,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_kolyvagin_descent",
+          "proof_label": "bsd-track-a-kolyvagin-descent",
           "node_id": "BSD.TrackA.KolyvaginDescent.KolyvaginSystemData",
           "kind": "inductive",
           "prereq_count": 0
@@ -2660,13 +2631,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Lattice",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Lattice",
           "kind": "inductive",
           "prereq_count": 0
@@ -2678,25 +2649,25 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "LE",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "LE.le",
           "kind": "definition",
           "prereq_count": 1
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "LE",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "LE.le",
           "kind": "definition",
           "prereq_count": 1
@@ -2708,13 +2679,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Lattice.le_inf",
           "kind": "theorem",
           "prereq_count": 7
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Lattice.le_inf",
           "kind": "theorem",
           "prereq_count": 7
@@ -2726,13 +2697,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "le_max_left",
           "kind": "theorem",
           "prereq_count": 7
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "le_max_left",
           "kind": "theorem",
           "prereq_count": 7
@@ -2744,13 +2715,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "le_max_right",
           "kind": "theorem",
           "prereq_count": 7
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "le_max_right",
           "kind": "theorem",
           "prereq_count": 7
@@ -2762,13 +2733,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "le_min",
           "kind": "theorem",
           "prereq_count": 7
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "le_min",
           "kind": "theorem",
           "prereq_count": 7
@@ -2780,25 +2751,25 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "NonUnitalNonAssocSemiring.left_distrib",
           "kind": "theorem",
           "prereq_count": 10
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Semiring.left_distrib",
           "kind": "theorem",
           "prereq_count": 11
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "NonUnitalNonAssocSemiring.left_distrib",
           "kind": "theorem",
           "prereq_count": 10
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Semiring.left_distrib",
           "kind": "theorem",
           "prereq_count": 11
@@ -2810,13 +2781,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "LinearOrder",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "LinearOrder",
           "kind": "inductive",
           "prereq_count": 0
@@ -2828,25 +2799,25 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "LT",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "LT.lt",
           "kind": "definition",
           "prereq_count": 1
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "LT",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "LT.lt",
           "kind": "definition",
           "prereq_count": 1
@@ -2858,7 +2829,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b_root",
+          "proof_label": "bsd-track-b-root",
           "node_id": "BSD.TrackB.Root.MainConjectureData",
           "kind": "inductive",
           "prereq_count": 0
@@ -2870,25 +2841,25 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Max",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Max.max",
           "kind": "definition",
           "prereq_count": 1
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Max",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Max.max",
           "kind": "definition",
           "prereq_count": 1
@@ -2900,13 +2871,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "max_le",
           "kind": "theorem",
           "prereq_count": 7
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "max_le",
           "kind": "theorem",
           "prereq_count": 7
@@ -2918,25 +2889,25 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Membership.mem",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Set.Mem",
           "kind": "definition",
           "prereq_count": 1
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Membership.mem",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Set.Mem",
           "kind": "definition",
           "prereq_count": 1
@@ -2948,13 +2919,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Membership",
           "kind": "inductive",
           "prereq_count": 1
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Membership",
           "kind": "inductive",
           "prereq_count": 1
@@ -2966,25 +2937,25 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Min",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Min.min",
           "kind": "definition",
           "prereq_count": 1
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Min",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Min.min",
           "kind": "definition",
           "prereq_count": 1
@@ -2996,13 +2967,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "min_le_left",
           "kind": "theorem",
           "prereq_count": 7
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "min_le_left",
           "kind": "theorem",
           "prereq_count": 7
@@ -3014,13 +2985,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "min_le_right",
           "kind": "theorem",
           "prereq_count": 7
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "min_le_right",
           "kind": "theorem",
           "prereq_count": 7
@@ -3032,289 +3003,289 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Add.mk",
           "kind": "constructor",
           "prereq_count": 1
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "AddGroup.mk",
           "kind": "constructor",
           "prereq_count": 12
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "AddGroupWithOne.mk",
           "kind": "constructor",
           "prereq_count": 32
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "AddMonoidWithOne.mk",
           "kind": "constructor",
           "prereq_count": 17
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Distrib.mk",
           "kind": "constructor",
           "prereq_count": 8
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "DistribLattice.mk",
           "kind": "constructor",
           "prereq_count": 16
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "HAdd.mk",
           "kind": "constructor",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "HMul.mk",
           "kind": "constructor",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "HSMul.mk",
           "kind": "constructor",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "HSub.mk",
           "kind": "constructor",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Lattice.mk",
           "kind": "constructor",
           "prereq_count": 6
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Max.mk",
           "kind": "constructor",
           "prereq_count": 1
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Membership.mk",
           "kind": "constructor",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Min.mk",
           "kind": "constructor",
           "prereq_count": 1
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "MulZeroClass.mk",
           "kind": "constructor",
           "prereq_count": 8
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "NatCast.mk",
           "kind": "constructor",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "NonAssocSemiring.mk",
           "kind": "constructor",
           "prereq_count": 22
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "NonUnitalNonAssocSemiring.mk",
           "kind": "constructor",
           "prereq_count": 13
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "OfNat.mk",
           "kind": "constructor",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "PProd.mk",
           "kind": "constructor",
           "prereq_count": 1
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "SMul.mk",
           "kind": "constructor",
           "prereq_count": 1
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "SemilatticeInf.mk",
           "kind": "constructor",
           "prereq_count": 5
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "SemilatticeSup.mk",
           "kind": "constructor",
           "prereq_count": 5
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "SubNegMonoid.mk",
           "kind": "constructor",
           "prereq_count": 26
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Add.mk",
           "kind": "constructor",
           "prereq_count": 1
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "AddGroup.mk",
           "kind": "constructor",
           "prereq_count": 12
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "AddGroupWithOne.mk",
           "kind": "constructor",
           "prereq_count": 32
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "AddMonoidWithOne.mk",
           "kind": "constructor",
           "prereq_count": 17
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Distrib.mk",
           "kind": "constructor",
           "prereq_count": 8
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "DistribLattice.mk",
           "kind": "constructor",
           "prereq_count": 16
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "HAdd.mk",
           "kind": "constructor",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "HMul.mk",
           "kind": "constructor",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "HSMul.mk",
           "kind": "constructor",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "HSub.mk",
           "kind": "constructor",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Lattice.mk",
           "kind": "constructor",
           "prereq_count": 6
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Max.mk",
           "kind": "constructor",
           "prereq_count": 1
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Membership.mk",
           "kind": "constructor",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Min.mk",
           "kind": "constructor",
           "prereq_count": 1
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "MulZeroClass.mk",
           "kind": "constructor",
           "prereq_count": 8
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "NatCast.mk",
           "kind": "constructor",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "NonAssocSemiring.mk",
           "kind": "constructor",
           "prereq_count": 22
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "NonUnitalNonAssocSemiring.mk",
           "kind": "constructor",
           "prereq_count": 13
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "OfNat.mk",
           "kind": "constructor",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "PProd.mk",
           "kind": "constructor",
           "prereq_count": 1
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "SMul.mk",
           "kind": "constructor",
           "prereq_count": 1
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "SemilatticeInf.mk",
           "kind": "constructor",
           "prereq_count": 5
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "SemilatticeSup.mk",
           "kind": "constructor",
           "prereq_count": 5
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "SubNegMonoid.mk",
           "kind": "constructor",
           "prereq_count": 26
@@ -3322,32 +3293,26 @@
       ]
     },
     {
-      "canonical_key": "modularitygaloisbridge",
+      "canonical_key": "modulargaloisdatum",
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_l0_modularity_galois_bridge",
-          "node_id": "BSD.L0.ModularityGaloisBridge.ModularityGaloisBridge",
-          "kind": "inductive",
-          "prereq_count": 1
-        },
-        {
-          "proof_label": "bsd_l0_modularity_galois_bridge",
-          "node_id": "BSD.L0.ModularityGaloisBridge.modularityGaloisBridge",
-          "kind": "definition",
-          "prereq_count": 1
-        }
-      ]
-    },
-    {
-      "canonical_key": "modularitygaloisdatum",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "bsd_l0_modularity_galois_bridge",
-          "node_id": "BSD.L0.ModularityGaloisBridge.ModularityGaloisDatum",
+          "proof_label": "bsd-l0-modularity-galois-bridge",
+          "node_id": "BSD.Foundation.ModularityGaloisBridge.ModularGaloisDatum",
           "kind": "inductive",
           "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "modulargaloisselmerbridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-l0-modularity-galois-bridge",
+          "node_id": "BSD.Foundation.ModularityGaloisBridge.modularGaloisSelmerBridge",
+          "kind": "definition",
+          "prereq_count": 1
         }
       ]
     },
@@ -3356,7 +3321,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_l0_modularity_galois",
+          "proof_label": "bsd-l0-modularity-galois",
           "node_id": "BSD.L0.ModularityGalois.ModularitySelmerCompatStatement",
           "kind": "definition",
           "prereq_count": 1
@@ -3368,13 +3333,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Monoid",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Monoid",
           "kind": "inductive",
           "prereq_count": 0
@@ -3386,13 +3351,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "MonovaryOn",
           "kind": "definition",
           "prereq_count": 8
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "MonovaryOn",
           "kind": "definition",
           "prereq_count": 8
@@ -3404,13 +3369,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "monovaryOn_iff_forall_mul_nonneg",
           "kind": "theorem",
           "prereq_count": 30
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "monovaryOn_iff_forall_mul_nonneg",
           "kind": "theorem",
           "prereq_count": 30
@@ -3422,25 +3387,25 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Mul",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Mul.mul",
           "kind": "definition",
           "prereq_count": 1
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Mul",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Mul.mul",
           "kind": "definition",
           "prereq_count": 1
@@ -3452,13 +3417,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Monoid.mul_one",
           "kind": "theorem",
           "prereq_count": 8
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Monoid.mul_one",
           "kind": "theorem",
           "prereq_count": 8
@@ -3470,25 +3435,25 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "NonUnitalNonAssocSemiring.mul_zero",
           "kind": "theorem",
           "prereq_count": 10
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Semiring.mul_zero",
           "kind": "theorem",
           "prereq_count": 11
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "NonUnitalNonAssocSemiring.mul_zero",
           "kind": "theorem",
           "prereq_count": 10
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Semiring.mul_zero",
           "kind": "theorem",
           "prereq_count": 11
@@ -3500,13 +3465,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "MulZeroClass",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "MulZeroClass",
           "kind": "inductive",
           "prereq_count": 0
@@ -3518,13 +3483,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Nat",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Nat",
           "kind": "inductive",
           "prereq_count": 0
@@ -3536,25 +3501,25 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "NatCast",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "NatCast.natCast",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "NatCast",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "NatCast.natCast",
           "kind": "definition",
           "prereq_count": 2
@@ -3566,13 +3531,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Semiring.natCast_succ",
           "kind": "theorem",
           "prereq_count": 16
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Semiring.natCast_succ",
           "kind": "theorem",
           "prereq_count": 16
@@ -3584,13 +3549,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Semiring.natCast_zero",
           "kind": "theorem",
           "prereq_count": 11
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Semiring.natCast_zero",
           "kind": "theorem",
           "prereq_count": 11
@@ -3602,25 +3567,25 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Neg",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Neg.neg",
           "kind": "definition",
           "prereq_count": 1
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Neg",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Neg.neg",
           "kind": "definition",
           "prereq_count": 1
@@ -3632,25 +3597,25 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "AddGroupWithOne.neg_add_cancel",
           "kind": "theorem",
           "prereq_count": 12
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Ring.neg_add_cancel",
           "kind": "theorem",
           "prereq_count": 13
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "AddGroupWithOne.neg_add_cancel",
           "kind": "theorem",
           "prereq_count": 12
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Ring.neg_add_cancel",
           "kind": "theorem",
           "prereq_count": 13
@@ -3662,13 +3627,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Int.negSucc",
           "kind": "constructor",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Int.negSucc",
           "kind": "constructor",
           "prereq_count": 2
@@ -3680,7 +3645,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_lib_new_milestones",
+          "proof_label": "rh-lib-new-milestones",
           "node_id": "RH.LibNew.NewReductionSpanningData",
           "kind": "inductive",
           "prereq_count": 0
@@ -3692,7 +3657,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_lib_new_milestones",
+          "proof_label": "rh-lib-new-milestones",
           "node_id": "RH.LibNew.newReductionSpanningHold",
           "kind": "definition",
           "prereq_count": 1
@@ -3704,13 +3669,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "NonAssocSemiring",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "NonAssocSemiring",
           "kind": "inductive",
           "prereq_count": 0
@@ -3722,13 +3687,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "NonUnitalNonAssocSemiring",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "NonUnitalNonAssocSemiring",
           "kind": "inductive",
           "prereq_count": 0
@@ -3740,37 +3705,37 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Int.ofNat",
           "kind": "constructor",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "OfNat",
           "kind": "inductive",
           "prereq_count": 1
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "OfNat.ofNat",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Int.ofNat",
           "kind": "constructor",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "OfNat",
           "kind": "inductive",
           "prereq_count": 1
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "OfNat.ofNat",
           "kind": "definition",
           "prereq_count": 2
@@ -3782,25 +3747,25 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "One",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "One.one",
           "kind": "definition",
           "prereq_count": 1
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "One",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "One.one",
           "kind": "definition",
           "prereq_count": 1
@@ -3812,13 +3777,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Monoid.one_mul",
           "kind": "theorem",
           "prereq_count": 8
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Monoid.one_mul",
           "kind": "theorem",
           "prereq_count": 8
@@ -3830,13 +3795,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "outParam",
           "kind": "definition",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "outParam",
           "kind": "definition",
           "prereq_count": 0
@@ -3848,7 +3813,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_classfield_galois_padic",
+          "proof_label": "rh-classfield-galois-padic",
           "node_id": "RH.ClassFieldGaloisPadic.PadicHodgeComparisonData",
           "kind": "inductive",
           "prereq_count": 0
@@ -3860,13 +3825,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "PartialOrder",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "PartialOrder",
           "kind": "inductive",
           "prereq_count": 0
@@ -3878,7 +3843,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_c_root_bridge",
+          "proof_label": "bsd-track-c-root-bridge",
           "node_id": "BSD.TrackC.RootBridge.PlusMinusBSDDeduction",
           "kind": "inductive",
           "prereq_count": 1
@@ -3890,7 +3855,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_c_root",
+          "proof_label": "bsd-track-c-root",
           "node_id": "BSD.TrackC.Root.PlusMinusIwasawaData",
           "kind": "inductive",
           "prereq_count": 0
@@ -3902,7 +3867,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_c_root_bridge",
+          "proof_label": "bsd-track-c-root-bridge",
           "node_id": "BSD.TrackC.RootBridge.PlusMinusMainConjectureDatum",
           "kind": "inductive",
           "prereq_count": 0
@@ -3914,13 +3879,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "PProd",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "PProd",
           "kind": "inductive",
           "prereq_count": 0
@@ -3932,13 +3897,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Preorder",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Preorder",
           "kind": "inductive",
           "prereq_count": 0
@@ -3950,13 +3915,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "PUnit",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "PUnit",
           "kind": "inductive",
           "prereq_count": 0
@@ -3968,7 +3933,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_l0_cm_quadratic_bridge",
+          "proof_label": "bsd-l0-cm-quadratic-bridge",
           "node_id": "BSD.L0.CMQuadraticBridge.QuadraticOrderDatum",
           "kind": "inductive",
           "prereq_count": 0
@@ -3980,7 +3945,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_root",
+          "proof_label": "bsd-track-a-root",
           "node_id": "BSD.TrackA.Root.RankOneAssemblyData",
           "kind": "inductive",
           "prereq_count": 0
@@ -3992,7 +3957,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_derived_l_value_bridge",
+          "proof_label": "bsd-track-a-derived-l-value-bridge",
           "node_id": "BSD.TrackA.DerivedLValueBridge.RankOneDerivativeBridge",
           "kind": "inductive",
           "prereq_count": 1
@@ -4004,7 +3969,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_derived_l_value_bridge",
+          "proof_label": "bsd-track-a-derived-l-value-bridge",
           "node_id": "BSD.TrackA.DerivedLValueBridge.rankOneDerivativeImpliesNonVanishing",
           "kind": "definition",
           "prereq_count": 1
@@ -4016,13 +3981,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Nat.rec",
           "kind": "recursor",
           "prereq_count": 3
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Nat.rec",
           "kind": "recursor",
           "prereq_count": 3
@@ -4034,7 +3999,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_statements",
+          "proof_label": "rh-statements",
           "node_id": "RiemannZetaZerosOnLine",
           "kind": "definition",
           "prereq_count": 0
@@ -4046,25 +4011,25 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "NonUnitalNonAssocSemiring.right_distrib",
           "kind": "theorem",
           "prereq_count": 10
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Semiring.right_distrib",
           "kind": "theorem",
           "prereq_count": 11
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "NonUnitalNonAssocSemiring.right_distrib",
           "kind": "theorem",
           "prereq_count": 10
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Semiring.right_distrib",
           "kind": "theorem",
           "prereq_count": 11
@@ -4076,13 +4041,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Ring",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Ring",
           "kind": "inductive",
           "prereq_count": 0
@@ -4094,7 +4059,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_heegner_points_bridge",
+          "proof_label": "bsd-track-a-heegner-points-bridge",
           "node_id": "BSD.TrackA.HeegnerBridge.RingClassTowerPoint",
           "kind": "inductive",
           "prereq_count": 0
@@ -4106,19 +4071,19 @@
       "proof_count": 3,
       "nodes": [
         {
-          "proof_label": "bsd_track_a",
+          "proof_label": "bsd-track-a",
           "node_id": "BSD.TrackA.Root.solution",
           "kind": "theorem",
           "prereq_count": 2
         },
         {
-          "proof_label": "bsd_track_b",
+          "proof_label": "bsd-track-b",
           "node_id": "BSD.TrackB.Root.solution",
           "kind": "theorem",
           "prereq_count": 2
         },
         {
-          "proof_label": "bsd_track_c",
+          "proof_label": "bsd-track-c",
           "node_id": "BSD.TrackC.Root.solution",
           "kind": "theorem",
           "prereq_count": 2
@@ -4130,7 +4095,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_classfield_cohomology",
+          "proof_label": "rh-classfield-cohomology",
           "node_id": "RH.ClassFieldCohomology.selmerAndPeriodHold",
           "kind": "definition",
           "prereq_count": 2
@@ -4142,7 +4107,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_classfield_cohomology",
+          "proof_label": "rh-classfield-cohomology",
           "node_id": "RH.ClassFieldCohomology.SelmerCocycleData",
           "kind": "inductive",
           "prereq_count": 0
@@ -4154,7 +4119,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_l0_elliptic_selmer",
+          "proof_label": "bsd-l0-elliptic-selmer",
           "node_id": "BSD.L0.EllipticSelmer.SelmerData",
           "kind": "inductive",
           "prereq_count": 0
@@ -4166,7 +4131,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_l0_elliptic_selmer",
+          "proof_label": "bsd-l0-elliptic-selmer",
           "node_id": "BSD.L0.EllipticSelmer.SelmerFinitenessStatement",
           "kind": "definition",
           "prereq_count": 1
@@ -4178,7 +4143,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_new_congruences",
+          "proof_label": "rh-new-congruences",
           "node_id": "RH.NewCongruences.SelmerGaloisBoundData",
           "kind": "inductive",
           "prereq_count": 0
@@ -4190,10 +4155,22 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_l0_foundation",
+          "proof_label": "bsd-l0-foundation",
           "node_id": "BSD.L0.EllipticSelmer.selmerGroup",
           "kind": "definition",
           "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "selmermodularitybridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-l0-modularity-galois-bridge",
+          "node_id": "BSD.Foundation.ModularityGaloisBridge.SelmerModularityBridge",
+          "kind": "inductive",
+          "prereq_count": 1
         }
       ]
     },
@@ -4202,13 +4179,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "SemilatticeInf",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "SemilatticeInf",
           "kind": "inductive",
           "prereq_count": 0
@@ -4220,13 +4197,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "SemilatticeSup",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "SemilatticeSup",
           "kind": "inductive",
           "prereq_count": 0
@@ -4238,13 +4215,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Semiring",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Semiring",
           "kind": "inductive",
           "prereq_count": 0
@@ -4256,13 +4233,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Set",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Set",
           "kind": "inductive",
           "prereq_count": 0
@@ -4274,7 +4251,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_shimura_cm_discrete",
+          "proof_label": "rh-shimura-cm-discrete",
           "node_id": "RH.ShimuraCMDiscrete.shimuraCMDiscreteHold",
           "kind": "definition",
           "prereq_count": 2
@@ -4286,7 +4263,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_shimura_cm_discrete",
+          "proof_label": "rh-shimura-cm-discrete",
           "node_id": "RH.ShimuraCMDiscrete.ShimuraIntegralData",
           "kind": "inductive",
           "prereq_count": 0
@@ -4298,7 +4275,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_shimura_siegel_weil",
+          "proof_label": "rh-shimura-siegel-weil",
           "node_id": "RH.ShimuraSiegelWeil.ShimuraPeriodDatum",
           "kind": "inductive",
           "prereq_count": 0
@@ -4310,7 +4287,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b_port",
+          "proof_label": "bsd-track-b-port",
           "node_id": "BSD.TrackB.SkinnerUrbanKatoStatement",
           "kind": "definition",
           "prereq_count": 1
@@ -4322,25 +4299,25 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "SMul",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "SMul.smul",
           "kind": "definition",
           "prereq_count": 1
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "SMul",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "SMul.smul",
           "kind": "definition",
           "prereq_count": 1
@@ -4352,7 +4329,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_new_spanning_upperbound",
+          "proof_label": "rh-new-spanning-upperbound",
           "node_id": "RH.NewSpanningUpperBound.spanningAndUpperBoundHold",
           "kind": "definition",
           "prereq_count": 2
@@ -4364,8 +4341,20 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_new_spanning_upperbound",
+          "proof_label": "rh-new-spanning-upperbound",
           "node_id": "RH.NewSpanningUpperBound.SpanningFrameData",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "spectralselmertrace",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-to-bsd-trace-alignment",
+          "node_id": "RHToBSD.TraceAlignment.SpectralSelmerTrace",
           "kind": "inductive",
           "prereq_count": 0
         }
@@ -4376,25 +4365,25 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Sub",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Sub.sub",
           "kind": "definition",
           "prereq_count": 1
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Sub",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Sub.sub",
           "kind": "definition",
           "prereq_count": 1
@@ -4406,25 +4395,25 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "AddGroupWithOne.sub_eq_add_neg",
           "kind": "theorem",
           "prereq_count": 12
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Ring.sub_eq_add_neg",
           "kind": "theorem",
           "prereq_count": 13
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "AddGroupWithOne.sub_eq_add_neg",
           "kind": "theorem",
           "prereq_count": 12
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Ring.sub_eq_add_neg",
           "kind": "theorem",
           "prereq_count": 13
@@ -4436,13 +4425,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "SubNegMonoid",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "SubNegMonoid",
           "kind": "inductive",
           "prereq_count": 0
@@ -4454,13 +4443,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Nat.succ",
           "kind": "constructor",
           "prereq_count": 1
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Nat.succ",
           "kind": "constructor",
           "prereq_count": 1
@@ -4472,13 +4461,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "SemilatticeSup.sup",
           "kind": "definition",
           "prereq_count": 1
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "SemilatticeSup.sup",
           "kind": "definition",
           "prereq_count": 1
@@ -4490,7 +4479,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_l0_foundation",
+          "proof_label": "bsd-l0-foundation",
           "node_id": "BSD.L0.TargetInterface.solution",
           "kind": "theorem",
           "prereq_count": 1
@@ -4502,7 +4491,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_shimura_siegel_weil",
+          "proof_label": "rh-shimura-siegel-weil",
           "node_id": "RH.ShimuraSiegelWeil.thetaAndShimuraHold",
           "kind": "definition",
           "prereq_count": 2
@@ -4514,7 +4503,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_shimura_siegel_weil",
+          "proof_label": "rh-shimura-siegel-weil",
           "node_id": "RH.ShimuraSiegelWeil.ThetaLiftDatum",
           "kind": "inductive",
           "prereq_count": 0
@@ -4526,7 +4515,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_derived_l_value",
+          "proof_label": "bsd-track-a-derived-l-value",
           "node_id": "BSD.Thm_A_Derived_L_Value.solution",
           "kind": "theorem",
           "prereq_count": 2
@@ -4538,7 +4527,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_derived_l_value_bridge",
+          "proof_label": "bsd-track-a-derived-l-value-bridge",
           "node_id": "BSD.TrackA.DerivedLValueBridge.Thm_A_Derived_L_Value_Bridge.solution",
           "kind": "theorem",
           "prereq_count": 1
@@ -4550,7 +4539,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_gz_height",
+          "proof_label": "bsd-track-a-gz-height",
           "node_id": "BSD.Thm_A_GZ_Height.solution",
           "kind": "theorem",
           "prereq_count": 2
@@ -4562,7 +4551,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_gz_height_bridge",
+          "proof_label": "bsd-track-a-gz-height-bridge",
           "node_id": "BSD.TrackA.GZHeightBridge.Thm_A_GZ_Height_Bridge.solution",
           "kind": "theorem",
           "prereq_count": 1
@@ -4574,7 +4563,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_port",
+          "proof_label": "bsd-track-a-port",
           "node_id": "BSD.TrackA.Thm_A_GZ_Kolyvagin.solution",
           "kind": "theorem",
           "prereq_count": 2
@@ -4586,7 +4575,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_gz_kolyvagin",
+          "proof_label": "bsd-track-a-gz-kolyvagin",
           "node_id": "BSD.TrackA.GZ.Thm_A_GZ_Kolyvagin_Bound.solution",
           "kind": "theorem",
           "prereq_count": 1
@@ -4598,7 +4587,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_heegner_points",
+          "proof_label": "bsd-track-a-heegner-points",
           "node_id": "BSD.Thm_A_Heegner_Points.solution",
           "kind": "theorem",
           "prereq_count": 2
@@ -4610,7 +4599,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_heegner_points_bridge",
+          "proof_label": "bsd-track-a-heegner-points-bridge",
           "node_id": "BSD.TrackA.HeegnerBridge.Thm_A_Heegner_Points_Bridge.solution",
           "kind": "theorem",
           "prereq_count": 1
@@ -4622,7 +4611,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_kolyvagin_descent",
+          "proof_label": "bsd-track-a-kolyvagin-descent",
           "node_id": "BSD.Thm_A_Kolyvagin_Descent.solution",
           "kind": "theorem",
           "prereq_count": 2
@@ -4634,7 +4623,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_kolyvagin_descent_bridge",
+          "proof_label": "bsd-track-a-kolyvagin-descent-bridge",
           "node_id": "BSD.TrackA.KolyvaginBridge.Thm_A_Kolyvagin_Descent_Bridge.solution",
           "kind": "theorem",
           "prereq_count": 1
@@ -4646,7 +4635,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_root",
+          "proof_label": "bsd-track-a-root",
           "node_id": "BSD.Thm_A_Root.solution",
           "kind": "theorem",
           "prereq_count": 2
@@ -4658,7 +4647,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_root_a_bridge",
+          "proof_label": "bsd-track-a-root-a-bridge",
           "node_id": "BSD.TrackA.RootAssemblyBridge.Thm_A_Root_A_Bridge.solution",
           "kind": "theorem",
           "prereq_count": 1
@@ -4670,7 +4659,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_root_assembly",
+          "proof_label": "bsd-track-a-root-assembly",
           "node_id": "BSD.TrackA.RootAssembly.Thm_A_Root_Assembly.solution",
           "kind": "theorem",
           "prereq_count": 1
@@ -4682,7 +4671,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_root_bridge",
+          "proof_label": "bsd-track-a-root-bridge",
           "node_id": "BSD.TrackA.RootBridge.Thm_A_Root_Bridge.solution",
           "kind": "theorem",
           "prereq_count": 1
@@ -4694,7 +4683,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b_gu22_eisenstein",
+          "proof_label": "bsd-track-b-gu22-eisenstein",
           "node_id": "BSD.Thm_B_GU22_Eisenstein.solution",
           "kind": "theorem",
           "prereq_count": 2
@@ -4706,7 +4695,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b_gu22_eisenstein_bridge",
+          "proof_label": "bsd-track-b-gu22-eisenstein-bridge",
           "node_id": "BSD.TrackB.GU22EisensteinBridge.Thm_B_GU22_Eisenstein_Bridge.solution",
           "kind": "theorem",
           "prereq_count": 1
@@ -4718,7 +4707,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b_port",
+          "proof_label": "bsd-track-b-port",
           "node_id": "BSD.TrackB.Thm_B_GU22_Kato.solution",
           "kind": "theorem",
           "prereq_count": 2
@@ -4730,7 +4719,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b_iwasawa_gu22",
+          "proof_label": "bsd-track-b-iwasawa-gu22",
           "node_id": "BSD.TrackB.Iwasawa.Thm_B_Iwasawa_GU22_Bridge.solution",
           "kind": "theorem",
           "prereq_count": 1
@@ -4742,7 +4731,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b_kato_divisibility",
+          "proof_label": "bsd-track-b-kato-divisibility",
           "node_id": "BSD.Thm_B_Kato_Divisibility.solution",
           "kind": "theorem",
           "prereq_count": 2
@@ -4754,7 +4743,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b_kato_divisibility_bridge",
+          "proof_label": "bsd-track-b-kato-divisibility-bridge",
           "node_id": "BSD.TrackB.KatoDivisibilityBridge.Thm_B_Kato_Divisibility_Bridge.solution",
           "kind": "theorem",
           "prereq_count": 1
@@ -4766,7 +4755,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b_root",
+          "proof_label": "bsd-track-b-root",
           "node_id": "BSD.Thm_B_Root.solution",
           "kind": "theorem",
           "prereq_count": 2
@@ -4778,7 +4767,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b_root_bridge",
+          "proof_label": "bsd-track-b-root-bridge",
           "node_id": "BSD.TrackB.RootBridge.Thm_B_Root_Bridge.solution",
           "kind": "theorem",
           "prereq_count": 1
@@ -4790,7 +4779,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b_su_cyclotomic_div",
+          "proof_label": "bsd-track-b-su-cyclotomic-div",
           "node_id": "BSD.Thm_B_SU_Cyclotomic_Div.solution",
           "kind": "theorem",
           "prereq_count": 2
@@ -4802,7 +4791,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b_su_cyclotomic_div_bridge",
+          "proof_label": "bsd-track-b-su-cyclotomic-div-bridge",
           "node_id": "BSD.TrackB.SUCyclotomicDivBridge.Thm_B_SU_Cyclotomic_Div_Bridge.solution",
           "kind": "theorem",
           "prereq_count": 1
@@ -4814,7 +4803,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b_su_twovar_div",
+          "proof_label": "bsd-track-b-su-twovar-div",
           "node_id": "BSD.Thm_B_SU_TwoVar_Div.solution",
           "kind": "theorem",
           "prereq_count": 2
@@ -4826,7 +4815,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b_su_twovar_div_bridge",
+          "proof_label": "bsd-track-b-su-twovar-div-bridge",
           "node_id": "BSD.TrackB.SUTwoVarDivBridge.Thm_B_SU_TwoVar_Div_Bridge.solution",
           "kind": "theorem",
           "prereq_count": 1
@@ -4834,26 +4823,11 @@
       ]
     },
     {
-<<<<<<< HEAD
-=======
-      "canonical_key": "thm_c_gu31_divisibility",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "bsd_track_c_gu31",
-          "node_id": "BSD.Thm_C_GU31_Divisibility.solution",
-          "kind": "theorem",
-          "prereq_count": 2
-        }
-      ]
-    },
-    {
->>>>>>> 308269d (Port BSD Track L0 bridge definitions, theorems, and manifests (#2, #3, #4))
       "canonical_key": "thm_c_gu31_divisibility_bound",
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_c_gu31_divisibility",
+          "proof_label": "bsd-track-c-gu31-divisibility",
           "node_id": "BSD.Thm_C_GU31_Divisibility_Bound.solution",
           "kind": "theorem",
           "prereq_count": 2
@@ -4865,7 +4839,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_c_gu31_divisibility_bridge",
+          "proof_label": "bsd-track-c-gu31-divisibility-bridge",
           "node_id": "BSD.TrackC.GU31DivisibilityBridge.Thm_C_GU31_Divisibility_Bridge.solution",
           "kind": "theorem",
           "prereq_count": 1
@@ -4877,7 +4851,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_c_gu31_div_root",
+          "proof_label": "bsd-track-c-gu31-div-root",
           "node_id": "BSD.TrackC.GU31DivRoot.Thm_C_GU31_Divisibility_Root.solution",
           "kind": "theorem",
           "prereq_count": 1
@@ -4889,7 +4863,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_c_gu31_families",
+          "proof_label": "bsd-track-c-gu31-families",
           "node_id": "BSD.Thm_C_GU31_Families.solution",
           "kind": "theorem",
           "prereq_count": 2
@@ -4901,7 +4875,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_c_gu31_families_bridge",
+          "proof_label": "bsd-track-c-gu31-families-bridge",
           "node_id": "BSD.TrackC.GU31FamiliesBridge.Thm_C_GU31_Families_Bridge.solution",
           "kind": "theorem",
           "prereq_count": 1
@@ -4913,7 +4887,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_c_klingen_const_term_bridge",
+          "proof_label": "bsd-track-c-klingen-const-term-bridge",
           "node_id": "BSD.TrackC.KlingenConstTermBridge.Thm_C_Klingen_ConstTerm_Bridge.solution",
           "kind": "theorem",
           "prereq_count": 1
@@ -4925,7 +4899,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_c_klingen_eisenstein",
+          "proof_label": "bsd-track-c-klingen-eisenstein",
           "node_id": "BSD.Thm_C_Klingen_Eisenstein.solution",
           "kind": "theorem",
           "prereq_count": 2
@@ -4937,7 +4911,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_c_klingen_eisenstein_bridge",
+          "proof_label": "bsd-track-c-klingen-eisenstein-bridge",
           "node_id": "BSD.TrackC.KlingenEisensteinBridge.Thm_C_Klingen_Eisenstein_Bridge.solution",
           "kind": "theorem",
           "prereq_count": 1
@@ -4949,7 +4923,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_c_klingen_gu31",
+          "proof_label": "bsd-track-c-klingen-gu31",
           "node_id": "BSD.TrackC.KlingenGU31.Thm_C_Klingen_GU31_Bridge.solution",
           "kind": "theorem",
           "prereq_count": 1
@@ -4961,7 +4935,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_c_root",
+          "proof_label": "bsd-track-c-root",
           "node_id": "BSD.Thm_C_Root.solution",
           "kind": "theorem",
           "prereq_count": 2
@@ -4973,7 +4947,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_c_root_bridge",
+          "proof_label": "bsd-track-c-root-bridge",
           "node_id": "BSD.Thm_C_Root_Bridge.solution",
           "kind": "theorem",
           "prereq_count": 2
@@ -4997,7 +4971,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_l0_cm",
+          "proof_label": "bsd-l0-cm",
           "node_id": "BSD.Thm_L0_CM_ConductorInclusion.solution",
           "kind": "theorem",
           "prereq_count": 1
@@ -5009,7 +4983,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_l0_cm_quadratic_bridge",
+          "proof_label": "bsd-l0-cm-quadratic-bridge",
           "node_id": "BSD.L0.CMQuadraticBridge.Thm_L0_CM_Quadratic_Bridge.solution",
           "kind": "theorem",
           "prereq_count": 1
@@ -5021,7 +4995,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_l0_elliptic_selmer",
+          "proof_label": "bsd-l0-elliptic-selmer",
           "node_id": "BSD.Thm_L0_Elliptic_Selmer.solution",
           "kind": "theorem",
           "prereq_count": 2
@@ -5033,7 +5007,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_l0_elliptic_selmer_bridge",
+          "proof_label": "bsd-l0-elliptic-selmer-bridge",
           "node_id": "BSD.L0.EllipticSelmerBridge.Thm_L0_Elliptic_Selmer_Bridge.solution",
           "kind": "theorem",
           "prereq_count": 1
@@ -5045,7 +5019,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_l0_modularity_galois",
+          "proof_label": "bsd-l0-modularity-galois",
           "node_id": "BSD.Thm_L0_Modularity_Galois.solution",
           "kind": "theorem",
           "prereq_count": 2
@@ -5057,8 +5031,8 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_l0_modularity_galois_bridge",
-          "node_id": "BSD.L0.ModularityGaloisBridge.Thm_L0_Modularity_Galois_Bridge.solution",
+          "proof_label": "bsd-l0-modularity-galois-bridge",
+          "node_id": "BSD.Foundation.ModularityGaloisBridge.Thm_L0_Modularity_Galois_Bridge.solution",
           "kind": "theorem",
           "prereq_count": 1
         }
@@ -5069,7 +5043,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_adelic_weil_siegel",
+          "proof_label": "rh-adelic-weil-siegel",
           "node_id": "RH.AdelicWeilSiegel.Thm_RH_Adelic_Weil_Siegel.solution",
           "kind": "theorem",
           "prereq_count": 1
@@ -5081,7 +5055,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_classfield_cohomology",
+          "proof_label": "rh-classfield-cohomology",
           "node_id": "RH.ClassFieldCohomology.Thm_RH_ClassField_Cohomology.solution",
           "kind": "theorem",
           "prereq_count": 1
@@ -5093,7 +5067,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_classfield_galois_padic",
+          "proof_label": "rh-classfield-galois-padic",
           "node_id": "RH.ClassFieldGaloisPadic.Thm_RH_ClassField_Galois_Padic.solution",
           "kind": "theorem",
           "prereq_count": 1
@@ -5105,7 +5079,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_lib_analytic_gl_general",
+          "proof_label": "rh-lib-analytic-gl-general",
           "node_id": "RH.LibAnalyticGLGeneral.Thm_RH_Lib_Analytic_GL_General.solution",
           "kind": "theorem",
           "prereq_count": 1
@@ -5117,7 +5091,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_lib_new_milestones",
+          "proof_label": "rh-lib-new-milestones",
           "node_id": "RH.LibNew.Thm_RH_LibNew_Milestones.solution",
           "kind": "theorem",
           "prereq_count": 5
@@ -5129,7 +5103,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_new_congruences",
+          "proof_label": "rh-new-congruences",
           "node_id": "RH.NewCongruences.Thm_RH_New_Congruences.solution",
           "kind": "theorem",
           "prereq_count": 1
@@ -5141,7 +5115,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_new_det_lift_deriv_red",
+          "proof_label": "rh-new-det-lift-deriv-red",
           "node_id": "RH.NewDetLiftDerivRed.Thm_RH_New_Det_Lift_Deriv_Red.solution",
           "kind": "theorem",
           "prereq_count": 1
@@ -5153,7 +5127,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_new_spanning_upperbound",
+          "proof_label": "rh-new-spanning-upperbound",
           "node_id": "RH.NewSpanningUpperBound.Thm_RH_New_Spanning_UpperBound.solution",
           "kind": "theorem",
           "prereq_count": 1
@@ -5165,7 +5139,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_shimura_cm_discrete",
+          "proof_label": "rh-shimura-cm-discrete",
           "node_id": "RH.ShimuraCMDiscrete.Thm_RH_Shimura_CM_Discrete.solution",
           "kind": "theorem",
           "prereq_count": 1
@@ -5177,8 +5151,20 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_shimura_siegel_weil",
+          "proof_label": "rh-shimura-siegel-weil",
           "node_id": "RH.ShimuraSiegelWeil.Thm_RH_Shimura_SiegelWeil.solution",
+          "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_rh_to_bsd_trace_alignment",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "rh-to-bsd-trace-alignment",
+          "node_id": "RHToBSD.TraceAlignment.Thm_RH_To_BSD_Trace_Alignment.solution",
           "kind": "theorem",
           "prereq_count": 1
         }
@@ -5189,7 +5175,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_statements",
+          "proof_label": "rh-statements",
           "node_id": "RH.Thm_RiemannZetaZerosOnLine.solution",
           "kind": "theorem",
           "prereq_count": 1
@@ -5201,13 +5187,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "AddMonoid.toAdd",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "AddMonoid.toAdd",
           "kind": "definition",
           "prereq_count": 2
@@ -5219,25 +5205,25 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "NonUnitalNonAssocSemiring.toAddCommMonoid",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Semiring.toAddCommMonoid",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "NonUnitalNonAssocSemiring.toAddCommMonoid",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Semiring.toAddCommMonoid",
           "kind": "definition",
           "prereq_count": 2
@@ -5249,13 +5235,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "AddGroupWithOne.toAddGroup",
           "kind": "definition",
           "prereq_count": 14
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "AddGroupWithOne.toAddGroup",
           "kind": "definition",
           "prereq_count": 14
@@ -5267,13 +5253,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Ring.toAddGroupWithOne",
           "kind": "definition",
           "prereq_count": 23
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Ring.toAddGroupWithOne",
           "kind": "definition",
           "prereq_count": 23
@@ -5285,37 +5271,37 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "AddCommMonoid.toAddMonoid",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "AddMonoidWithOne.toAddMonoid",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "SubNegMonoid.toAddMonoid",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "AddCommMonoid.toAddMonoid",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "AddMonoidWithOne.toAddMonoid",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "SubNegMonoid.toAddMonoid",
           "kind": "definition",
           "prereq_count": 2
@@ -5327,13 +5313,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "AddGroupWithOne.toAddMonoidWithOne",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "AddGroupWithOne.toAddMonoidWithOne",
           "kind": "definition",
           "prereq_count": 2
@@ -5345,13 +5331,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "NonUnitalNonAssocSemiring.toDistrib",
           "kind": "definition",
           "prereq_count": 9
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "NonUnitalNonAssocSemiring.toDistrib",
           "kind": "definition",
           "prereq_count": 9
@@ -5363,13 +5349,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Ring.toIntCast",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Ring.toIntCast",
           "kind": "definition",
           "prereq_count": 2
@@ -5381,25 +5367,25 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "DistribLattice.toLattice",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "LinearOrder.toLattice",
           "kind": "definition",
           "prereq_count": 15
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "DistribLattice.toLattice",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "LinearOrder.toLattice",
           "kind": "definition",
           "prereq_count": 15
@@ -5411,13 +5397,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Preorder.toLE",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Preorder.toLE",
           "kind": "definition",
           "prereq_count": 2
@@ -5429,13 +5415,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Preorder.toLT",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Preorder.toLT",
           "kind": "definition",
           "prereq_count": 2
@@ -5447,25 +5433,25 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "LinearOrder.toMax",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "SemilatticeSup.toMax",
           "kind": "definition",
           "prereq_count": 4
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "LinearOrder.toMax",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "SemilatticeSup.toMax",
           "kind": "definition",
           "prereq_count": 4
@@ -5477,25 +5463,25 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "LinearOrder.toMin",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "SemilatticeInf.toMin",
           "kind": "definition",
           "prereq_count": 4
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "LinearOrder.toMin",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "SemilatticeInf.toMin",
           "kind": "definition",
           "prereq_count": 4
@@ -5507,13 +5493,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Semiring.toMonoid",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Semiring.toMonoid",
           "kind": "definition",
           "prereq_count": 2
@@ -5525,37 +5511,37 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Distrib.toMul",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Monoid.toMul",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "NonUnitalNonAssocSemiring.toMul",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Distrib.toMul",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Monoid.toMul",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "NonUnitalNonAssocSemiring.toMul",
           "kind": "definition",
           "prereq_count": 2
@@ -5567,13 +5553,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "NonUnitalNonAssocSemiring.toMulZeroClass",
           "kind": "definition",
           "prereq_count": 9
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "NonUnitalNonAssocSemiring.toMulZeroClass",
           "kind": "definition",
           "prereq_count": 9
@@ -5585,25 +5571,25 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "AddMonoidWithOne.toNatCast",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Semiring.toNatCast",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "AddMonoidWithOne.toNatCast",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Semiring.toNatCast",
           "kind": "definition",
           "prereq_count": 2
@@ -5615,37 +5601,37 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "AddGroupWithOne.toNeg",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Ring.toNeg",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "SubNegMonoid.toNeg",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "AddGroupWithOne.toNeg",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Ring.toNeg",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "SubNegMonoid.toNeg",
           "kind": "definition",
           "prereq_count": 2
@@ -5657,13 +5643,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Semiring.toNonAssocSemiring",
           "kind": "definition",
           "prereq_count": 17
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Semiring.toNonAssocSemiring",
           "kind": "definition",
           "prereq_count": 17
@@ -5675,13 +5661,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "NonAssocSemiring.toNonUnitalNonAssocSemiring",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "NonAssocSemiring.toNonUnitalNonAssocSemiring",
           "kind": "definition",
           "prereq_count": 2
@@ -5693,13 +5679,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Zero.toOfNat0",
           "kind": "definition",
           "prereq_count": 4
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Zero.toOfNat0",
           "kind": "definition",
           "prereq_count": 4
@@ -5711,13 +5697,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "One.toOfNat1",
           "kind": "definition",
           "prereq_count": 4
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "One.toOfNat1",
           "kind": "definition",
           "prereq_count": 4
@@ -5729,13 +5715,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Monoid.toOne",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Monoid.toOne",
           "kind": "definition",
           "prereq_count": 2
@@ -5747,37 +5733,37 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "LinearOrder.toPartialOrder",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "SemilatticeInf.toPartialOrder",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "SemilatticeSup.toPartialOrder",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "LinearOrder.toPartialOrder",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "SemilatticeInf.toPartialOrder",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "SemilatticeSup.toPartialOrder",
           "kind": "definition",
           "prereq_count": 2
@@ -5789,13 +5775,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "PartialOrder.toPreorder",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "PartialOrder.toPreorder",
           "kind": "definition",
           "prereq_count": 2
@@ -5807,13 +5793,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Lattice.toSemilatticeInf",
           "kind": "definition",
           "prereq_count": 9
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Lattice.toSemilatticeInf",
           "kind": "definition",
           "prereq_count": 9
@@ -5825,13 +5811,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Lattice.toSemilatticeSup",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Lattice.toSemilatticeSup",
           "kind": "definition",
           "prereq_count": 2
@@ -5843,13 +5829,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Ring.toSemiring",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Ring.toSemiring",
           "kind": "definition",
           "prereq_count": 2
@@ -5861,13 +5847,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "ZSMul.toSMul",
           "kind": "definition",
           "prereq_count": 5
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "ZSMul.toSMul",
           "kind": "definition",
           "prereq_count": 5
@@ -5879,37 +5865,37 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "AddGroupWithOne.toSub",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Ring.toSub",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "SubNegMonoid.toSub",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "AddGroupWithOne.toSub",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Ring.toSub",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "SubNegMonoid.toSub",
           "kind": "definition",
           "prereq_count": 2
@@ -5921,13 +5907,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "AddGroup.toSubNegMonoid",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "AddGroup.toSubNegMonoid",
           "kind": "definition",
           "prereq_count": 2
@@ -5939,25 +5925,25 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "AddMonoid.toZero",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "MulZeroClass.toZero",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "AddMonoid.toZero",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "MulZeroClass.toZero",
           "kind": "definition",
           "prereq_count": 2
@@ -5969,25 +5955,25 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "AddGroupWithOne.toZSMul",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Ring.toZSMul",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "AddGroupWithOne.toZSMul",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Ring.toZSMul",
           "kind": "definition",
           "prereq_count": 2
@@ -5999,7 +5985,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_root_a_bridge",
+          "proof_label": "bsd-track-a-root-a-bridge",
           "node_id": "BSD.TrackA.RootAssemblyBridge.TrackAGZAndKolyvaginDatum",
           "kind": "inductive",
           "prereq_count": 0
@@ -6011,7 +5997,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_root_a_bridge",
+          "proof_label": "bsd-track-a-root-a-bridge",
           "node_id": "BSD.TrackA.RootAssemblyBridge.trackARankAndShaAssembly",
           "kind": "definition",
           "prereq_count": 1
@@ -6023,7 +6009,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_root_a_bridge",
+          "proof_label": "bsd-track-a-root-a-bridge",
           "node_id": "BSD.TrackA.RootAssemblyBridge.TrackARankAndShaBridge",
           "kind": "inductive",
           "prereq_count": 1
@@ -6035,7 +6021,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_root_bridge",
+          "proof_label": "bsd-track-a-root-bridge",
           "node_id": "BSD.TrackA.RootBridge.TrackARankOneDatum",
           "kind": "inductive",
           "prereq_count": 0
@@ -6047,7 +6033,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_root",
+          "proof_label": "bsd-track-a-root",
           "node_id": "BSD.TrackA.Root.TrackARankOneStatement",
           "kind": "definition",
           "prereq_count": 1
@@ -6059,7 +6045,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_root_assembly",
+          "proof_label": "bsd-track-a-root-assembly",
           "node_id": "BSD.TrackA.RootAssembly.trackARootAssemblyStatement",
           "kind": "definition",
           "prereq_count": 1
@@ -6071,7 +6057,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_root_bridge",
+          "proof_label": "bsd-track-a-root-bridge",
           "node_id": "BSD.TrackA.RootBridge.TrackARootDatum",
           "kind": "inductive",
           "prereq_count": 1
@@ -6083,7 +6069,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_a_root_bridge",
+          "proof_label": "bsd-track-a-root-bridge",
           "node_id": "BSD.TrackA.RootBridge.trackARootEquivalenceBridge",
           "kind": "definition",
           "prereq_count": 1
@@ -6095,7 +6081,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b_iwasawa_gu22",
+          "proof_label": "bsd-track-b-iwasawa-gu22",
           "node_id": "BSD.TrackB.Iwasawa.trackBMainConjectureBridge",
           "kind": "definition",
           "prereq_count": 1
@@ -6107,7 +6093,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b_root_bridge",
+          "proof_label": "bsd-track-b-root-bridge",
           "node_id": "BSD.TrackB.RootBridge.TrackBMainConjectureDatum",
           "kind": "inductive",
           "prereq_count": 0
@@ -6119,7 +6105,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b_root",
+          "proof_label": "bsd-track-b-root",
           "node_id": "BSD.TrackB.Root.TrackBMainConjectureStatement",
           "kind": "definition",
           "prereq_count": 1
@@ -6131,7 +6117,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b_root_bridge",
+          "proof_label": "bsd-track-b-root-bridge",
           "node_id": "BSD.TrackB.RootBridge.TrackBRootAssembly",
           "kind": "inductive",
           "prereq_count": 1
@@ -6143,7 +6129,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b_root_bridge",
+          "proof_label": "bsd-track-b-root-bridge",
           "node_id": "BSD.TrackB.RootBridge.trackBRootAssemblyBridge",
           "kind": "definition",
           "prereq_count": 1
@@ -6155,7 +6141,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_c_root",
+          "proof_label": "bsd-track-c-root",
           "node_id": "BSD.TrackC.Root.TrackCConverseBSDStatement",
           "kind": "definition",
           "prereq_count": 1
@@ -6179,7 +6165,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_c_klingen_gu31",
+          "proof_label": "bsd-track-c-klingen-gu31",
           "node_id": "BSD.TrackC.KlingenGU31.trackCKlingenBridge",
           "kind": "definition",
           "prereq_count": 1
@@ -6203,7 +6189,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_c_gu31_div_root",
+          "proof_label": "bsd-track-c-gu31-div-root",
           "node_id": "BSD.TrackC.GU31DivRoot.trackCRootCriterion",
           "kind": "definition",
           "prereq_count": 1
@@ -6227,7 +6213,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b_su_twovar_div_bridge",
+          "proof_label": "bsd-track-b-su-twovar-div-bridge",
           "node_id": "BSD.TrackB.SUTwoVarDivBridge.TwoVarCharacteristicBridge",
           "kind": "inductive",
           "prereq_count": 1
@@ -6239,7 +6225,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b_su_twovar_div",
+          "proof_label": "bsd-track-b-su-twovar-div",
           "node_id": "BSD.TrackB.SUTwoVarDiv.TwoVarDivData",
           "kind": "inductive",
           "prereq_count": 0
@@ -6251,7 +6237,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b",
+          "proof_label": "bsd-track-b",
           "node_id": "BSD.TrackB.SUTwoVarDiv.twoVarDivisibility",
           "kind": "theorem",
           "prereq_count": 1
@@ -6263,7 +6249,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b_su_twovar_div",
+          "proof_label": "bsd-track-b-su-twovar-div",
           "node_id": "BSD.TrackB.SUTwoVarDiv.TwoVarDivStatement",
           "kind": "definition",
           "prereq_count": 1
@@ -6275,7 +6261,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b_su_cyclotomic_div_bridge",
+          "proof_label": "bsd-track-b-su-cyclotomic-div-bridge",
           "node_id": "BSD.TrackB.SUCyclotomicDivBridge.TwoVariableDivisibilityDatum",
           "kind": "inductive",
           "prereq_count": 0
@@ -6287,7 +6273,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b_su_twovar_div_bridge",
+          "proof_label": "bsd-track-b-su-twovar-div-bridge",
           "node_id": "BSD.TrackB.SUTwoVarDivBridge.twoVarIdealDividesBridge",
           "kind": "definition",
           "prereq_count": 1
@@ -6299,7 +6285,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b_su_twovar_div_bridge",
+          "proof_label": "bsd-track-b-su-twovar-div-bridge",
           "node_id": "BSD.TrackB.SUTwoVarDivBridge.TwoVarIwasawaAlgebraDatum",
           "kind": "inductive",
           "prereq_count": 0
@@ -6311,7 +6297,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "bsd_track_b_su_cyclotomic_div_bridge",
+          "proof_label": "bsd-track-b-su-cyclotomic-div-bridge",
           "node_id": "BSD.TrackB.SUCyclotomicDivBridge.twoVarToCyclotomicDivisibility",
           "kind": "definition",
           "prereq_count": 1
@@ -6323,13 +6309,13 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "PUnit.unit",
           "kind": "constructor",
           "prereq_count": 1
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "PUnit.unit",
           "kind": "constructor",
           "prereq_count": 1
@@ -6341,7 +6327,7 @@
       "proof_count": 1,
       "nodes": [
         {
-          "proof_label": "rh_adelic_weil_siegel",
+          "proof_label": "rh-adelic-weil-siegel",
           "node_id": "RH.AdelicWeilSiegel.WeilOscillatorData",
           "kind": "inductive",
           "prereq_count": 0
@@ -6353,37 +6339,37 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Nat.zero",
           "kind": "constructor",
           "prereq_count": 1
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Zero",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Zero.zero",
           "kind": "definition",
           "prereq_count": 1
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Nat.zero",
           "kind": "constructor",
           "prereq_count": 1
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Zero",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Zero.zero",
           "kind": "definition",
           "prereq_count": 1
@@ -6395,25 +6381,25 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "NonUnitalNonAssocSemiring.zero_mul",
           "kind": "theorem",
           "prereq_count": 10
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Semiring.zero_mul",
           "kind": "theorem",
           "prereq_count": 11
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "NonUnitalNonAssocSemiring.zero_mul",
           "kind": "theorem",
           "prereq_count": 10
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Semiring.zero_mul",
           "kind": "theorem",
           "prereq_count": 11
@@ -6425,25 +6411,25 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "ZSMul",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "ZSMul.zsmul",
           "kind": "definition",
           "prereq_count": 2
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "ZSMul",
           "kind": "inductive",
           "prereq_count": 0
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "ZSMul.zsmul",
           "kind": "definition",
           "prereq_count": 2
@@ -6455,25 +6441,25 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "AddGroupWithOne.zsmul_neg'",
           "kind": "theorem",
           "prereq_count": 14
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Ring.zsmul_neg'",
           "kind": "theorem",
           "prereq_count": 14
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "AddGroupWithOne.zsmul_neg'",
           "kind": "theorem",
           "prereq_count": 14
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Ring.zsmul_neg'",
           "kind": "theorem",
           "prereq_count": 14
@@ -6485,25 +6471,25 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "AddGroupWithOne.zsmul_succ'",
           "kind": "theorem",
           "prereq_count": 16
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Ring.zsmul_succ'",
           "kind": "theorem",
           "prereq_count": 17
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "AddGroupWithOne.zsmul_succ'",
           "kind": "theorem",
           "prereq_count": 16
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Ring.zsmul_succ'",
           "kind": "theorem",
           "prereq_count": 17
@@ -6515,25 +6501,25 @@
       "proof_count": 2,
       "nodes": [
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "AddGroupWithOne.zsmul_zero'",
           "kind": "theorem",
           "prereq_count": 13
         },
         {
-          "proof_label": "rh_isotropic_splitting",
+          "proof_label": "rh-isotropic-splitting",
           "node_id": "Ring.zsmul_zero'",
           "kind": "theorem",
           "prereq_count": 14
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "AddGroupWithOne.zsmul_zero'",
           "kind": "theorem",
           "prereq_count": 13
         },
         {
-          "proof_label": "rh_label_characters",
+          "proof_label": "rh-label-characters",
           "node_id": "Ring.zsmul_zero'",
           "kind": "theorem",
           "prereq_count": 14

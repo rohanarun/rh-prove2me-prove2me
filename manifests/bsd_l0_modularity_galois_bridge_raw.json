@@ -1,41 +1,41 @@
 {
   "moduleCount": 2,
   "directImports": [
-    "BSD.L0.ModularityGaloisBridge.Defs",
-    "BSD.L0.ModularityGaloisBridge.Thm"
+    "BSD.Foundation.ModularityGaloisBridge.Defs",
+    "BSD.Foundation.ModularityGaloisBridge.Thm"
   ],
   "declarations": [
     {
-      "name": "BSD.L0.ModularityGaloisBridge.ModularityGaloisDatum",
+      "name": "BSD.Foundation.ModularityGaloisBridge.ModularGaloisDatum",
       "kind": "inductive",
       "typeConstants": [],
       "valueConstants": []
     },
     {
-      "name": "BSD.L0.ModularityGaloisBridge.ModularityGaloisBridge",
+      "name": "BSD.Foundation.ModularityGaloisBridge.SelmerModularityBridge",
       "kind": "inductive",
       "typeConstants": [
-        "BSD.L0.ModularityGaloisBridge.ModularityGaloisDatum"
+        "BSD.Foundation.ModularityGaloisBridge.ModularGaloisDatum"
       ],
       "valueConstants": [
-        "BSD.L0.ModularityGaloisBridge.ModularityGaloisDatum"
+        "BSD.Foundation.ModularityGaloisBridge.ModularGaloisDatum"
       ]
     },
     {
-      "name": "BSD.L0.ModularityGaloisBridge.modularityGaloisBridge",
+      "name": "BSD.Foundation.ModularityGaloisBridge.modularGaloisSelmerBridge",
       "kind": "definition",
       "typeConstants": [
-        "BSD.L0.ModularityGaloisBridge.ModularityGaloisBridge"
+        "BSD.Foundation.ModularityGaloisBridge.SelmerModularityBridge"
       ],
       "valueConstants": [
-        "BSD.L0.ModularityGaloisBridge.ModularityGaloisBridge"
+        "BSD.Foundation.ModularityGaloisBridge.SelmerModularityBridge"
       ]
     },
     {
-      "name": "BSD.L0.ModularityGaloisBridge.Thm_L0_Modularity_Galois_Bridge.solution",
+      "name": "BSD.Foundation.ModularityGaloisBridge.Thm_L0_Modularity_Galois_Bridge.solution",
       "kind": "theorem",
       "typeConstants": [
-        "BSD.L0.ModularityGaloisBridge.modularityGaloisBridge"
+        "BSD.Foundation.ModularityGaloisBridge.modularGaloisSelmerBridge"
       ],
       "valueConstants": []
     }
