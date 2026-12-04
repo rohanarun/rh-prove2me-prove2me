@@ -1,11 +1,8 @@
 {
   "proofs": [
     {
-      "proof_label": "rh-statements",
+      "proof_label": "bsd-anticyclotomic-iwasawa-bridge",
       "targets": [
-<<<<<<< HEAD
-        "RH.Thm_RiemannZetaZerosOnLine.solution"
-=======
         "BSD.AnticyclotomicIwasawaBridge.Thm_BSD_Anticyclotomic_Iwasawa_Bridge.solution"
       ],
       "missing_targets": [],
@@ -47,475 +44,9 @@
       "proof_label": "bsd-l0-cm",
       "targets": [
         "BSD.Thm_L0_CM_ConductorInclusion.solution"
->>>>>>> 710722c (Port BSD Kolyvagin Euler system bridge and update manifests)
       ],
       "missing_targets": [],
       "milestone_count": 2
-    },
-    {
-      "proof_label": "rh-isotropic-splitting",
-      "targets": [
-        "monovaryOn_iff_forall_mul_nonneg"
-      ],
-      "missing_targets": [],
-      "milestone_count": 207
-    },
-    {
-      "proof_label": "rh-label-characters",
-      "targets": [
-        "monovaryOn_iff_forall_mul_nonneg"
-      ],
-      "missing_targets": [],
-      "milestone_count": 207
-    },
-    {
-      "proof_label": "bsd-l0-cm",
-      "targets": [
-        "BSD.Thm_L0_CM_ConductorInclusion.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 2
-    },
-    {
-      "proof_label": "bsd-l0-foundation",
-      "targets": [
-        "BSD.L0.TargetInterface.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 3
-    },
-    {
-      "proof_label": "bsd-track-a",
-      "targets": [
-        "BSD.TrackA.Root.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 5
-    },
-    {
-      "proof_label": "bsd-track-b",
-      "targets": [
-        "BSD.TrackB.Root.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 5
-    },
-    {
-      "proof_label": "bsd-track-c",
-      "targets": [
-        "BSD.TrackC.Root.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "bsd-track-c-gu31",
-      "targets": [
-        "BSD.Thm_C_GU31_Divisibility.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "bsd-track-a-port",
-      "targets": [
-        "BSD.TrackA.Thm_A_GZ_Kolyvagin.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "bsd-track-b-port",
-      "targets": [
-        "BSD.TrackB.Thm_B_GU22_Kato.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "rh-dirichlet-l",
-      "targets": [
-        "RH.Thm_DirichletLZerosOnLine.dirichletL_nonvanishing_right_of_half",
-        "RH.Thm_DirichletLZerosOnLine.dirichletL_zeros_on_line"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "rh-lib-new-milestones",
-      "targets": [
-        "RH.LibNew.Thm_RH_LibNew_Milestones.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 11
-    },
-    {
-      "proof_label": "bsd-track-a-gz-kolyvagin",
-      "targets": [
-        "BSD.TrackA.GZ.Thm_A_GZ_Kolyvagin_Bound.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "rh-classfield-cohomology",
-      "targets": [
-        "RH.ClassFieldCohomology.Thm_RH_ClassField_Cohomology.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "bsd-track-b-iwasawa-gu22",
-      "targets": [
-        "BSD.TrackB.Iwasawa.Thm_B_Iwasawa_GU22_Bridge.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "rh-shimura-siegel-weil",
-      "targets": [
-        "RH.ShimuraSiegelWeil.Thm_RH_Shimura_SiegelWeil.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "bsd-track-c-klingen-gu31",
-      "targets": [
-        "BSD.TrackC.KlingenGU31.Thm_C_Klingen_GU31_Bridge.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "rh-adelic-weil-siegel",
-      "targets": [
-        "RH.AdelicWeilSiegel.Thm_RH_Adelic_Weil_Siegel.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "rh-classfield-galois-padic",
-      "targets": [
-        "RH.ClassFieldGaloisPadic.Thm_RH_ClassField_Galois_Padic.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "rh-shimura-cm-discrete",
-      "targets": [
-        "RH.ShimuraCMDiscrete.Thm_RH_Shimura_CM_Discrete.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "rh-lib-analytic-gl-general",
-      "targets": [
-        "RH.LibAnalyticGLGeneral.Thm_RH_Lib_Analytic_GL_General.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "rh-new-congruences",
-      "targets": [
-        "RH.NewCongruences.Thm_RH_New_Congruences.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "rh-new-spanning-upperbound",
-      "targets": [
-        "RH.NewSpanningUpperBound.Thm_RH_New_Spanning_UpperBound.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "rh-new-det-lift-deriv-red",
-      "targets": [
-        "RH.NewDetLiftDerivRed.Thm_RH_New_Det_Lift_Deriv_Red.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "bsd-track-c-gu31-div-root",
-      "targets": [
-        "BSD.TrackC.GU31DivRoot.Thm_C_GU31_Divisibility_Root.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "bsd-track-a-root-bridge",
-      "targets": [
-        "BSD.TrackA.RootBridge.Thm_A_Root_Bridge.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "bsd-l0-elliptic-selmer",
-      "targets": [
-        "BSD.Thm_L0_Elliptic_Selmer.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 3
-    },
-    {
-      "proof_label": "bsd-l0-modularity-galois",
-      "targets": [
-        "BSD.Thm_L0_Modularity_Galois.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 3
-    },
-    {
-      "proof_label": "bsd-track-a-heegner-points",
-      "targets": [
-        "BSD.Thm_A_Heegner_Points.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 3
-    },
-    {
-      "proof_label": "bsd-track-a-derived-l-value",
-      "targets": [
-        "BSD.Thm_A_Derived_L_Value.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 3
-    },
-    {
-      "proof_label": "bsd-track-a-gz-height",
-      "targets": [
-        "BSD.Thm_A_GZ_Height.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 3
-    },
-    {
-      "proof_label": "bsd-track-a-kolyvagin-descent",
-      "targets": [
-        "BSD.Thm_A_Kolyvagin_Descent.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 3
-    },
-    {
-      "proof_label": "bsd-track-a-root",
-      "targets": [
-        "BSD.Thm_A_Root.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 3
-    },
-    {
-      "proof_label": "bsd-track-b-gu22-eisenstein",
-      "targets": [
-        "BSD.Thm_B_GU22_Eisenstein.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 3
-    },
-    {
-      "proof_label": "bsd-track-b-su-twovar-div",
-      "targets": [
-        "BSD.Thm_B_SU_TwoVar_Div.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 3
-    },
-    {
-      "proof_label": "bsd-track-b-su-cyclotomic-div",
-      "targets": [
-        "BSD.Thm_B_SU_Cyclotomic_Div.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 3
-    },
-    {
-      "proof_label": "bsd-track-b-kato-divisibility",
-      "targets": [
-        "BSD.Thm_B_Kato_Divisibility.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 3
-    },
-    {
-      "proof_label": "bsd-track-b-root",
-      "targets": [
-        "BSD.Thm_B_Root.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 3
-    },
-    {
-      "proof_label": "bsd-track-c-gu31-families",
-      "targets": [
-        "BSD.Thm_C_GU31_Families.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 3
-    },
-    {
-      "proof_label": "bsd-track-c-klingen-eisenstein",
-      "targets": [
-        "BSD.Thm_C_Klingen_Eisenstein.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 3
-    },
-    {
-      "proof_label": "bsd-track-c-gu31-divisibility",
-      "targets": [
-        "BSD.Thm_C_GU31_Divisibility_Bound.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 3
-    },
-    {
-      "proof_label": "bsd-track-c-root",
-      "targets": [
-        "BSD.Thm_C_Root.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 3
-    },
-    {
-      "proof_label": "bsd-track-a-heegner-points-bridge",
-      "targets": [
-        "BSD.TrackA.HeegnerBridge.Thm_A_Heegner_Points_Bridge.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "bsd-track-a-derived-l-value-bridge",
-      "targets": [
-        "BSD.TrackA.DerivedLValueBridge.Thm_A_Derived_L_Value_Bridge.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "bsd-track-a-kolyvagin-descent-bridge",
-      "targets": [
-        "BSD.TrackA.KolyvaginBridge.Thm_A_Kolyvagin_Descent_Bridge.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "bsd-track-b-gu22-eisenstein-bridge",
-      "targets": [
-        "BSD.TrackB.GU22EisensteinBridge.Thm_B_GU22_Eisenstein_Bridge.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "bsd-track-b-su-cyclotomic-div-bridge",
-      "targets": [
-        "BSD.TrackB.SUCyclotomicDivBridge.Thm_B_SU_Cyclotomic_Div_Bridge.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "bsd-track-b-su-twovar-div-bridge",
-      "targets": [
-        "BSD.TrackB.SUTwoVarDivBridge.Thm_B_SU_TwoVar_Div_Bridge.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "bsd-track-b-kato-divisibility-bridge",
-      "targets": [
-        "BSD.TrackB.KatoDivisibilityBridge.Thm_B_Kato_Divisibility_Bridge.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "bsd-track-b-root-bridge",
-      "targets": [
-        "BSD.TrackB.RootBridge.Thm_B_Root_Bridge.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "bsd-track-c-gu31-families-bridge",
-      "targets": [
-        "BSD.TrackC.GU31FamiliesBridge.Thm_C_GU31_Families_Bridge.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "bsd-track-c-root-bridge",
-      "targets": [
-        "BSD.Thm_C_Root_Bridge.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 3
-    },
-    {
-      "proof_label": "bsd-track-c-klingen-eisenstein-bridge",
-      "targets": [
-        "BSD.TrackC.KlingenEisensteinBridge.Thm_C_Klingen_Eisenstein_Bridge.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "bsd-track-a-gz-height-bridge",
-      "targets": [
-        "BSD.TrackA.GZHeightBridge.Thm_A_GZ_Height_Bridge.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "bsd-track-a-root-assembly",
-      "targets": [
-        "BSD.TrackA.RootAssembly.Thm_A_Root_Assembly.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "bsd-track-c-gu31-divisibility-bridge",
-      "targets": [
-        "BSD.TrackC.GU31DivisibilityBridge.Thm_C_GU31_Divisibility_Bridge.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "bsd-track-a-root-a-bridge",
-      "targets": [
-        "BSD.TrackA.RootAssemblyBridge.Thm_A_Root_A_Bridge.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "bsd-track-c-klingen-const-term-bridge",
-      "targets": [
-        "BSD.TrackC.KlingenConstTermBridge.Thm_C_Klingen_ConstTerm_Bridge.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
     },
     {
       "proof_label": "bsd-l0-cm-quadratic-bridge",
@@ -534,6 +65,22 @@
       "milestone_count": 4
     },
     {
+      "proof_label": "bsd-l0-elliptic-selmer",
+      "targets": [
+        "BSD.Thm_L0_Elliptic_Selmer.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
+    },
+    {
+      "proof_label": "bsd-l0-foundation",
+      "targets": [
+        "BSD.L0.TargetInterface.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
+    },
+    {
       "proof_label": "bsd-l0-modularity-galois-bridge",
       "targets": [
         "BSD.Foundation.ModularityGaloisBridge.Thm_L0_Modularity_Galois_Bridge.solution"
@@ -542,89 +89,17 @@
       "milestone_count": 4
     },
     {
-      "proof_label": "rh-to-bsd-trace-alignment",
+      "proof_label": "bsd-l0-modularity-galois",
       "targets": [
-        "RHToBSD.TraceAlignment.Thm_RH_To_BSD_Trace_Alignment.solution"
+        "BSD.Thm_L0_Modularity_Galois.solution"
       ],
       "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "bsd-converse-selmer-bridge",
-      "targets": [
-        "BSD.ConverseSelmerBridge.Thm_BSD_Converse_Selmer_Bridge.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "bsd-tamagawa-period-bridge",
-      "targets": [
-        "BSD.TamagawaPeriodBridge.Thm_BSD_Tamagawa_Period_Bridge.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "bsd-track-c-gu31-hecke-shimura-bridge",
-      "targets": [
-        "BSD.TrackC.GU31HeckeShimuraBridge.Thm_C_GU31_HeckeShimura_Bridge.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "bsd-track-c-root-c-bridge",
-      "targets": [
-        "BSD.TrackC.RootCBridge.Thm_C_Root_C_Bridge.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "bsd-regulator-cassels-tate-bridge",
-      "targets": [
-        "BSD.RegulatorCasselsTateBridge.Thm_BSD_Regulator_Cassels_Tate_Bridge.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
+      "milestone_count": 3
     },
     {
       "proof_label": "bsd-local-global-root-number-bridge",
       "targets": [
         "BSD.LocalGlobalRootNumberBridge.Thm_BSD_Local_Global_Root_Number_Bridge.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "bsd-beilinson-kato-iwasawa-bridge",
-      "targets": [
-        "BSD.BeilinsonKatoIwasawaBridge.Thm_BSD_Beilinson_Kato_Iwasawa_Bridge.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "bsd-anticyclotomic-iwasawa-bridge",
-      "targets": [
-        "BSD.AnticyclotomicIwasawaBridge.Thm_BSD_Anticyclotomic_Iwasawa_Bridge.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "bsd-padic-mtt-bridge",
-      "targets": [
-        "BSD.PadicMTTBridge.Thm_BSD_Padic_MTT_Bridge.solution"
-      ],
-      "missing_targets": [],
-      "milestone_count": 4
-    },
-    {
-      "proof_label": "bsd-torsion-isogeny-bridge",
-      "targets": [
-        "BSD.TorsionIsogenyBridge.Thm_BSD_Torsion_Isogeny_Bridge.solution"
       ],
       "missing_targets": [],
       "milestone_count": 4
@@ -638,9 +113,9 @@
       "milestone_count": 4
     },
     {
-      "proof_label": "bsd-frobenius-trace-bridge",
+      "proof_label": "bsd-padic-mtt-bridge",
       "targets": [
-        "BSD.FrobeniusTraceBridge.Thm_BSD_Frobenius_Trace_Bridge.solution"
+        "BSD.PadicMTTBridge.Thm_BSD_Padic_MTT_Bridge.solution"
       ],
       "missing_targets": [],
       "milestone_count": 4
@@ -654,19 +129,496 @@
       "milestone_count": 4
     },
     {
+      "proof_label": "bsd-regulator-cassels-tate-bridge",
+      "targets": [
+        "BSD.RegulatorCasselsTateBridge.Thm_BSD_Regulator_Cassels_Tate_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "bsd-tamagawa-period-bridge",
+      "targets": [
+        "BSD.TamagawaPeriodBridge.Thm_BSD_Tamagawa_Period_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "bsd-torsion-isogeny-bridge",
+      "targets": [
+        "BSD.TorsionIsogenyBridge.Thm_BSD_Torsion_Isogeny_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "bsd-track-a-derived-l-value-bridge",
+      "targets": [
+        "BSD.TrackA.DerivedLValueBridge.Thm_A_Derived_L_Value_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "bsd-track-a-derived-l-value",
+      "targets": [
+        "BSD.Thm_A_Derived_L_Value.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
+    },
+    {
+      "proof_label": "bsd-track-a-gz-height-bridge",
+      "targets": [
+        "BSD.TrackA.GZHeightBridge.Thm_A_GZ_Height_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "bsd-track-a-gz-height",
+      "targets": [
+        "BSD.Thm_A_GZ_Height.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
+    },
+    {
+      "proof_label": "bsd-track-a-gz-kolyvagin",
+      "targets": [
+        "BSD.TrackA.GZ.Thm_A_GZ_Kolyvagin_Bound.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "bsd-track-a-heegner-points-bridge",
+      "targets": [
+        "BSD.TrackA.HeegnerBridge.Thm_A_Heegner_Points_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "bsd-track-a-heegner-points",
+      "targets": [
+        "BSD.Thm_A_Heegner_Points.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
+    },
+    {
+      "proof_label": "bsd-track-a-kolyvagin-descent-bridge",
+      "targets": [
+        "BSD.TrackA.KolyvaginBridge.Thm_A_Kolyvagin_Descent_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "bsd-track-a-kolyvagin-descent",
+      "targets": [
+        "BSD.Thm_A_Kolyvagin_Descent.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
+    },
+    {
+      "proof_label": "bsd-track-a-port",
+      "targets": [
+        "BSD.TrackA.Thm_A_GZ_Kolyvagin.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "bsd-track-a",
+      "targets": [
+        "BSD.TrackA.Root.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 5
+    },
+    {
+      "proof_label": "bsd-track-a-root-a-bridge",
+      "targets": [
+        "BSD.TrackA.RootAssemblyBridge.Thm_A_Root_A_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "bsd-track-a-root-assembly",
+      "targets": [
+        "BSD.TrackA.RootAssembly.Thm_A_Root_Assembly.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "bsd-track-a-root-bridge",
+      "targets": [
+        "BSD.TrackA.RootBridge.Thm_A_Root_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "bsd-track-a-root",
+      "targets": [
+        "BSD.Thm_A_Root.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
+    },
+    {
+      "proof_label": "bsd-track-b-gu22-eisenstein-bridge",
+      "targets": [
+        "BSD.TrackB.GU22EisensteinBridge.Thm_B_GU22_Eisenstein_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "bsd-track-b-gu22-eisenstein",
+      "targets": [
+        "BSD.Thm_B_GU22_Eisenstein.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
+    },
+    {
+      "proof_label": "bsd-track-b-iwasawa-gu22",
+      "targets": [
+        "BSD.TrackB.Iwasawa.Thm_B_Iwasawa_GU22_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "bsd-track-b-kato-divisibility-bridge",
+      "targets": [
+        "BSD.TrackB.KatoDivisibilityBridge.Thm_B_Kato_Divisibility_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "bsd-track-b-kato-divisibility",
+      "targets": [
+        "BSD.Thm_B_Kato_Divisibility.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
+    },
+    {
+      "proof_label": "bsd-track-b-port",
+      "targets": [
+        "BSD.TrackB.Thm_B_GU22_Kato.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "bsd-track-b",
+      "targets": [
+        "BSD.TrackB.Root.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 5
+    },
+    {
+      "proof_label": "bsd-track-b-root-bridge",
+      "targets": [
+        "BSD.TrackB.RootBridge.Thm_B_Root_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "bsd-track-b-root",
+      "targets": [
+        "BSD.Thm_B_Root.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
+    },
+    {
+      "proof_label": "bsd-track-b-su-cyclotomic-div-bridge",
+      "targets": [
+        "BSD.TrackB.SUCyclotomicDivBridge.Thm_B_SU_Cyclotomic_Div_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "bsd-track-b-su-cyclotomic-div",
+      "targets": [
+        "BSD.Thm_B_SU_Cyclotomic_Div.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
+    },
+    {
+      "proof_label": "bsd-track-b-su-twovar-div-bridge",
+      "targets": [
+        "BSD.TrackB.SUTwoVarDivBridge.Thm_B_SU_TwoVar_Div_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "bsd-track-b-su-twovar-div",
+      "targets": [
+        "BSD.Thm_B_SU_TwoVar_Div.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
+    },
+    {
+      "proof_label": "bsd-track-c-gu31-div-root",
+      "targets": [
+        "BSD.TrackC.GU31DivRoot.Thm_C_GU31_Divisibility_Root.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "bsd-track-c-gu31-divisibility-bridge",
+      "targets": [
+        "BSD.TrackC.GU31DivisibilityBridge.Thm_C_GU31_Divisibility_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "bsd-track-c-gu31-divisibility",
+      "targets": [
+        "BSD.Thm_C_GU31_Divisibility_Bound.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
+    },
+    {
+      "proof_label": "bsd-track-c-gu31-families-bridge",
+      "targets": [
+        "BSD.TrackC.GU31FamiliesBridge.Thm_C_GU31_Families_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "bsd-track-c-gu31-families",
+      "targets": [
+        "BSD.Thm_C_GU31_Families.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
+    },
+    {
+      "proof_label": "bsd-track-c-gu31-hecke-shimura-bridge",
+      "targets": [
+        "BSD.TrackC.GU31HeckeShimuraBridge.Thm_C_GU31_HeckeShimura_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "bsd-track-c-klingen-const-term-bridge",
+      "targets": [
+        "BSD.TrackC.KlingenConstTermBridge.Thm_C_Klingen_ConstTerm_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "bsd-track-c-klingen-eisenstein-bridge",
+      "targets": [
+        "BSD.TrackC.KlingenEisensteinBridge.Thm_C_Klingen_Eisenstein_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "bsd-track-c-klingen-eisenstein",
+      "targets": [
+        "BSD.Thm_C_Klingen_Eisenstein.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
+    },
+    {
+      "proof_label": "bsd-track-c-klingen-gu31",
+      "targets": [
+        "BSD.TrackC.KlingenGU31.Thm_C_Klingen_GU31_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "bsd-track-c",
+      "targets": [
+        "BSD.TrackC.Root.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "bsd-track-c-root-bridge",
+      "targets": [
+        "BSD.Thm_C_Root_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
+    },
+    {
+      "proof_label": "bsd-track-c-root-c-bridge",
+      "targets": [
+        "BSD.TrackC.RootCBridge.Thm_C_Root_C_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "bsd-track-c-root",
+      "targets": [
+        "BSD.Thm_C_Root.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 3
+    },
+    {
       "proof_label": "bsd-weil-functional-equation-bridge",
       "targets": [
         "BSD.WeilFunctionalEquationBridge.Thm_BSD_Weil_Functional_Equation_Bridge.solution"
       ],
       "missing_targets": [],
       "milestone_count": 4
+    },
+    {
+      "proof_label": "rh-adelic-weil-siegel",
+      "targets": [
+        "RH.AdelicWeilSiegel.Thm_RH_Adelic_Weil_Siegel.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "rh-classfield-cohomology",
+      "targets": [
+        "RH.ClassFieldCohomology.Thm_RH_ClassField_Cohomology.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "rh-classfield-galois-padic",
+      "targets": [
+        "RH.ClassFieldGaloisPadic.Thm_RH_ClassField_Galois_Padic.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "rh-dirichlet-l",
+      "targets": [
+        "RH.Thm_DirichletLZerosOnLine.dirichletL_nonvanishing_right_of_half",
+        "RH.Thm_DirichletLZerosOnLine.dirichletL_zeros_on_line"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "rh-isotropic-splitting",
+      "targets": [
+        "monovaryOn_iff_forall_mul_nonneg"
+      ],
+      "missing_targets": [],
+      "milestone_count": 207
+    },
+    {
+      "proof_label": "rh-label-characters",
+      "targets": [
+        "monovaryOn_iff_forall_mul_nonneg"
+      ],
+      "missing_targets": [],
+      "milestone_count": 207
+    },
+    {
+      "proof_label": "rh-lib-analytic-gl-general",
+      "targets": [
+        "RH.LibAnalyticGLGeneral.Thm_RH_Lib_Analytic_GL_General.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "rh-lib-new-milestones",
+      "targets": [
+        "RH.LibNew.Thm_RH_LibNew_Milestones.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 11
+    },
+    {
+      "proof_label": "rh-new-congruences",
+      "targets": [
+        "RH.NewCongruences.Thm_RH_New_Congruences.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "rh-new-det-lift-deriv-red",
+      "targets": [
+        "RH.NewDetLiftDerivRed.Thm_RH_New_Det_Lift_Deriv_Red.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "rh-new-spanning-upperbound",
+      "targets": [
+        "RH.NewSpanningUpperBound.Thm_RH_New_Spanning_UpperBound.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "rh-shimura-cm-discrete",
+      "targets": [
+        "RH.ShimuraCMDiscrete.Thm_RH_Shimura_CM_Discrete.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "rh-shimura-siegel-weil",
+      "targets": [
+        "RH.ShimuraSiegelWeil.Thm_RH_Shimura_SiegelWeil.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
+      "proof_label": "rh-statements",
+      "targets": [
+        "RH.Thm_RiemannZetaZerosOnLine.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 2
+    },
+    {
+      "proof_label": "rh-to-bsd-trace-alignment",
+      "targets": [
+        "RHToBSD.TraceAlignment.Thm_RH_To_BSD_Trace_Alignment.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
     }
   ],
-<<<<<<< HEAD
-  "aligned_group_count": 414,
-=======
   "aligned_group_count": 413,
->>>>>>> 710722c (Port BSD Kolyvagin Euler system bridge and update manifests)
   "aligned_groups": [
     {
       "canonical_key": "add",
@@ -1917,18 +1869,6 @@
       ]
     },
     {
-      "canonical_key": "gu31divisibilitystatement",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "bsd-track-c-gu31",
-          "node_id": "BSD.TrackC.GU31DivisibilityStatement",
-          "kind": "definition",
-          "prereq_count": 1
-        }
-      ]
-    },
-    {
       "canonical_key": "gu31familybridge",
       "proof_count": 1,
       "nodes": [
@@ -1937,18 +1877,6 @@
           "node_id": "BSD.TrackC.GU31FamiliesBridge.GU31FamilyBridge",
           "kind": "inductive",
           "prereq_count": 1
-        }
-      ]
-    },
-    {
-      "canonical_key": "gu31familydata",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "bsd-track-c-gu31",
-          "node_id": "BSD.TrackC.GU31FamilyData",
-          "kind": "inductive",
-          "prereq_count": 0
         }
       ]
     },
@@ -2933,18 +2861,6 @@
           "node_id": "BSD.TrackC.KlingenConstTermBridge.KlingenConstTermDatum",
           "kind": "inductive",
           "prereq_count": 0
-        }
-      ]
-    },
-    {
-      "canonical_key": "klingeneisensteindata",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "bsd-track-c-gu31",
-          "node_id": "BSD.TrackC.KlingenEisensteinData",
-          "kind": "inductive",
-          "prereq_count": 1
         }
       ]
     },
@@ -5633,18 +5549,6 @@
           "node_id": "BSD.WeilFunctionalEquationBridge.Thm_BSD_Weil_Functional_Equation_Bridge.solution",
           "kind": "theorem",
           "prereq_count": 1
-        }
-      ]
-    },
-    {
-      "canonical_key": "thm_c_gu31_divisibility",
-      "proof_count": 1,
-      "nodes": [
-        {
-          "proof_label": "bsd-track-c-gu31",
-          "node_id": "BSD.Thm_C_GU31_Divisibility.solution",
-          "kind": "theorem",
-          "prereq_count": 2
         }
       ]
     },
