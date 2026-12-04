@@ -1,0 +1,43 @@
+{
+  "targets": [
+    "BSD.NekovarParityBridge.Thm_BSD_Nekovar_Parity_Bridge.solution"
+  ],
+  "missing_targets": [],
+  "milestone_count": 4,
+  "milestones": [
+    {
+      "id": "BSD.NekovarParityBridge.NekovarParityAssembly",
+      "kind": "inductive",
+      "depends_on_type": [
+        "BSD.NekovarParityBridge.SelmerComplexParityDatum"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.NekovarParityBridge.SelmerComplexParityDatum"
+      ]
+    },
+    {
+      "id": "BSD.NekovarParityBridge.SelmerComplexParityDatum",
+      "kind": "inductive",
+      "depends_on_type": [],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.NekovarParityBridge.Thm_BSD_Nekovar_Parity_Bridge.solution",
+      "kind": "theorem",
+      "depends_on_type": [
+        "BSD.NekovarParityBridge.nekovarSelmerParityBridge"
+      ],
+      "depends_on_value_pruned": []
+    },
+    {
+      "id": "BSD.NekovarParityBridge.nekovarSelmerParityBridge",
+      "kind": "definition",
+      "depends_on_type": [
+        "BSD.NekovarParityBridge.NekovarParityAssembly"
+      ],
+      "depends_on_value_pruned": [
+        "BSD.NekovarParityBridge.NekovarParityAssembly"
+      ]
+    }
+  ]
+}

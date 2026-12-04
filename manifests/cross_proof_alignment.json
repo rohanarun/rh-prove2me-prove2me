@@ -89,6 +89,14 @@
       "milestone_count": 4
     },
     {
+      "proof_label": "bsd-nekovar-parity-bridge",
+      "targets": [
+        "BSD.NekovarParityBridge.Thm_BSD_Nekovar_Parity_Bridge.solution"
+      ],
+      "missing_targets": [],
+      "milestone_count": 4
+    },
+    {
       "proof_label": "bsd-padic-mtt-bridge",
       "targets": [
         "BSD.PadicMTTBridge.Thm_BSD_Padic_MTT_Bridge.solution"
@@ -578,7 +586,7 @@
       "milestone_count": 4
     }
   ],
-  "aligned_group_count": 394,
+  "aligned_group_count": 398,
   "aligned_groups": [
     {
       "canonical_key": "add",
@@ -3929,6 +3937,30 @@
       ]
     },
     {
+      "canonical_key": "nekovarparityassembly",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-nekovar-parity-bridge",
+          "node_id": "BSD.NekovarParityBridge.NekovarParityAssembly",
+          "kind": "inductive",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "nekovarselmerparitybridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-nekovar-parity-bridge",
+          "node_id": "BSD.NekovarParityBridge.nekovarSelmerParityBridge",
+          "kind": "definition",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
       "canonical_key": "newreductionspanningdata",
       "proof_count": 1,
       "nodes": [
@@ -4469,6 +4501,18 @@
         {
           "proof_label": "rh-classfield-cohomology",
           "node_id": "RH.ClassFieldCohomology.SelmerCocycleData",
+          "kind": "inductive",
+          "prereq_count": 0
+        }
+      ]
+    },
+    {
+      "canonical_key": "selmercomplexparitydatum",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-nekovar-parity-bridge",
+          "node_id": "BSD.NekovarParityBridge.SelmerComplexParityDatum",
           "kind": "inductive",
           "prereq_count": 0
         }
@@ -5237,6 +5281,18 @@
         {
           "proof_label": "bsd-local-global-root-number-bridge",
           "node_id": "BSD.LocalGlobalRootNumberBridge.Thm_BSD_Local_Global_Root_Number_Bridge.solution",
+          "kind": "theorem",
+          "prereq_count": 1
+        }
+      ]
+    },
+    {
+      "canonical_key": "thm_bsd_nekovar_parity_bridge",
+      "proof_count": 1,
+      "nodes": [
+        {
+          "proof_label": "bsd-nekovar-parity-bridge",
+          "node_id": "BSD.NekovarParityBridge.Thm_BSD_Nekovar_Parity_Bridge.solution",
           "kind": "theorem",
           "prereq_count": 1
         }

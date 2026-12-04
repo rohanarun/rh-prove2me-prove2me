@@ -1,0 +1,17 @@
+{
+  "batch_count": 4,
+  "batches": [
+    [
+      "BSD.NekovarParityBridge.SelmerComplexParityDatum"
+    ],
+    [
+      "BSD.NekovarParityBridge.NekovarParityAssembly"
+    ],
+    [
+      "BSD.NekovarParityBridge.nekovarSelmerParityBridge"
+    ],
+    [
+      "BSD.NekovarParityBridge.Thm_BSD_Nekovar_Parity_Bridge.solution"
+    ]
+  ]
+}

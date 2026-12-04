@@ -1,0 +1,43 @@
+{
+  "moduleCount": 2,
+  "directImports": [
+    "BSD.NekovarParityBridge.Defs",
+    "BSD.NekovarParityBridge.Thm"
+  ],
+  "declarations": [
+    {
+      "name": "BSD.NekovarParityBridge.SelmerComplexParityDatum",
+      "kind": "inductive",
+      "typeConstants": [],
+      "valueConstants": []
+    },
+    {
+      "name": "BSD.NekovarParityBridge.NekovarParityAssembly",
+      "kind": "inductive",
+      "typeConstants": [
+        "BSD.NekovarParityBridge.SelmerComplexParityDatum"
+      ],
+      "valueConstants": [
+        "BSD.NekovarParityBridge.SelmerComplexParityDatum"
+      ]
+    },
+    {
+      "name": "BSD.NekovarParityBridge.nekovarSelmerParityBridge",
+      "kind": "definition",
+      "typeConstants": [
+        "BSD.NekovarParityBridge.NekovarParityAssembly"
+      ],
+      "valueConstants": [
+        "BSD.NekovarParityBridge.NekovarParityAssembly"
+      ]
+    },
+    {
+      "name": "BSD.NekovarParityBridge.Thm_BSD_Nekovar_Parity_Bridge.solution",
+      "kind": "theorem",
+      "typeConstants": [
+        "BSD.NekovarParityBridge.nekovarSelmerParityBridge"
+      ],
+      "valueConstants": []
+    }
+  ]
+}
